@@ -23,8 +23,8 @@
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 
-  --max-width: 1200px;
-  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --max-width: 1360px;
+  --gutter: clamp(1rem, 4vw, 3rem);
   --section-space: clamp(4rem, 10vw, 8rem);
   --header-height: 76px;
 }
