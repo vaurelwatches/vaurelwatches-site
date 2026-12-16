@@ -21,6 +21,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/products.js`  | **The list of watches**: names, prices, photos, details |
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
+| `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
 | `css/style.css`   | All styling (colours and fonts at the top)    |
 | `images/watches/` | Web copies of the watch photos, one folder per watch |
 | `photos/originals/` | Original photos, untouched                  |
@@ -47,7 +48,15 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=20` and `js/...js?v=20`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=21`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=21` and `js/...js?v=21`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=22`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+
+## Launch news sign-up
+
+The sign-up forms (Home page section and every footer) are handled by `js/signup.js`. While `SIGNUP_ENDPOINT` at the top of that file is empty, signing up opens the visitor's email app with a ready-made request to vaurelwatches@gmail.com. To collect sign-ups automatically, create a form with a sign-up service that accepts a JSON post with an `email` field (for example Formspree, or a newsletter tool's form endpoint), paste its address into `SIGNUP_ENDPOINT`, and raise the `?v=` number.
+
+## Link previews
+
+Each page has link-preview tags (`og:` and `twitter:` meta tags) so links shared on Instagram, WhatsApp, iMessage, Facebook or X show a picture, title and description. The share images are `images/share-home.jpg`, `images/share-men.jpg` and `images/share-women.jpg` (1200 x 630). The tags use the full address `https://vaurelwatches.github.io/vaurelwatches-site/`; when you move to your own domain, replace it in every `.html` file.
 
 ## Contact form
 
