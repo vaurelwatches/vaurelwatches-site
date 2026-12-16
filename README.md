@@ -54,10 +54,6 @@ Each page loads `css/style.css?v=21` and `js/...js?v=21`. After changing the CSS
 
 The sign-up forms (Home page section and every footer) are handled by `js/signup.js`. While `SIGNUP_ENDPOINT` at the top of that file is empty, signing up opens the visitor's email app with a ready-made request to vaurelwatches@gmail.com. To collect sign-ups automatically, create a form with a sign-up service that accepts a JSON post with an `email` field (for example Formspree, or a newsletter tool's form endpoint), paste its address into `SIGNUP_ENDPOINT`, and raise the `?v=` number.
 
-## Link previews
-
-Each page has link-preview tags (`og:` and `twitter:` meta tags) so links shared on Instagram, WhatsApp, iMessage, Facebook or X show a picture, title and description. The share images are `images/share-home.jpg`, `images/share-men.jpg` and `images/share-women.jpg` (1200 x 630). The tags use the full address `https://vaurelwatches.github.io/vaurelwatches-site/`; when you move to your own domain, replace it in every `.html` file.
-
 ## Contact form
 
 GitHub Pages can't process forms itself, so by default the form opens the visitor's email app, addressed to you. For messages that send straight from the page, create a free form at a service such as [Formspree](https://formspree.io) and replace the form's `action="mailto:..."` in `contact.html` with the URL they give you (you can also remove `enctype="text/plain"`).
