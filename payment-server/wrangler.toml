@@ -1,0 +1,12 @@
+# Cloudflare Worker for Vaurel pre-order payments (Stripe Checkout).
+# The Stripe secret key is NOT stored here: add it in the Cloudflare dashboard
+# as the secret STRIPE_SECRET_KEY (Worker > Settings > Variables and Secrets).
+name = "vaurel-payments"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# The website address (used for Stripe's return links and watch images)
+SITE_URL = "https://vaurelwatches.github.io/vaurelwatches-site/"
+# Websites allowed to start a payment (comma-separated). Add your own domain here later.
+ALLOWED_ORIGINS = "https://vaurelwatches.github.io"

@@ -7,7 +7,11 @@
   "use strict";
 
   var STORAGE_KEY = "vaurel-bag";
-  var ORDER_EMAIL = "vaurelwatches@gmail.com"; // Where pre-orders are sent
+  var ORDER_EMAIL = "vaurelwatches@gmail.com"; // Where pre-orders are sent when payments are not connected
+  // Address of the payments server (see payment-server/README.md). While it is empty,
+  // checkout sends the order by email instead of taking payment.
+  var PAYMENT_ENDPOINT = "";
+  var paymentEndpoint = window.VAUREL_PAYMENT_ENDPOINT || PAYMENT_ENDPOINT;
   var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 
   /* ---------- Storage ---------- */
@@ -170,7 +174,7 @@
       '<div class="bag-footer" data-bag-filled>' +
         '<div class="bag-total"><span>Subtotal</span><span data-bag-subtotal></span></div>' +
         '<div class="bag-total bag-total--muted"><span>Shipping</span><span>Free worldwide</span></div>' +
-        '<p class="bag-note">Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.</p>' +
+        '<p class="bag-note">Pay now to reserve your watch. Every watch includes a 2-year warranty. Cancel any time before it ships for a full refund.</p>' +
         '<a href="checkout.html" class="btn btn--solid bag-checkout">Checkout</a>' +
         '<button type="button" class="bag-continue" data-bag-close>Continue shopping</button>' +
       "</div>";
@@ -227,9 +231,52 @@
       giftNote.addEventListener("input", function () { giftCount.textContent = giftNote.value.length; });
     }
 
+    // With payments connected, Stripe collects the customer's details
+    if (paymentEndpoint) {
+      form.querySelectorAll("[data-email-only]").forEach(function (el) {
+        el.hidden = true;
+        el.querySelectorAll("input, textarea").forEach(function (input) { input.disabled = true; });
+      });
+      form.querySelectorAll("[data-pay-only]").forEach(function (el) { el.hidden = false; });
+      form.querySelector(".checkout-submit").textContent = "Continue to Secure Payment";
+    }
+    var errorBox = form.querySelector(".checkout-error");
+
+    function payWithStripe(data) {
+      var button = form.querySelector(".checkout-submit");
+      button.disabled = true;
+      button.textContent = "Opening secure payment\u2026";
+      errorBox.hidden = true;
+      fetch(paymentEndpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          items: items.map(function (item) { return { id: item.id, qty: item.qty }; }),
+          gift: {
+            isGift: !!data.get("gift"),
+            wrap: !!data.get("gift_wrap"),
+            hidePrice: !!data.get("hide_price"),
+            note: data.get("gift_note") || ""
+          },
+          notes: data.get("notes") || ""
+        })
+      }).then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (result) {
+          if (!res.ok || !result.url) throw new Error(result.error || "We couldn\u2019t start the secure payment just now.");
+          window.location.href = result.url; // Stripe's secure payment page
+        });
+      }).catch(function (err) {
+        errorBox.textContent = (err && err.name !== "TypeError" && err.message ? err.message : "We couldn\u2019t reach the secure payment page just now.") + " Please try again, or email " + ORDER_EMAIL + ".";
+        errorBox.hidden = false;
+        button.disabled = false;
+        button.textContent = "Continue to Secure Payment";
+      });
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!items.length) return;
+      if (paymentEndpoint) { payWithStripe(new FormData(form)); return; }
 
       var data = new FormData(form);
       var lines = items.map(function (item) {
@@ -276,6 +323,7 @@
 
   /* ---------- Wire everything up ---------- */
   function init() {
+    if (document.body.hasAttribute("data-clear-bag")) items = []; // the order-confirmed page
     save(); // store the catalogue-synced bag
     buildDrawer();
     render();

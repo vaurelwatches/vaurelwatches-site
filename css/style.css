@@ -357,7 +357,7 @@ p { margin: 0 0 1.25rem; }
 .policy ul, .policy ol { padding-left: 1.2rem; margin: 0 0 1.25rem; }
 .policy li { margin-bottom: 0.5rem; }
 .policy li::marker { color: var(--gold); }
-.policy a, .contact-item p a, .order-summary .bag-total a, .form-note a { color: var(--gold); border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
+.policy a:not(.btn), .contact-item p a, .order-summary .bag-total a, .form-note a { color: var(--gold); border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
 .policy-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
 
 /* Links in the watch-page perks */
@@ -1190,6 +1190,19 @@ body.bag-open { overflow: hidden; }
   font-size: 0.8rem;
   color: var(--grey);
 }
+
+.checkout-error {
+  margin: 0 0 1.25rem;
+  padding: 0.85rem 1rem;
+  border-left: 2px solid #f0a8a8;
+  background: rgba(240, 168, 168, 0.06);
+  color: #f0c4c4;
+  font-size: 0.9rem;
+}
+
+.checkout-error[hidden] { display: none; }
+.pay-intro { margin: 0 0 1.75rem; }
+.checkout-submit:disabled { opacity: 0.6; cursor: default; }
 
 /* ---------- Footer ---------- */
 .site-footer {
