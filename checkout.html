@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20">
+  <link rel="stylesheet" href="css/style.css?v=22">
 </head>
 <body>
 
@@ -89,9 +89,31 @@
                   <input type="text" id="country" name="country" autocomplete="country-name" required>
                 </div>
               </div>
+              <h2 class="checkout-heading">Gift Options</h2>
+              <label class="check">
+                <input type="checkbox" id="is-gift" name="gift" value="yes">
+                <span>This is a gift</span>
+              </label>
+              <div class="gift-options" id="gift-options" hidden>
+                <label class="check">
+                  <input type="checkbox" name="gift_wrap" value="yes" checked>
+                  <span>Add complimentary gift wrapping</span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" name="hide_price" value="yes" checked>
+                  <span>Leave the price out of the parcel</span>
+                </label>
+                <div class="field">
+                  <label for="gift-note">Gift note (optional, handwritten by us)</label>
+                  <textarea id="gift-note" name="gift_note" rows="3" maxlength="250" placeholder="Happy anniversary, with all my love…"></textarea>
+                  <p class="field-hint"><span id="gift-note-count">0</span> / 250 characters. Complimentary.</p>
+                </div>
+                <p class="field-hint">Sending it straight to the recipient? Enter their name and address in Shipping Address above.</p>
+              </div>
+
               <div class="field">
                 <label for="notes">Notes (optional)</label>
-                <textarea id="notes" name="notes" rows="3" placeholder="Engraving, strap size, gift wrapping…"></textarea>
+                <textarea id="notes" name="notes" rows="3" placeholder="Strap size, delivery instructions…"></textarea>
               </div>
               <button type="submit" class="btn btn--solid checkout-submit">Place Pre-order</button>
               <p class="form-note">Your email app will open with your order ready to send. By placing a pre-order you agree to our <a href="terms.html">Terms &amp; Conditions</a>. We use your details only to handle your order: see our <a href="privacy.html">Privacy Policy</a>.</p>
@@ -114,6 +136,7 @@
             <div class="bag-total bag-total--muted"><span>Shipping</span><span>Free worldwide</span></div>
             <div class="bag-total bag-total--muted"><span>Warranty</span><span><a href="warranty.html#warranty">2 years included</a></span></div>
             <div class="bag-total bag-total--muted"><span>Returns</span><span><a href="returns.html">14 days, unworn</a></span></div>
+            <div class="bag-total bag-total--muted"><span>Gift wrapping</span><span>Complimentary</span></div>
             <p class="bag-note">Due today: $0. Payment is arranged once we confirm your pre-order.</p>
           </aside>
         </div>
@@ -127,6 +150,13 @@
         <div class="footer-brand">
           <a href="index.html" class="logo">VAUREL</a>
           <p>Automatic watches with a signature open V. Time, in a higher form.</p>
+          <p class="signup-label">Launch news</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Email address</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn--solid">Notify Me</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
         </div>
         <div>
           <h4>Explore</h4>
@@ -163,8 +193,9 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=20" defer></script>
-  <script src="js/shop.js?v=20" defer></script>
-  <script src="js/cart.js?v=20" defer></script>
+  <script src="js/products.js?v=22" defer></script>
+  <script src="js/shop.js?v=22" defer></script>
+  <script src="js/cart.js?v=22" defer></script>
+  <script src="js/signup.js?v=22" defer></script>
 </body>
 </html>

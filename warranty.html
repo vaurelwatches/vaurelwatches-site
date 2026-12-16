@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20">
+  <link rel="stylesheet" href="css/style.css?v=22">
 </head>
 <body>
 
@@ -103,6 +103,13 @@
         <div class="footer-brand">
           <a href="index.html" class="logo">VAUREL</a>
           <p>Automatic watches with a signature open V. Time, in a higher form.</p>
+          <p class="signup-label">Launch news</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Email address</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn--solid">Notify Me</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
         </div>
         <div>
           <h4>Explore</h4>
@@ -139,8 +146,9 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=20" defer></script>
-  <script src="js/shop.js?v=20" defer></script>
-  <script src="js/cart.js?v=20" defer></script>
+  <script src="js/products.js?v=22" defer></script>
+  <script src="js/shop.js?v=22" defer></script>
+  <script src="js/cart.js?v=22" defer></script>
+  <script src="js/signup.js?v=22" defer></script>
 </body>
 </html>

@@ -215,6 +215,18 @@
     if (!form) return;
     var done = document.getElementById("checkout-done");
 
+    // Gift options appear when "This is a gift" is ticked
+    var giftBox = document.getElementById("is-gift");
+    var giftOptions = document.getElementById("gift-options");
+    var giftNote = document.getElementById("gift-note");
+    var giftCount = document.getElementById("gift-note-count");
+    if (giftBox && giftOptions) {
+      giftBox.addEventListener("change", function () { giftOptions.hidden = !giftBox.checked; });
+    }
+    if (giftNote && giftCount) {
+      giftNote.addEventListener("input", function () { giftCount.textContent = giftNote.value.length; });
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!items.length) return;
@@ -235,9 +247,18 @@
         "Phone: " + data.get("phone"),
         "Shipping address: " + data.get("address") + ", " + data.get("city") + ", " + data.get("country"),
         "Notes: " + (data.get("notes") || "-")
-      ].join("\n");
+      ];
+      if (data.get("gift")) {
+        body.splice(2, 0,
+          "*** GIFT ORDER ***",
+          "Gift wrapping: " + (data.get("gift_wrap") ? "Yes (complimentary)" : "No"),
+          "Leave the price out of the parcel: " + (data.get("hide_price") ? "Yes" : "No"),
+          "Handwritten gift note: " + ((data.get("gift_note") || "").trim() || "(none)"),
+          "");
+      }
+      body = body.join("\n");
 
-      var subject = "Pre-order from " + data.get("name");
+      var subject = (data.get("gift") ? "GIFT pre-order from " : "Pre-order from ") + data.get("name");
       var href = "mailto:" + ORDER_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       done.querySelector("[data-resend]").href = href;
       window.location.href = href;

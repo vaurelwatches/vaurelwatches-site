@@ -1086,6 +1086,111 @@ body.bag-open { overflow: hidden; }
 .contact-item a.icon-link { border-bottom: 0; }
 .contact-item a.icon-link span { border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
 
+/* ---------- Launch news sign-up ---------- */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.signup-section { border-top: 1px solid var(--black-line); }
+
+.signup-intro {
+  max-width: 520px;
+  margin: 0 auto 2.25rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.signup-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.signup-form input {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 0.85rem 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #3a3a3a;
+  border-radius: 0;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 1rem; /* 16px+ stops iOS zooming in */
+  font-weight: 300;
+}
+
+.signup-form input:focus { outline: none; border-bottom-color: var(--gold); }
+
+.signup-form--large { max-width: 560px; margin: 0 auto; }
+
+.signup-form--footer { max-width: 360px; margin-top: 0.5rem; }
+.signup-form--footer input { padding: 0.6rem 0; font-size: 1rem; }
+.signup-form--footer .btn { padding: 0.7rem 1.25rem; font-size: 0.65rem; }
+
+.signup-message {
+  flex: 1 0 100%;
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--gold);
+  text-align: left;
+}
+
+.signup-message:empty { display: none; }
+.signup-message.is-error { color: #f0a8a8; }
+.signup-form--large .signup-message { text-align: center; }
+
+.signup-form.is-done input,
+.signup-form.is-done .btn { display: none; }
+
+.signup-label {
+  margin: 1.75rem 0 0 !important;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold) !important;
+}
+
+/* ---------- Checkout: gift options ---------- */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+}
+
+.check input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  flex: none;
+  accent-color: var(--gold);
+  cursor: pointer;
+}
+
+.gift-options {
+  margin: 0 0 1.75rem;
+  padding: 1.25rem 1.25rem 0.25rem;
+  border-left: 1px solid var(--gold);
+  background: rgba(237, 190, 163, 0.04);
+}
+
+.gift-options[hidden] { display: none; }
+
+.field-hint {
+  margin: 0.5rem 0 1.25rem;
+  font-size: 0.8rem;
+  color: var(--grey);
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   background: #050505;
@@ -1197,6 +1302,8 @@ body.bag-open { overflow: hidden; }
 
 @media (max-width: 600px) {
   .hero-actions .btn { flex: 1 1 100%; text-align: center; }
+
+  .signup-form--large .btn { flex: 1 1 100%; }
 
 
   .grid { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; }
