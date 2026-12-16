@@ -1320,3 +1320,59 @@ body.bag-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Watch registration ---------- */
+.register-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+.register-layout h2 { font-size: clamp(1.75rem, 4vw, 2.4rem); margin: 0 0 1rem; }
+.register-panel > p, .register-panel li { color: rgba(255, 255, 255, 0.8); }
+.register-panel h3 {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 3rem 0 1rem;
+}
+.verify-form { display: flex; gap: 1rem; align-items: flex-end; margin-top: 1.5rem; }
+.verify-form .field { flex: 1; margin: 0; }
+.verify-form .btn { flex: none; }
+.verify-result {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--black-line);
+  border-left: 2px solid var(--grey);
+  background: var(--black-soft);
+}
+.verify-result p { margin: 0; color: rgba(255, 255, 255, 0.8); font-size: 0.95rem; }
+.verify-result .verify-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 0.35rem;
+}
+.verify-result.is-genuine, .verify-result.is-registered { border-left-color: var(--gold); }
+.verify-result.is-genuine .verify-title, .verify-result.is-registered .verify-title { color: var(--gold); }
+.verify-result.is-error { border-left-color: #c9837a; }
+.steps { padding-left: 1.2rem; margin: 0; }
+.steps li { margin-bottom: 0.75rem; }
+.steps li::marker { color: var(--gold); }
+.register-form h2 { margin-bottom: 1.75rem; }
+.field .optional { text-transform: none; letter-spacing: 0.05em; color: var(--grey); }
+.field input[type="date"] { color-scheme: dark; min-height: 2.9rem; }
+.register-message { margin: 1.25rem 0 0; color: var(--gold); font-size: 0.95rem; min-height: 1px; }
+.register-message:empty { display: none; }
+.register-message.is-error { color: #e0a39b; }
+.register-form.is-done .field, .register-form.is-done .form-row, .register-form.is-done > button { display: none; }
+
+@media (max-width: 900px) {
+  .register-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .register-form .form-row { grid-template-columns: 1fr; gap: 0; }
+}

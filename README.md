@@ -16,12 +16,15 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
 | `privacy.html`    | Privacy Policy |
 | `terms.html`      | Terms & Conditions |
+| `register.html`   | Register Your Watch: authenticity check and warranty registration (opened by the NFC warranty card) |
 | `checkout.html`   | Checkout: customer details and order summary  |
 | `product.html`    | Watch page: photo gallery, details, Pre-order (e.g. `product.html?id=mens-silver-ivory`) |
 | `js/products.js`  | **The list of watches**: names, prices, photos, details |
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
+| `js/register.js`  | Watch registration page |
+| `registration-server/` | The registration server (Cloudflare Worker). See its README |
 | `css/style.css`   | All styling (colours and fonts at the top)    |
 | `images/watches/` | Web copies of the watch photos, one folder per watch |
 | `photos/originals/` | Original photos, untouched                  |
@@ -50,11 +53,17 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=22` and `js/...js?v=22`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=23`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=23` and `js/...js?v=23`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=24`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
 The sign-up forms (Home page section and every footer) are handled by `js/signup.js`. While `SIGNUP_ENDPOINT` at the top of that file is empty, signing up opens the visitor's email app with a ready-made request to vaurelwatches@gmail.com. To collect sign-ups automatically, create a form with a sign-up service that accepts a JSON post with an `email` field (for example Formspree, or a newsletter tool's form endpoint), paste its address into `SIGNUP_ENDPOINT`, and raise the `?v=` number.
+
+## Watch registration and NFC warranty cards
+
+Each warranty card has a serial number (for example `VRL-MEG-00123`), a secret 8-character registration code, and an NFC chip holding a link to `register.html` with both. Tapping the card opens the page, which checks that the watch is genuine and fills in the registration form.
+
+While `REGISTER_ENDPOINT` at the top of `js/register.js` is empty, the page says online checks are coming soon, and registering opens the visitor's email app with their details. To switch on automatic checks and registration, set up the server in `registration-server/` (its README explains every step), paste its address into `REGISTER_ENDPOINT`, and raise the `?v=` number.
 
 ## Contact form
 

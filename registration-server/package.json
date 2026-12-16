@@ -1,0 +1,13 @@
+{
+  "name": "vaurel-registration",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vaurel watch registration and authenticity checks (Cloudflare Worker + KV)",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/registration.test.js",
+    "serials": "node tools/make-serials.mjs",
+    "deploy": "npx wrangler@4 deploy"
+  }
+}
