@@ -44,11 +44,13 @@ The Home page hero photo is `images/hero.jpg`, with a smaller `images/hero-sm.jp
 
 Pressing **Pre-order** adds the watch to the visitor's bag (saved in their browser) and opens the bag panel. The bag icon in the header shows the number of items. **Checkout** collects the customer's details, and **Place Pre-order** opens their email app with the full order addressed to you. No payment is taken on the site.
 
+At checkout, ticking **This is a gift** offers complimentary gift wrapping, leaving the price out of the parcel, and a gift note (up to 250 characters) for you to handwrite. Gift orders arrive with **GIFT** in the email subject and a gift section at the top of the order.
+
 To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. To take payments on the site later, the bag can be connected to a service such as Stripe Payment Links or Shopify.
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=21` and `js/...js?v=21`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=22`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=22` and `js/...js?v=22`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=23`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
