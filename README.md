@@ -21,6 +21,8 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/products.js`  | **The list of watches**: names, prices, photos, details |
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
+| `js/chat.js`      | Vaurel Concierge AI chat window (hidden until `CHAT_ENDPOINT` is set) |
+| `chat-server/`    | The chat assistant's server and knowledge base (see `chat-server/README.md`) |
 | `css/style.css`   | All styling (colours and fonts at the top)    |
 | `images/watches/` | Web copies of the watch photos, one folder per watch |
 | `photos/originals/` | Original photos, untouched                  |
@@ -47,7 +49,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=20` and `js/...js?v=20`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=21`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=21` and `js/...js?v=21`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=22`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Contact form
 
