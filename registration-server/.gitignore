@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.dev.vars
+# Generated serials and codes are private: never commit them
+tools/output/

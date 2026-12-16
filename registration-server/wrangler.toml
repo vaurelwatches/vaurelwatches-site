@@ -1,0 +1,15 @@
+# Cloudflare Worker for Vaurel watch registration and authenticity checks.
+name = "vaurel-registration"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Saved serial numbers and registrations. Create the store once with:
+#   npx wrangler kv namespace create REGISTRY
+# and paste the id it prints below.
+[[kv_namespaces]]
+binding = "REGISTRY"
+id = "PASTE_KV_NAMESPACE_ID_HERE"
+
+[vars]
+# Websites allowed to use registration (comma-separated). Add your own domain here later.
+ALLOWED_ORIGINS = "https://vaurelwatches.github.io"
