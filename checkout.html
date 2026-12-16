@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=23">
+  <link rel="stylesheet" href="css/style.css?v=22">
 </head>
 <body>
 
@@ -41,7 +41,7 @@
       <div class="container">
         <span class="eyebrow">Checkout</span>
         <h1>Complete Your <span class="nowrap">Pre-order</span></h1>
-        <p>Pay now to reserve your watch. Free worldwide shipping, a 2-year warranty and complimentary gift wrapping are included, and you can cancel any time before it ships for a full refund.</p>
+        <p>No payment is taken today. Free worldwide shipping and a 2-year warranty are included. We will confirm availability and payment with you by email.</p>
       </div>
     </section>
 
@@ -58,8 +58,6 @@
         <div class="checkout-grid" data-bag-filled hidden>
           <div>
             <form class="form" id="checkout-form">
-              <p class="field-hint pay-intro" data-pay-only hidden>You&rsquo;ll enter your name, email, phone and shipping address on Stripe&rsquo;s secure payment page in the next step.</p>
-              <div data-email-only>
               <h2 class="checkout-heading">Your Details</h2>
               <div class="form-row">
                 <div class="field">
@@ -91,7 +89,6 @@
                   <input type="text" id="country" name="country" autocomplete="country-name" required>
                 </div>
               </div>
-              </div>
               <h2 class="checkout-heading">Gift Options</h2>
               <label class="check">
                 <input type="checkbox" id="is-gift" name="gift" value="yes">
@@ -111,19 +108,15 @@
                   <textarea id="gift-note" name="gift_note" rows="3" maxlength="250" placeholder="Happy anniversary, with all my love…"></textarea>
                   <p class="field-hint"><span id="gift-note-count">0</span> / 250 characters. Complimentary.</p>
                 </div>
-                <p class="field-hint" data-email-only>Sending it straight to the recipient? Enter their name and address in Shipping Address above.</p>
-                <p class="field-hint" data-pay-only hidden>Sending it straight to the recipient? Enter their name and address as the shipping address on the payment page.</p>
+                <p class="field-hint">Sending it straight to the recipient? Enter their name and address in Shipping Address above.</p>
               </div>
 
               <div class="field">
                 <label for="notes">Notes (optional)</label>
                 <textarea id="notes" name="notes" rows="3" placeholder="Strap size, delivery instructions…"></textarea>
               </div>
-              <p class="checkout-error" role="alert" hidden></p>
               <button type="submit" class="btn btn--solid checkout-submit">Place Pre-order</button>
-              <p class="form-note" data-pay-only hidden>Payment is handled securely by Stripe. Your watch is reserved once payment is complete, and you can cancel any time before it ships for a full refund.</p>
-              <p class="form-note" data-email-only>Your email app will open with your order ready to send.</p>
-              <p class="form-note">By placing a pre-order you agree to our <a href="terms.html">Terms &amp; Conditions</a>. We use your details only to handle your order: see our <a href="privacy.html">Privacy Policy</a>.</p>
+              <p class="form-note">Your email app will open with your order ready to send. By placing a pre-order you agree to our <a href="terms.html">Terms &amp; Conditions</a>. We use your details only to handle your order: see our <a href="privacy.html">Privacy Policy</a>.</p>
             </form>
 
             <!-- Shown after "Place Pre-order" -->
@@ -144,7 +137,7 @@
             <div class="bag-total bag-total--muted"><span>Warranty</span><span><a href="warranty.html#warranty">2 years included</a></span></div>
             <div class="bag-total bag-total--muted"><span>Returns</span><span><a href="returns.html">14 days, unworn</a></span></div>
             <div class="bag-total bag-total--muted"><span>Gift wrapping</span><span>Complimentary</span></div>
-            <p class="bag-note">Due today: the full price, paid securely through Stripe. We’ll email your estimated ship date and keep you updated.</p>
+            <p class="bag-note">Due today: $0. Payment is arranged once we confirm your pre-order.</p>
           </aside>
         </div>
       </div>
@@ -200,9 +193,9 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=23" defer></script>
-  <script src="js/shop.js?v=23" defer></script>
-  <script src="js/cart.js?v=23" defer></script>
-  <script src="js/signup.js?v=23" defer></script>
+  <script src="js/products.js?v=22" defer></script>
+  <script src="js/shop.js?v=22" defer></script>
+  <script src="js/cart.js?v=22" defer></script>
+  <script src="js/signup.js?v=22" defer></script>
 </body>
 </html>

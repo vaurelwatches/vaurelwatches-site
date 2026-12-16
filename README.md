@@ -22,8 +22,6 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
-| `order-confirmed.html` | Thank-you page customers return to after paying |
-| `payment-server/` | Stripe Checkout payments server (see `payment-server/README.md`) |
 | `css/style.css`   | All styling (colours and fonts at the top)    |
 | `images/watches/` | Web copies of the watch photos, one folder per watch |
 | `photos/originals/` | Original photos, untouched                  |
@@ -44,15 +42,15 @@ The Home page hero photo is `images/hero.jpg`, with a smaller `images/hero-sm.jp
 
 ## Shopping bag and checkout
 
-Pressing **Pre-order** adds the watch to the visitor's bag (saved in their browser) and opens the bag panel. The bag icon in the header shows the number of items. At **Checkout**, customers choose gift options, then **Continue to Secure Payment** takes them to Stripe to pay the full price, which reserves their watch (see `payment-server/README.md`). While `PAYMENT_ENDPOINT` in `js/cart.js` is empty, checkout instead asks for the customer's details and opens their email app with the order.
+Pressing **Pre-order** adds the watch to the visitor's bag (saved in their browser) and opens the bag panel. The bag icon in the header shows the number of items. **Checkout** collects the customer's details, and **Place Pre-order** opens their email app with the full order addressed to you. No payment is taken on the site.
 
 At checkout, ticking **This is a gift** offers complimentary gift wrapping, leaving the price out of the parcel, and a gift note (up to 250 characters) for you to handwrite. Gift orders arrive with **GIFT** in the email subject and a gift section at the top of the order.
 
-Without payments connected, orders are emailed to `ORDER_EMAIL` at the top of `js/cart.js`.
+To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. To take payments on the site later, the bag can be connected to a service such as Stripe Payment Links or Shopify.
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=23` and `js/...js?v=23`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=24`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=22` and `js/...js?v=22`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=23`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
