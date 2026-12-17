@@ -60,6 +60,51 @@
     );
   }
 
+  /* ---------- Founding Edition (js/founding.js) ---------- */
+  var founding = window.VAUREL_FOUNDING_TOOLS || { open: function () { return false; }, shown: function () { return false; } };
+
+  function priceHtml(product, className) {
+    if (!founding.open()) return '<p class="' + className + '">' + money.format(product.price) + "</p>";
+    var now = money.format(founding.price(product.price));
+    var was = money.format(product.price);
+    return (
+      '<p class="' + className + ' price--founding">' +
+        '<span class="visually-hidden">Founding price ' + now + ", regular price " + was + "</span>" +
+        '<span aria-hidden="true">' + now + ' <s class="price-regular">' + was + "</s></span>" +
+      "</p>"
+    );
+  }
+
+  function foundingTag() {
+    if (!founding.open()) return "";
+    var f = founding.settings;
+    return '<p class="founding-tag">Founding price &middot; ' + founding.remaining() + " of " + f.total + " left in the collection</p>";
+  }
+
+  function foundingBox(product) {
+    if (!founding.shown()) return "";
+    var f = founding.settings;
+    if (!founding.open()) {
+      return (
+        '<div class="founding-box is-sold-out">' +
+          '<p class="founding-title">Founding Edition: Sold Out</p>' +
+          "<p>All " + f.total + " numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.</p>" +
+        "</div>"
+      );
+    }
+    var pct = Math.round(((f.total - founding.remaining()) / f.total) * 100);
+    return (
+      '<div class="founding-box">' +
+        '<p class="founding-title">Founding Edition</p>' +
+        "<p>The first " + f.total + " Vaurel watches sold, across the whole collection, are numbered 01&ndash;" + f.total +
+          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + money.format(founding.price(product.price)) +
+          ", up to " + f.perOrder + " per order.</p>" +
+        '<div class="founding-meter" role="img" aria-label="' + founding.remaining() + " of " + f.total + ' founding watches left"><span style="width:' + pct + '%"></span></div>' +
+        '<p class="founding-count"><strong>' + founding.remaining() + " of " + f.total + "</strong> left in the collection</p>" +
+      "</div>"
+    );
+  }
+
   // Star rating line, shown only once a watch has approved reviews (js/reviews.js)
   function ratingLine(product, linked) {
     var tools = window.VAUREL_REVIEW_TOOLS;
@@ -90,7 +135,8 @@
           '<span class="product-tag">' + escapeHtml(collectionLabel(product)) + " &middot; " + escapeHtml(product.type) + "</span>" +
           "<" + headingTag + ' class="product-name"><a href="' + url + '">' + name + "</a></" + headingTag + ">" +
           ratingLine(product, false) +
-          '<p class="product-price">' + money.format(product.price) + "</p>" +
+          priceHtml(product, "product-price") +
+          foundingTag() +
           preorderButton(product, "product-btn") +
         "</div>" +
       "</article>"
@@ -160,11 +206,20 @@
       return "<div><dt>" + escapeHtml(key) + "</dt><dd>" + escapeHtml(product.details[key]) + "</dd></div>";
     }).join("");
 
+    var boxItems = IN_THE_BOX.slice();
+    if (founding.open()) {
+      boxItems.push({
+        icon: '<path d="M5 3.5h14v13H5z"/><path d="M8 7.5h8M8 10.5h8M8 13.5h4"/><circle cx="16.5" cy="17.5" r="2.5"/><path d="m15 19.5-.8 2.5 2.3-1 2.3 1-.8-2.5"/>',
+        title: "Numbered Founding Edition certificate",
+        text: "For the first " + founding.settings.total + " watches: your watch&rsquo;s number, 01&ndash;" + founding.settings.total,
+      });
+    }
+
     var inTheBox =
       '<section class="in-the-box" aria-labelledby="in-the-box-title">' +
         '<h2 id="in-the-box-title">What&rsquo;s in the Box</h2>' +
         "<ul>" +
-          IN_THE_BOX.map(function (item) {
+          boxItems.map(function (item) {
             return (
               '<li><svg class="icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">' + item.icon + "</svg>" +
               "<div><strong>" + item.title.replace("{name}", name) + "</strong><span>" + item.text + "</span></div></li>"
@@ -188,7 +243,8 @@
           '<span class="eyebrow">' + label + " &middot; " + escapeHtml(product.type) + "</span>" +
           "<h1>" + name + "</h1>" +
           ratingLine(product, true) +
-          '<p class="product-detail-price">' + money.format(product.price) + "</p>" +
+          priceHtml(product, "product-detail-price") +
+          foundingBox(product) +
           '<p class="product-description">' + escapeHtml(product.description || "") + "</p>" +
           preorderButton(product, "product-detail-btn") +
           '<ul class="product-perks">' +

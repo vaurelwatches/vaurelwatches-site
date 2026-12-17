@@ -86,6 +86,12 @@
     return items.reduce(function (sum, item) { return sum + item.price * item.qty; }, 0);
   }
 
+  // Founding Edition discount for the watches in the bag (js/founding.js)
+  function foundingOff() {
+    var t = window.VAUREL_FOUNDING_TOOLS;
+    return t ? t.forBag(count()) : { watches: 0, off: 0 };
+  }
+
   function commit() {
     save();
     render();
@@ -137,6 +143,12 @@
     });
     document.querySelectorAll("[data-bag-empty]").forEach(function (el) { el.hidden = !empty; });
     document.querySelectorAll("[data-bag-filled]").forEach(function (el) { el.hidden = empty; });
+    var fb = foundingOff();
+    document.querySelectorAll("[data-founding-line]").forEach(function (el) { el.hidden = !fb.off; });
+    document.querySelectorAll("[data-founding-watches]").forEach(function (el) { el.textContent = fb.watches > 1 ? "(" + fb.watches + " watches)" : ""; });
+    document.querySelectorAll("[data-founding-amount]").forEach(function (el) { el.textContent = "\u2212" + money.format(fb.off); });
+    document.querySelectorAll("[data-bag-total-line]").forEach(function (el) { el.hidden = !fb.off; });
+    document.querySelectorAll("[data-bag-total]").forEach(function (el) { el.textContent = money.format(subtotal() - fb.off); });
     window.dispatchEvent(new Event("vaurel:bag-change"));
   }
 
@@ -170,7 +182,9 @@
       "</div>" +
       '<div class="bag-footer" data-bag-filled>' +
         '<div class="bag-total"><span>Subtotal</span><span data-bag-subtotal></span></div>' +
+        '<div class="bag-total bag-total--credit" data-founding-line hidden><span>Founding price <span class="founding-watches" data-founding-watches></span></span><span data-founding-amount></span></div>' +
         '<div class="bag-total bag-total--muted"><span>Shipping</span><span>Free worldwide</span></div>' +
+        '<div class="bag-total" data-bag-total-line hidden><span>Total</span><span data-bag-total></span></div>' +
         '<p class="bag-note">Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.</p>' +
         '<a href="checkout.html" class="btn btn--solid bag-checkout">Checkout</a>' +
         '<button type="button" class="bag-continue" data-bag-close>Continue shopping</button>' +
@@ -236,11 +250,16 @@
     function updateCredits() {
       var ref = referralCode();
       var credit = creditInput && creditInput.value.trim();
-      document.querySelectorAll("[data-referral-line]").forEach(function (el) { el.hidden = !ref; });
+      var fb = foundingOff();
+      document.querySelectorAll("[data-referral-line]").forEach(function (el) { el.hidden = !ref; el.classList.toggle("is-not-applied", !!fb.off); });
+      document.querySelectorAll("[data-referral-value]").forEach(function (el) { el.textContent = fb.off ? "Not combinable" : "\u2212$100"; });
+      document.querySelectorAll("[data-referral-note]").forEach(function (el) { el.hidden = !(ref && fb.off); });
       document.querySelectorAll("[data-referral-code]").forEach(function (el) { el.textContent = ref || ""; });
       document.querySelectorAll("[data-credit-line]").forEach(function (el) { el.hidden = !credit; });
-      document.querySelectorAll("[data-estimate-line]").forEach(function (el) { el.hidden = !ref; });
-      document.querySelectorAll("[data-estimate]").forEach(function (el) { el.textContent = money.format(Math.max(0, subtotal() - 100)); });
+      document.querySelectorAll("[data-estimate-line]").forEach(function (el) { el.hidden = !ref && !fb.off; });
+      document.querySelectorAll("[data-estimate]").forEach(function (el) {
+        el.textContent = money.format(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0))));
+      });
     }
     if (referralInput) {
       var saved = window.VAUREL_REFERRAL && window.VAUREL_REFERRAL.get();
@@ -275,12 +294,15 @@
       ];
       var ref = referralCode();
       var credit = (data.get("credit") || "").trim().toUpperCase();
-      if (ref || credit) {
+      var fb = foundingOff();
+      var extra = [];
+      if (fb.off) extra.push("FOUNDING EDITION: " + fb.watches + (fb.watches === 1 ? " watch" : " watches") + " at the founding price (\u2212" + money.format(fb.off) + "). Assign founding number(s) and update js/founding.js.");
+      if (ref) extra.push("Referral code: " + ref + (fb.off ? " (not applied: not combinable with the founding price)" : " ($100 off the first watch, if confirmed)"));
+      if (credit) extra.push("Store credit code(s): " + credit);
+      if (fb.off || ref) extra.push("Estimated total: " + money.format(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0)))));
+      if (extra.length) {
         var afterSubtotal = body.findIndex(function (line) { return line.indexOf("Subtotal:") === 0; }) + 1;
-        body.splice(afterSubtotal, 0,
-          "Referral code: " + (ref ? ref + " ($100 off the first watch, if confirmed)" : "-"),
-          "Store credit code(s): " + (credit || "-"),
-          "");
+        body.splice.apply(body, [afterSubtotal, 0].concat(extra, [""]));
       }
       if (data.get("gift")) {
         body.splice(2, 0,

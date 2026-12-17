@@ -23,6 +23,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
+| `js/founding.js`  | **Founding Edition** launch offer: first 50 watches, numbered (update `sold` here) |
 | `js/register.js`  | Watch registration page |
 | `refer.html` / `js/refer.js` | Refer a Friend page: owners get their referral code |
 | `js/referral.js`  | Remembers a friend's referral link and fills it in at checkout |
@@ -57,7 +58,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=24` and `js/...js?v=24`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=25`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=26` and `js/...js?v=26`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=27`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -76,6 +77,17 @@ Anyone can write a review on a watch page. Reviewers who add the serial number a
 Reviews never appear by themselves: they reach you first. While `VAUREL_SERVER` is empty, they arrive as emails. Once the server is set up, reviews are saved in Cloudflare (KV, entries starting `review:`) with the Verified Owner check already done.
 
 To publish a review, add it to the list in `js/reviews.js` (the instructions are at the top of that file) and raise the `?v=` number. Publish every genuine review, good or bad: US law (the FTC) does not allow hiding honest negative reviews. Never add made-up reviews. Star ratings appear on the watch cards, under the watch name, and in Google search results only once a watch has real reviews.
+
+## Founding Edition (first 50 watches)
+
+The first 50 watches sold on the website, counted together across all models (every single watch counts as 1), are $1,195 instead of $1,395 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
+
+**After each founding order you confirm:**
+1. Give each founding watch the next number (01, 02, …) and note it in your order sheet, with the watch's serial number.
+2. In `js/founding.js`, raise `sold` by the number of founding watches in that order (2 watches = raise it by 2, whatever the models), and raise the `?v=` number. The count on the site must always match real orders: showing fewer left than is true is against US consumer law.
+3. Have the number printed on that watch's certificate and warranty card.
+
+When `sold` reaches 50, the site switches to "Founding Edition: Sold Out" by itself. Set `active: false` to remove the offer completely. Pre-order emails for founding watches start with **FOUNDING EDITION**. A referral code on the same order is marked "not applied", because the offers can't be combined.
 
 ## Refer a Friend (Give $100, Get $100)
 

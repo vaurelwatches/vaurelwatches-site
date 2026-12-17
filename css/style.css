@@ -273,6 +273,9 @@ p { margin: 0 0 1.25rem; }
 
 .cart-count[hidden] { display: none; }
 
+/* Anything marked hidden stays hidden, whatever its layout */
+[hidden] { display: none !important; }
+
 /* ---------- Hero (home) ---------- */
 .hero {
   position: relative;
@@ -1530,3 +1533,43 @@ a.rating-line:hover { color: var(--gold); }
 @media (max-width: 760px) {
   .refer-steps { grid-template-columns: 1fr; }
 }
+
+/* ---------- Founding Edition ---------- */
+.price--founding { display: flex; align-items: baseline; gap: 0.6rem; }
+.product-info .price--founding { justify-content: center; }
+.price-regular { color: var(--grey); font-size: 0.8em; text-decoration-thickness: 1px; }
+.product-info .price--founding { margin-bottom: 0.4rem; }
+.founding-tag {
+  margin: 0 0 1.1rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.founding-box {
+  margin: 0 0 1.75rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(237, 190, 163, 0.45);
+  background: linear-gradient(135deg, rgba(237, 190, 163, 0.08), rgba(237, 190, 163, 0));
+}
+.founding-box p { margin: 0 0 0.75rem; font-size: 0.9rem; color: rgba(255, 255, 255, 0.8); }
+.founding-box .founding-title {
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+.founding-box.is-sold-out { border-color: var(--black-line); background: none; }
+.founding-meter { height: 3px; background: #2a2a2a; margin: 1rem 0 0.6rem; overflow: hidden; }
+.founding-meter span { display: block; height: 100%; min-width: 2px; background: var(--gold-gradient); }
+.founding-meter--wide { max-width: 420px; margin: 2rem auto 0.75rem; }
+.founding-count { margin: 0; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); }
+.founding-count strong { color: var(--gold); font-weight: 500; }
+.founding-box .founding-count { margin: 0; }
+.founding-section { border-bottom: 1px solid var(--black-line); background: radial-gradient(ellipse at center top, rgba(237, 190, 163, 0.08), transparent 70%); }
+.founding-lead { max-width: 640px; margin: 0 auto; font-size: 1.05rem; color: rgba(255, 255, 255, 0.8); }
+.founding-lead strong { color: var(--gold); font-weight: 400; }
+.founding-section .founding-count { margin-bottom: 2.25rem; }
+.page-note--founding { margin-top: 0.75rem; }
+.bag-total .founding-watches { letter-spacing: 0.1em; text-transform: none; font-size: 0.75rem; color: rgba(255, 255, 255, 0.6); }
+.bag-total.bag-total--credit span.founding-watches { font-size: 0.75rem; color: rgba(255, 255, 255, 0.6); }
+.bag-total.is-not-applied > span:last-child { color: var(--grey); font-size: 0.8rem; text-transform: none; }
+.referral-note { margin: -0.25rem 0 0.75rem; }
