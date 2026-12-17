@@ -15,6 +15,20 @@
   }
 
   // How each photo angle is described to visitors (and screen readers)
+  // "What's in the box" on every watch page. Add a line here when something new goes in the box.
+  var IN_THE_BOX = [
+    {
+      icon: '<circle cx="12" cy="12" r="5.5"/><path d="M9 6.8 9.8 2.5h4.4l.8 4.3M9 17.2l.8 4.3h4.4l.8-4.3M12 9.5V12l1.6 1.2"/>',
+      title: "Vaurel {name}",
+      text: "Your automatic watch, ready to wear",
+    },
+    {
+      icon: '<rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M14.5 10a3 3 0 0 1 0 4M16.8 8.5a5.5 5.5 0 0 1 0 7"/><path d="M6 10h5M6 13h3"/>',
+      title: "NFC warranty card",
+      text: "Tap it with your phone to check your watch is genuine and <a href=\"register.html\">register it</a>",
+    },
+  ];
+
   var ANGLE_LABELS = { front: "front", dial: "dial close-up", side: "side and crown", back: "case back", wrist: "on the wrist" };
 
   function angleLabel(angle) {
@@ -132,6 +146,19 @@
       return "<div><dt>" + escapeHtml(key) + "</dt><dd>" + escapeHtml(product.details[key]) + "</dd></div>";
     }).join("");
 
+    var inTheBox =
+      '<section class="in-the-box" aria-labelledby="in-the-box-title">' +
+        '<h2 id="in-the-box-title">What&rsquo;s in the Box</h2>' +
+        "<ul>" +
+          IN_THE_BOX.map(function (item) {
+            return (
+              '<li><svg class="icon" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">' + item.icon + "</svg>" +
+              "<div><strong>" + item.title.replace("{name}", name) + "</strong><span>" + item.text + "</span></div></li>"
+            );
+          }).join("") +
+        "</ul>" +
+      "</section>";
+
     root.innerHTML =
       '<nav class="breadcrumb" aria-label="Breadcrumb">' +
         '<a href="collection.html">Collection</a><span aria-hidden="true">/</span>' +
@@ -157,6 +184,7 @@
           '</ul>' +
           '<p class="bag-note">Pre-order: no payment is taken today. We will confirm availability and payment with you by email.</p>' +
           (details ? '<dl class="spec-list">' + details + "</dl>" : "") +
+          inTheBox +
         "</div>" +
       "</div>";
 

@@ -1376,3 +1376,28 @@ body.bag-open { overflow: hidden; }
 @media (max-width: 600px) {
   .register-form .form-row { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* ---------- What's in the box (watch pages) ---------- */
+.in-the-box { margin-top: 2.5rem; }
+.in-the-box h2 {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 1rem;
+}
+.in-the-box ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+.in-the-box li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--black-soft);
+  border: 1px solid var(--black-line);
+}
+.in-the-box .icon { flex: none; color: var(--gold); }
+.in-the-box strong { display: block; font-weight: 400; color: var(--white); }
+.in-the-box span { display: block; font-size: 0.85rem; color: rgba(255, 255, 255, 0.65); }
+.in-the-box a { color: var(--gold); border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
