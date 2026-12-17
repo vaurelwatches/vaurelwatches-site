@@ -122,11 +122,17 @@
     return linked ? '<a href="#reviews" class="rating-line">' + inner + "</a>" : '<p class="rating-line">' + inner + "</p>";
   }
 
+  // Heart button (js/wishlist.js)
+  function wishButton(id, extraClass, withLabel) {
+    return window.VAUREL_WISHLIST ? window.VAUREL_WISHLIST.button(id, extraClass, withLabel) : "";
+  }
+
   function cardHtml(product, headingTag) {
     var name = escapeHtml(product.name);
     var url = pageUrl(product);
     return (
       '<article class="product">' +
+        wishButton(product.id, "wish-btn--card", false) +
         '<a href="' + url + '" class="product-link">' +
           '<div class="product-image">' +
             '<img src="' + photo(product, product.angles[0], true) + '"' +
@@ -147,12 +153,23 @@
     );
   }
 
+  // My wishlist, or a wishlist someone shared (wishlist.html?share=id1,id2)
+  function sharedIds() {
+    var share = new URLSearchParams(location.search).get("share");
+    return share ? share.split(",").map(function (s) { return s.trim(); }).filter(Boolean) : null;
+  }
+  function wishlistWatches() {
+    var ids = sharedIds() || (window.VAUREL_WISHLIST ? window.VAUREL_WISHLIST.ids() : []);
+    return ids.map(function (id) { return products.filter(function (p) { return p.id === id; })[0]; }).filter(Boolean);
+  }
+
   /* ---------- Grids: <div data-product-grid="men|women|featured|related"> ---------- */
   function fillGrids(current) {
     document.querySelectorAll("[data-product-grid]").forEach(function (grid) {
       var which = grid.getAttribute("data-product-grid");
       var list;
       if (which === "featured") list = products.filter(function (p) { return p.featured; }).slice(0, 3);
+      else if (which === "wishlist") list = wishlistWatches();
       else if (which === "related") list = products.filter(function (p) { return current && p.id !== current.id && p.collection === current.collection; }).slice(0, 3);
       else list = products.filter(function (p) { return p.collection === which; });
 
@@ -252,6 +269,7 @@
           foundingBox(product) +
           '<p class="product-description">' + escapeHtml(product.description || "") + "</p>" +
           preorderButton(product, "product-detail-btn") +
+          wishButton(product.id, "wish-btn--wide btn", true) +
           '<ul class="product-perks">' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><a href="warranty.html#shipping">Free worldwide shipping</a></li>' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3.2 5 6v5.5c0 4.3 2.9 7.9 7 9.3 4.1-1.4 7-5 7-9.3V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg><a href="warranty.html#warranty">2-year warranty</a></li>' +
@@ -304,4 +322,5 @@
 
   var current = renderProductPage();
   fillGrids(current);
+  window.VAUREL_SHOP = { refresh: function () { fillGrids(current); }, wishlistWatches: wishlistWatches, sharedIds: sharedIds };
 })();
