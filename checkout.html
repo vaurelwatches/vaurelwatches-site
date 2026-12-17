@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=25">
+  <link rel="stylesheet" href="css/style.css?v=26">
 </head>
 <body>
 
@@ -117,7 +117,7 @@
                 <div class="field">
                   <label for="referral-code">Referral code <span class="optional">(optional)</span></label>
                   <input type="text" id="referral-code" name="referral" placeholder="MAYA-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16">
-                  <p class="field-hint">From a friend who owns a Vaurel: $100 off your first watch. <a href="refer.html">How it works</a></p>
+                  <p class="field-hint">From a friend who owns a Vaurel: $100 off your first watch. Not combinable with the Founding Edition price. <a href="refer.html">How it works</a></p>
                 </div>
                 <div class="field">
                   <label for="credit-code">Store credit code <span class="optional">(optional)</span></label>
@@ -152,7 +152,9 @@
             <div class="bag-total bag-total--muted"><span>Warranty</span><span><a href="warranty.html#warranty">2 years included</a></span></div>
             <div class="bag-total bag-total--muted"><span>Returns</span><span><a href="returns.html">14 days, unworn</a></span></div>
             <div class="bag-total bag-total--muted"><span>Gift wrapping</span><span>Complimentary</span></div>
-            <div class="bag-total bag-total--credit" data-referral-line hidden><span>Referral <span data-referral-code></span></span><span>&minus;$100</span></div>
+            <div class="bag-total bag-total--credit" data-founding-line hidden><span>Founding price <span class="founding-watches" data-founding-watches></span></span><span data-founding-amount></span></div>
+            <div class="bag-total bag-total--credit" data-referral-line hidden><span>Referral <span data-referral-code></span></span><span data-referral-value>&minus;$100</span></div>
+            <p class="field-hint referral-note" data-referral-note hidden>Referral codes can&rsquo;t be combined with the Founding Edition price, which already saves you more.</p>
             <div class="bag-total bag-total--credit" data-credit-line hidden><span>Store credit</span><span class="credit-note">On confirmation</span></div>
             <div class="bag-total" data-estimate-line hidden><span>Estimated total</span><span data-estimate></span></div>
             <p class="bag-note">Due today: $0. Payment is arranged once we confirm your pre-order.</p>
@@ -211,11 +213,12 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=25" defer></script>
-  <script src="js/reviews.js?v=25" defer></script>
-  <script src="js/shop.js?v=25" defer></script>
-  <script src="js/referral.js?v=25" defer></script>
-  <script src="js/cart.js?v=25" defer></script>
-  <script src="js/signup.js?v=25" defer></script>
+  <script src="js/products.js?v=26" defer></script>
+  <script src="js/founding.js?v=26" defer></script>
+  <script src="js/reviews.js?v=26" defer></script>
+  <script src="js/shop.js?v=26" defer></script>
+  <script src="js/referral.js?v=26" defer></script>
+  <script src="js/cart.js?v=26" defer></script>
+  <script src="js/signup.js?v=26" defer></script>
 </body>
 </html>
