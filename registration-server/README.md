@@ -3,6 +3,7 @@
 A small Cloudflare Worker that powers `register.html` on the website:
 
 - **Check authenticity**: anyone can enter a serial number and see whether it is a genuine Vaurel and whether it has been registered (never who registered it).
+- **Reviews**: collects customer reviews for you to approve, and checks the Verified Owner badge.
 - **Register**: the owner registers the watch with the serial number **and** the secret registration code from the warranty card. Each watch can be registered only once.
 
 Basic NFC chips (NTAG213/215/216) can be copied, so the chip alone does not prove a watch is genuine. The protection comes from three things together: every serial is on Vaurel's list, registering needs the secret code, and each serial registers only once (a copied card shows "already registered").
@@ -57,6 +58,10 @@ Those serials can now be checked and registered on the website.
 ## Looking up registrations
 
 In the Cloudflare dashboard: **Storage & Databases → KV → REGISTRY**. Each registration is stored under `reg:<serial>` with the owner's name, email, country, date of purchase, order number and registration time. To transfer a watch to a new owner (for example a gift or resale), delete its `reg:<serial>` entry so the new owner can register it.
+
+## Reviews
+
+Reviews sent from the website are saved under `review:<date>-<id>` with `"status": "pending"`. If the reviewer added a serial number and registration code that match the watch, `"verified": true`. Nothing is published automatically: to publish a review, add it to `js/reviews.js` on the website (see the main README).
 
 ## Testing
 

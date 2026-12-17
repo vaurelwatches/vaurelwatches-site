@@ -24,6 +24,8 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
 | `js/register.js`  | Watch registration page |
+| `js/reviews.js`   | **Approved customer reviews** (add new ones here) |
+| `js/product-reviews.js` | Reviews section and "Write a Review" form on watch pages |
 | `registration-server/` | The registration server (Cloudflare Worker). See its README |
 | `css/style.css`   | All styling (colours and fonts at the top)    |
 | `images/watches/` | Web copies of the watch photos, one folder per watch |
@@ -53,7 +55,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=23` and `js/...js?v=23`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=24`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=24` and `js/...js?v=24`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=25`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -64,6 +66,14 @@ The sign-up forms (Home page section and every footer) are handled by `js/signup
 Each warranty card has a serial number (for example `VRL-MEG-00123`), a secret 8-character registration code, and an NFC chip holding a link to `register.html` with both. Tapping the card opens the page, which checks that the watch is genuine and fills in the registration form.
 
 While `REGISTER_ENDPOINT` at the top of `js/register.js` is empty, the page says online checks are coming soon, and registering opens the visitor's email app with their details. To switch on automatic checks and registration, set up the server in `registration-server/` (its README explains every step), paste its address into `REGISTER_ENDPOINT`, and raise the `?v=` number.
+
+## Customer reviews
+
+Anyone can write a review on a watch page. Reviewers who add the serial number and registration code from their warranty card get a **Verified Owner** badge, and their reviews are shown first.
+
+Reviews never appear by themselves: they reach you first. While `REVIEW_ENDPOINT` at the top of `js/product-reviews.js` is empty, they arrive as emails. Once the registration server is set up, paste its address there too, and reviews are saved in Cloudflare (KV, entries starting `review:`) with the Verified Owner check already done.
+
+To publish a review, add it to the list in `js/reviews.js` (the instructions are at the top of that file) and raise the `?v=` number. Publish every genuine review, good or bad: US law (the FTC) does not allow hiding honest negative reviews. Never add made-up reviews. Star ratings appear on the watch cards, under the watch name, and in Google search results only once a watch has real reviews.
 
 ## Contact form
 
