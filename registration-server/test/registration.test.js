@@ -92,6 +92,37 @@ await test("verify: genuine and registered, no personal details", async () => {
   assert.equal(JSON.stringify(d).includes("ada"), false);
 });
 
+const goodReview = { watch: "mens-emerald-green", rating: 5, title: "Better in person", text: "The green dial changes colour in the light. Love it.", name: "Ada L.", email: "ada@example.com", country: "UK" };
+const reviews = () => [...env.REGISTRY.data.entries()].filter(([k]) => k.startsWith("review:")).map(([, v]) => JSON.parse(v));
+
+await test("review: without warranty card", async () => {
+  const r = await call("/review", { method: "POST", body: goodReview });
+  const d = await r.json();
+  assert.deepEqual([r.status, d.ok, d.verified], [200, true, false]);
+  assert.equal(reviews()[0].status, "pending");
+});
+
+await test("review: verified owner", async () => {
+  const d = await (await call("/review", { method: "POST", body: { ...goodReview, serial: "VRL-MEG-00123", code: "K7Q2XM9A" } })).json();
+  assert.equal(d.verified, true);
+  assert.equal(reviews().filter((x) => x.verified).length, 1);
+});
+
+await test("review: wrong code, or card for another watch, refused", async () => {
+  assert.equal((await call("/review", { method: "POST", body: { ...goodReview, serial: "VRL-MEG-00123", code: "AAAAAAAA" } })).status, 400);
+  const other = await call("/review", { method: "POST", body: { ...goodReview, watch: "womens-rose-pink", serial: "VRL-MEG-00123", code: "K7Q2XM9A" } });
+  assert.equal(other.status, 400);
+  assert.match((await other.json()).error, /Men’s Emerald Green/);
+  assert.equal(reviews().length, 2);
+});
+
+await test("review: missing or bad fields", async () => {
+  for (const bad of [{ rating: 0 }, { rating: 6 }, { rating: 4.5 }, { title: "" }, { text: "Too short" }, { name: "" }, { email: "x" }, { watch: "rolex" }]) {
+    assert.equal((await call("/review", { method: "POST", body: { ...goodReview, ...bad } })).status, 400, JSON.stringify(bad));
+  }
+  assert.equal(reviews().length, 2);
+});
+
 await test("other websites refused", async () => {
   assert.equal((await call("/verify?serial=VRL-MEG-00123", { origin: "https://evil.example" })).status, 403);
   const pre = await handleRequest(new Request("https://reg.example/register", { method: "OPTIONS", headers: { Origin: ORIGIN } }), env);

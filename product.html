@@ -49,6 +49,87 @@
       </div>
     </div>
 
+    <!-- Customer reviews: filled in by js/product-reviews.js from js/reviews.js -->
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title" hidden>
+      <div class="container">
+        <div class="reviews-head">
+          <div>
+            <span class="eyebrow">Customer Reviews</span>
+            <h2 class="section-title" id="reviews-title">Reviews</h2>
+          </div>
+          <button type="button" class="btn" id="review-toggle" aria-expanded="false" aria-controls="review-form">Write a Review</button>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-summary" id="reviews-summary"></div>
+          <div>
+            <form id="review-form" class="form review-form" novalidate hidden>
+              <h3 class="review-form-title">Write a Review</h3>
+              <fieldset class="field star-input">
+                <legend>Your rating</legend>
+                <div class="star-choices">
+                  <input type="radio" name="rating" id="rate-5" value="5"><label for="rate-5" title="5 stars"><span class="visually-hidden">5 stars</span></label>
+                  <input type="radio" name="rating" id="rate-4" value="4"><label for="rate-4" title="4 stars"><span class="visually-hidden">4 stars</span></label>
+                  <input type="radio" name="rating" id="rate-3" value="3"><label for="rate-3" title="3 stars"><span class="visually-hidden">3 stars</span></label>
+                  <input type="radio" name="rating" id="rate-2" value="2"><label for="rate-2" title="2 stars"><span class="visually-hidden">2 stars</span></label>
+                  <input type="radio" name="rating" id="rate-1" value="1"><label for="rate-1" title="1 star"><span class="visually-hidden">1 star</span></label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="review-title">Headline</label>
+                <input type="text" id="review-title" name="title" maxlength="80" placeholder="Sum it up in a few words" required>
+              </div>
+              <div class="field">
+                <label for="review-text">Your review</label>
+                <textarea id="review-text" name="text" maxlength="1500" placeholder="How does it look and feel? How do you wear it?" required></textarea>
+                <p class="field-hint"><span data-review-count>0</span> / 1500</p>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="review-name">Name</label>
+                  <input type="text" id="review-name" name="name" autocomplete="name" maxlength="80" required>
+                </div>
+                <div class="field">
+                  <label for="review-email">Email <span class="optional">(never shown)</span></label>
+                  <input type="email" id="review-email" name="email" autocomplete="email" maxlength="200" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="review-country">Country <span class="optional">(optional)</span></label>
+                <input type="text" id="review-country" name="country" autocomplete="country-name" maxlength="80">
+              </div>
+
+              <div class="verify-box">
+                <p class="verify-box-title"><span class="verified-badge">Verified Owner</span> Own this watch?</p>
+                <p>Add the serial number and registration code from your warranty card to earn the Verified Owner badge. Verified reviews are shown first.</p>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="review-serial">Serial number <span class="optional">(optional)</span></label>
+                    <input type="text" id="review-serial" name="serial" placeholder="VRL-MEG-00123" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20">
+                  </div>
+                  <div class="field">
+                    <label for="review-code">Registration code <span class="optional">(optional)</span></label>
+                    <input type="text" id="review-code" name="code" placeholder="K7Q2-XM9A" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12">
+                  </div>
+                </div>
+              </div>
+
+              <label class="check">
+                <input type="checkbox" name="honest" required>
+                <span>This review is my honest experience. If I received this watch free from Vaurel or I am connected to Vaurel, I have said so in my review.</span>
+              </label>
+
+              <button type="submit" class="btn btn--solid">Submit Review</button>
+              <p class="review-message" id="review-message" role="status" aria-live="polite"></p>
+              <p class="form-note">We read every review before it appears, usually within 3 business days, and publish all genuine reviews, positive or negative. Your name (shown as first name and last initial) and country appear with your review. See our <a href="privacy.html#reviews">Privacy Policy</a>.</p>
+            </form>
+
+            <div class="review-list" id="review-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section--soft related">
       <div class="container">
         <div class="center" style="margin-bottom: 3rem;">
@@ -111,8 +192,10 @@
   </footer>
 
   <script src="js/products.js?v=24" defer></script>
+  <script src="js/reviews.js?v=24" defer></script>
   <script src="js/shop.js?v=24" defer></script>
   <script src="js/cart.js?v=24" defer></script>
   <script src="js/signup.js?v=24" defer></script>
+  <script src="js/product-reviews.js?v=24" defer></script>
 </body>
 </html>

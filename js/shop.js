@@ -60,6 +60,19 @@
     );
   }
 
+  // Star rating line, shown only once a watch has approved reviews (js/reviews.js)
+  function ratingLine(product, linked) {
+    var tools = window.VAUREL_REVIEW_TOOLS;
+    var s = tools ? tools.summary(product.id) : { count: 0 };
+    if (!s.count) {
+      return linked ? '<a href="#reviews" class="rating-line rating-line--empty">Be the first to write a review</a>' : "";
+    }
+    var label = "Rated " + s.average + " out of 5, " + s.count + (s.count === 1 ? " review" : " reviews");
+    var inner = tools.stars(s.average, linked ? 16 : 13, label) +
+      '<span class="rating-count" aria-hidden="true">' + s.average.toFixed(1) + " (" + s.count + ")</span>";
+    return linked ? '<a href="#reviews" class="rating-line">' + inner + "</a>" : '<p class="rating-line">' + inner + "</p>";
+  }
+
   function cardHtml(product, headingTag) {
     var name = escapeHtml(product.name);
     var url = pageUrl(product);
@@ -76,6 +89,7 @@
         '<div class="product-info">' +
           '<span class="product-tag">' + escapeHtml(collectionLabel(product)) + " &middot; " + escapeHtml(product.type) + "</span>" +
           "<" + headingTag + ' class="product-name"><a href="' + url + '">' + name + "</a></" + headingTag + ">" +
+          ratingLine(product, false) +
           '<p class="product-price">' + money.format(product.price) + "</p>" +
           preorderButton(product, "product-btn") +
         "</div>" +
@@ -173,6 +187,7 @@
         '<div class="product-summary">' +
           '<span class="eyebrow">' + label + " &middot; " + escapeHtml(product.type) + "</span>" +
           "<h1>" + name + "</h1>" +
+          ratingLine(product, true) +
           '<p class="product-detail-price">' + money.format(product.price) + "</p>" +
           '<p class="product-description">' + escapeHtml(product.description || "") + "</p>" +
           preorderButton(product, "product-detail-btn") +

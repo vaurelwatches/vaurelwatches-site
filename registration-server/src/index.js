@@ -2,12 +2,14 @@
    Vaurel watch registration server (Cloudflare Worker + KV)
    GET  /verify?serial=VRL-MEG-00123     Is this a genuine Vaurel serial? Registered yet?
    POST /register                        Register a watch for its 2-year warranty.
+   POST /review                          Send a customer review for Vaurel to approve.
 
    Data lives in the KV namespace bound as REGISTRY:
      serial:<SERIAL>  {"model":"MEG","code":"K7Q2XM9A"}   issued serials (uploaded by Vaurel)
      reg:<SERIAL>     {"name":...,"email":...,...}         registrations
+     review:<date>-<id> {"watch":...,"rating":...,...}     reviews waiting for approval
    ========================================================================== */
-import { normaliseSerial, normaliseCode, modelFor } from "./watches.js";
+import { normaliseSerial, normaliseCode, modelFor, MODEL_CODES } from "./watches.js";
 
 const DEFAULT_ORIGINS = "https://vaurelwatches.github.io";
 const RATE_LIMIT = 30;                 // requests per visitor...
@@ -106,6 +108,55 @@ async function register(request, env, origin) {
   return json(200, { ok: true, serial, model: modelFor(serial) }, origin);
 }
 
+const WATCH_IDS = Object.values(MODEL_CODES).map((m) => m.id);
+
+async function review(request, env, origin) {
+  let body;
+  try {
+    const raw = await request.text();
+    if (raw.length > 6000) return json(413, { error: "That review is too long." }, origin);
+    body = JSON.parse(raw);
+  } catch {
+    return json(400, { error: "Invalid request." }, origin);
+  }
+  const watch = text(body.watch, 60);
+  const rating = Number(body.rating);
+  const title = text(body.title, 80);
+  const reviewText = typeof body.text === "string" ? body.text.replace(/\r/g, "").trim().slice(0, 1500) : "";
+  const name = text(body.name, 80);
+  const email = text(body.email, 200);
+  const country = text(body.country, 80);
+  if (!WATCH_IDS.includes(watch)) return json(400, { error: "Please choose a watch to review." }, origin);
+  if (!Number.isInteger(rating) || rating < 1 || rating > 5) return json(400, { error: "Please choose a star rating." }, origin);
+  if (!title) return json(400, { error: "Please add a headline." }, origin);
+  if (reviewText.length < 20) return json(400, { error: "Please write a little more about your watch (at least 20 characters)." }, origin);
+  if (!name) return json(400, { error: "Please enter your name." }, origin);
+  if (!EMAIL_RE.test(email)) return json(400, { error: "Please enter a valid email address." }, origin);
+
+  // Verified Owner: the serial and code must match, and be for this watch
+  let verified = false;
+  let serial = null;
+  if (body.serial || body.code) {
+    serial = normaliseSerial(body.serial);
+    const code = normaliseCode(body.code);
+    const issued = serial && code ? await env.REGISTRY.get("serial:" + serial, "json") : null;
+    if (!issued || !sameCode(issued.code, code)) {
+      return json(400, { error: "We couldn’t match that serial number and registration code. Please check your warranty card, or leave both empty to send your review without the Verified Owner badge." }, origin);
+    }
+    if (modelFor(serial).id !== watch) {
+      return json(400, { error: "That warranty card is for the " + modelFor(serial).name + ". Please review it on that watch’s page." }, origin);
+    }
+    verified = true;
+  }
+
+  const now = new Date().toISOString();
+  const id = now.slice(0, 10) + "-" + crypto.randomUUID().slice(0, 8);
+  await env.REGISTRY.put("review:" + id, JSON.stringify({
+    id, watch, rating, title, text: reviewText, name, email, country, verified, serial, status: "pending", submittedAt: now,
+  }));
+  return json(200, { ok: true, verified }, origin);
+}
+
 export async function handleRequest(request, env) {
   const origin = allowedOrigin(request, env);
   if (request.method === "OPTIONS") {
@@ -119,6 +170,7 @@ export async function handleRequest(request, env) {
   try {
     if (request.method === "GET" && url.pathname === "/verify") return await verify(url, env, origin);
     if (request.method === "POST" && url.pathname === "/register") return await register(request, env, origin);
+    if (request.method === "POST" && url.pathname === "/review") return await review(request, env, origin);
     return json(404, { error: "Not found." }, origin);
   } catch (err) {
     console.error("Registration error:", err && err.message);
