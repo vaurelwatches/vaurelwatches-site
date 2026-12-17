@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="css/style.css?v=25">
 </head>
 <body>
 
@@ -24,6 +24,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="men.html">Shop Men</a></li>
             <li><a href="women.html">Shop Women</a></li>
+            <li><a href="refer.html">Refer a Friend</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
@@ -111,6 +112,20 @@
                 <p class="field-hint">Sending it straight to the recipient? Enter their name and address in Shipping Address above.</p>
               </div>
 
+              <h2 class="checkout-heading">Referral &amp; Store Credit</h2>
+              <div class="form-row">
+                <div class="field">
+                  <label for="referral-code">Referral code <span class="optional">(optional)</span></label>
+                  <input type="text" id="referral-code" name="referral" placeholder="MAYA-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16">
+                  <p class="field-hint">From a friend who owns a Vaurel: $100 off your first watch. <a href="refer.html">How it works</a></p>
+                </div>
+                <div class="field">
+                  <label for="credit-code">Store credit code <span class="optional">(optional)</span></label>
+                  <input type="text" id="credit-code" name="credit" placeholder="CREDIT-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80">
+                  <p class="field-hint">Earned by referring a friend. Separate several codes with commas.</p>
+                </div>
+              </div>
+
               <div class="field">
                 <label for="notes">Notes (optional)</label>
                 <textarea id="notes" name="notes" rows="3" placeholder="Strap size, delivery instructions…"></textarea>
@@ -137,6 +152,9 @@
             <div class="bag-total bag-total--muted"><span>Warranty</span><span><a href="warranty.html#warranty">2 years included</a></span></div>
             <div class="bag-total bag-total--muted"><span>Returns</span><span><a href="returns.html">14 days, unworn</a></span></div>
             <div class="bag-total bag-total--muted"><span>Gift wrapping</span><span>Complimentary</span></div>
+            <div class="bag-total bag-total--credit" data-referral-line hidden><span>Referral <span data-referral-code></span></span><span>&minus;$100</span></div>
+            <div class="bag-total bag-total--credit" data-credit-line hidden><span>Store credit</span><span class="credit-note">On confirmation</span></div>
+            <div class="bag-total" data-estimate-line hidden><span>Estimated total</span><span data-estimate></span></div>
             <p class="bag-note">Due today: $0. Payment is arranged once we confirm your pre-order.</p>
           </aside>
         </div>
@@ -193,10 +211,11 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=24" defer></script>
-  <script src="js/reviews.js?v=24" defer></script>
-  <script src="js/shop.js?v=24" defer></script>
-  <script src="js/cart.js?v=24" defer></script>
-  <script src="js/signup.js?v=24" defer></script>
+  <script src="js/products.js?v=25" defer></script>
+  <script src="js/reviews.js?v=25" defer></script>
+  <script src="js/shop.js?v=25" defer></script>
+  <script src="js/referral.js?v=25" defer></script>
+  <script src="js/cart.js?v=25" defer></script>
+  <script src="js/signup.js?v=25" defer></script>
 </body>
 </html>

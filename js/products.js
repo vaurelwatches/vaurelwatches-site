@@ -137,3 +137,8 @@ window.VAUREL_PRODUCTS = [
 // Photo version: raise this number whenever you replace watch photos (keeping the same
 // file names), so visitors' browsers load the new photos instead of saved old copies.
 window.VAUREL_PHOTO_VERSION = 2;
+
+// The address of the Vaurel server (registration-server/ in this repository), e.g.
+// "https://vaurel-registration.your-name.workers.dev". It powers watch registration,
+// reviews and referral codes. While it is empty, those forms send an email instead.
+window.VAUREL_SERVER = "";

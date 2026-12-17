@@ -2,18 +2,16 @@
    Vaurel — reviews on the watch page (product.html)
    Shows the approved reviews from js/reviews.js and the "Write a Review" form.
 
-   REVIEW_ENDPOINT: the address of the Vaurel registration server
-   (registration-server/), the same one as in js/register.js. While it is
-   empty, sending a review opens the visitor's email app with their review,
-   addressed to REVIEW_EMAIL.
+   The server address is set once, as VAUREL_SERVER at the bottom of
+   js/products.js. While it is empty, sending a review opens the visitor's
+   email app with their review, addressed to REVIEW_EMAIL.
    ========================================================================== */
 (function () {
   "use strict";
 
-  var REVIEW_ENDPOINT = "";
   var REVIEW_EMAIL = "vaurelwatches@gmail.com";
   var SHOW_FIRST = 5;
-  var endpoint = (window.VAUREL_REVIEW_ENDPOINT || REVIEW_ENDPOINT).replace(/\/+$/, "");
+  var endpoint = (window.VAUREL_REVIEW_ENDPOINT || window.VAUREL_SERVER || "").replace(/\/+$/, "");
 
   var section = document.getElementById("reviews");
   var tools = window.VAUREL_REVIEW_TOOLS;
