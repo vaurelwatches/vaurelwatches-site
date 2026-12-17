@@ -43,7 +43,7 @@ Ask the supplier to **lock** each chip after writing it (make it read-only), so 
 2. In this folder, run `npx wrangler@4 login` and allow access in the browser window.
 3. Run `npx wrangler@4 kv namespace create REGISTRY`. Copy the `id` it prints into `wrangler.toml`, in place of `PASTE_KV_NAMESPACE_ID_HERE`.
 4. Run `npm run deploy`. It prints the server's address, e.g. `https://vaurel-registration.your-name.workers.dev`.
-5. On the website, paste that address into `REGISTER_ENDPOINT` at the top of `js/register.js`, and raise the `?v=` number on every page (see the main README).
+5. On the website, paste that address into `VAUREL_SERVER` at the bottom of `js/products.js`, and raise the `?v=` number on every page (see the main README).
 
 If you later use your own domain (e.g. vaurel.com), add it to `ALLOWED_ORIGINS` in `wrangler.toml` and run `npm run deploy` again.
 

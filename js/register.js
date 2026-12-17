@@ -3,18 +3,16 @@
    Tapping the NFC warranty card opens register.html?s=<serial>&c=<code>.
    The page checks the serial is genuine and fills in the registration form.
 
-   REGISTER_ENDPOINT: the address of the Vaurel registration server
-   (registration-server/ in this repository), e.g.
-   "https://vaurel-registration.<your-name>.workers.dev". While it is empty,
-   the check explains that online checks are coming soon, and the form opens
-   the visitor's email app with their registration details.
+   The server address is set once, as VAUREL_SERVER at the bottom of
+   js/products.js. While it is empty, the check explains that online checks
+   are coming soon, and the form opens the visitor's email app with their
+   registration details.
    ========================================================================== */
 (function () {
   "use strict";
 
-  var REGISTER_ENDPOINT = "";
   var REGISTER_EMAIL = "vaurelwatches@gmail.com";
-  var endpoint = (window.VAUREL_REGISTER_ENDPOINT || REGISTER_ENDPOINT).replace(/\/+$/, "");
+  var endpoint = (window.VAUREL_REGISTER_ENDPOINT || window.VAUREL_SERVER || "").replace(/\/+$/, "");
 
   var VALID_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   var MODELS = { MEG: 1, MMB: 1, MOB: 1, MSI: 1, MEB: 1, WBI: 1, WRP: 1, WMB: 1, WEG: 1, WEB: 1 };

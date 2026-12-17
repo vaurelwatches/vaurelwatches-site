@@ -44,3 +44,26 @@ export function normaliseCode(input) {
   const compact = input.toUpperCase().replace(/[^A-Z0-9]/g, "");
   return /^[A-Z0-9]{8}$/.test(compact) ? compact : null;
 }
+
+// Referral codes: first name + 4 characters, e.g. MAYA-7Q2K
+export function referralPrefix(name) {
+  const first = String(name || "").trim().split(/\s+/)[0] || "";
+  const letters = first.normalize("NFD").replace(/[^A-Za-z]/g, "").toUpperCase().slice(0, 10);
+  return letters.length >= 2 ? letters : "VAUREL";
+}
+
+export function normaliseReferral(input) {
+  if (typeof input !== "string") return null;
+  const m = input.toUpperCase().replace(/\s+/g, "").match(/^([A-Z]{2,10})-?([A-Z0-9]{4})$/);
+  return m ? m[1] + "-" + m[2] : null;
+}
+
+export function randomChars(n) {
+  const limit = 256 - (256 % CODE_ALPHABET.length);
+  let out = "";
+  while (out.length < n) {
+    const [b] = crypto.getRandomValues(new Uint8Array(1));
+    if (b < limit) out += CODE_ALPHABET[b % CODE_ALPHABET.length];
+  }
+  return out;
+}

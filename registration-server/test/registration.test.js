@@ -1,7 +1,7 @@
 // Run with: npm test   (uses a pretend KV store; touches nothing real)
 import assert from "node:assert/strict";
 import { handleRequest } from "../src/index.js";
-import { normaliseSerial, normaliseCode } from "../src/watches.js";
+import { normaliseSerial, normaliseCode, referralPrefix, normaliseReferral } from "../src/watches.js";
 
 class MemoryKV {
   constructor() { this.data = new Map(); }
@@ -35,6 +35,10 @@ await test("serial and code tidy-up", () => {
   assert.equal(normaliseSerial("VRL-MEG-123"), null);
   assert.equal(normaliseCode("k7q2-xm9a"), "K7Q2XM9A");
   assert.equal(normaliseCode("short"), null);
+  assert.equal(referralPrefix("  léa marie "), "LEA");
+  assert.equal(referralPrefix("李"), "VAUREL");
+  assert.equal(normaliseReferral(" maya-7q2k "), "MAYA-7Q2K");
+  assert.equal(normaliseReferral("maya7q2k"), "MAYA-7Q2K");
 });
 
 await test("verify: bad format", async () => {
@@ -121,6 +125,25 @@ await test("review: missing or bad fields", async () => {
     assert.equal((await call("/review", { method: "POST", body: { ...goodReview, ...bad } })).status, 400, JSON.stringify(bad));
   }
   assert.equal(reviews().length, 2);
+});
+
+await test("referral: owner gets a code, same code the second time", async () => {
+  const owner = { name: "Maya Kerr", email: "maya@example.com", serial: "VRL-MEG-00123", code: "K7Q2-XM9A" };
+  const first = await (await call("/referral-code", { method: "POST", body: owner })).json();
+  assert.match(first.referralCode, /^MAYA-[A-Z2-9]{4}$/);
+  const again = await (await call("/referral-code", { method: "POST", body: { ...owner, name: "Someone Else" } })).json();
+  assert.equal(again.referralCode, first.referralCode);
+  assert.equal(again.existing, true);
+  const check = await (await call("/referral?code=" + first.referralCode.toLowerCase())).json();
+  assert.deepEqual([check.valid, check.firstName], [true, "Maya"]);
+  assert.equal(JSON.stringify(check).includes("maya@"), false, "email never revealed");
+});
+
+await test("referral: wrong code or missing details refused; unknown code invalid", async () => {
+  assert.equal((await call("/referral-code", { method: "POST", body: { name: "X", email: "x@example.com", serial: "VRL-MEG-00123", code: "AAAAAAAA" } })).status, 404);
+  assert.equal((await call("/referral-code", { method: "POST", body: { name: "X", email: "x@example.com" } })).status, 400);
+  assert.equal((await (await call("/referral?code=NOPE-1234")).json()).valid, false);
+  assert.equal((await (await call("/referral?code=<script>")).json()).valid, false);
 });
 
 await test("other websites refused", async () => {

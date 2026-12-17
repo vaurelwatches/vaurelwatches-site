@@ -137,6 +137,7 @@
     });
     document.querySelectorAll("[data-bag-empty]").forEach(function (el) { el.hidden = !empty; });
     document.querySelectorAll("[data-bag-filled]").forEach(function (el) { el.hidden = empty; });
+    window.dispatchEvent(new Event("vaurel:bag-change"));
   }
 
   /* ---------- Slide-out bag panel ---------- */
@@ -227,6 +228,30 @@
       giftNote.addEventListener("input", function () { giftCount.textContent = giftNote.value.length; });
     }
 
+    // Referral and store credit codes
+    var referralInput = document.getElementById("referral-code");
+    var creditInput = document.getElementById("credit-code");
+    var tidyReferral = window.VAUREL_REFERRAL ? window.VAUREL_REFERRAL.tidy : function (c) { return c ? String(c).trim().toUpperCase() : null; };
+    function referralCode() { return referralInput ? tidyReferral(referralInput.value) : null; }
+    function updateCredits() {
+      var ref = referralCode();
+      var credit = creditInput && creditInput.value.trim();
+      document.querySelectorAll("[data-referral-line]").forEach(function (el) { el.hidden = !ref; });
+      document.querySelectorAll("[data-referral-code]").forEach(function (el) { el.textContent = ref || ""; });
+      document.querySelectorAll("[data-credit-line]").forEach(function (el) { el.hidden = !credit; });
+      document.querySelectorAll("[data-estimate-line]").forEach(function (el) { el.hidden = !ref; });
+      document.querySelectorAll("[data-estimate]").forEach(function (el) { el.textContent = money.format(Math.max(0, subtotal() - 100)); });
+    }
+    if (referralInput) {
+      var saved = window.VAUREL_REFERRAL && window.VAUREL_REFERRAL.get();
+      if (saved && !referralInput.value) referralInput.value = saved;
+      referralInput.addEventListener("input", updateCredits);
+      referralInput.addEventListener("blur", function () { var c = referralCode(); if (c) referralInput.value = c; });
+    }
+    if (creditInput) creditInput.addEventListener("input", updateCredits);
+    updateCredits();
+    window.addEventListener("vaurel:bag-change", updateCredits);
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!items.length) return;
@@ -248,6 +273,15 @@
         "Shipping address: " + data.get("address") + ", " + data.get("city") + ", " + data.get("country"),
         "Notes: " + (data.get("notes") || "-")
       ];
+      var ref = referralCode();
+      var credit = (data.get("credit") || "").trim().toUpperCase();
+      if (ref || credit) {
+        var afterSubtotal = body.findIndex(function (line) { return line.indexOf("Subtotal:") === 0; }) + 1;
+        body.splice(afterSubtotal, 0,
+          "Referral code: " + (ref ? ref + " ($100 off the first watch, if confirmed)" : "-"),
+          "Store credit code(s): " + (credit || "-"),
+          "");
+      }
       if (data.get("gift")) {
         body.splice(2, 0,
           "*** GIFT ORDER ***",
@@ -270,6 +304,8 @@
 
     done.querySelector("[data-clear]").addEventListener("click", function () {
       clear();
+      // A referral is for the first order only
+      if (referralCode() && window.VAUREL_REFERRAL) window.VAUREL_REFERRAL.clear();
       window.location.href = "index.html";
     });
   }

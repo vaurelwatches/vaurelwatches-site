@@ -3,13 +3,17 @@
    GET  /verify?serial=VRL-MEG-00123     Is this a genuine Vaurel serial? Registered yet?
    POST /register                        Register a watch for its 2-year warranty.
    POST /review                          Send a customer review for Vaurel to approve.
+   POST /referral-code                   An owner gets their "Give $100, Get $100" code.
+   GET  /referral?code=MAYA-7Q2K         Is this a real referral code? (first name only)
 
    Data lives in the KV namespace bound as REGISTRY:
      serial:<SERIAL>  {"model":"MEG","code":"K7Q2XM9A"}   issued serials (uploaded by Vaurel)
      reg:<SERIAL>     {"name":...,"email":...,...}         registrations
      review:<date>-<id> {"watch":...,"rating":...,...}     reviews waiting for approval
+     ref:<CODE>       {"serial":...,"name":...,"email":...}  referral codes
+     refserial:<SERIAL> "<CODE>"                             one code per watch
    ========================================================================== */
-import { normaliseSerial, normaliseCode, modelFor, MODEL_CODES } from "./watches.js";
+import { normaliseSerial, normaliseCode, modelFor, MODEL_CODES, referralPrefix, normaliseReferral, randomChars } from "./watches.js";
 
 const DEFAULT_ORIGINS = "https://vaurelwatches.github.io";
 const RATE_LIMIT = 30;                 // requests per visitor...
@@ -157,6 +161,49 @@ async function review(request, env, origin) {
   return json(200, { ok: true, verified }, origin);
 }
 
+async function referralCode(request, env, origin) {
+  let body;
+  try {
+    const raw = await request.text();
+    if (raw.length > 2000) return json(413, { error: "That request is too large." }, origin);
+    body = JSON.parse(raw);
+  } catch {
+    return json(400, { error: "Invalid request." }, origin);
+  }
+  const serial = normaliseSerial(body.serial);
+  const code = normaliseCode(body.code);
+  const name = text(body.name, 120);
+  const email = text(body.email, 200);
+  if (!name) return json(400, { error: "Please enter your name." }, origin);
+  if (!EMAIL_RE.test(email)) return json(400, { error: "Please enter a valid email address." }, origin);
+  if (!serial || !code) return json(400, { error: "Please enter the serial number and registration code from your warranty card." }, origin);
+  const issued = await env.REGISTRY.get("serial:" + serial, "json");
+  if (!issued || !sameCode(issued.code, code)) {
+    return json(404, { error: "We couldn’t match that serial number and registration code. Please check your warranty card, or email vaurelwatches@gmail.com." }, origin);
+  }
+  // One code per watch: asking again returns the same code
+  const existing = await env.REGISTRY.get("refserial:" + serial);
+  if (existing) return json(200, { ok: true, referralCode: existing, existing: true }, origin);
+
+  const prefix = referralPrefix(name);
+  let referral = null;
+  for (let i = 0; i < 8 && !referral; i++) {
+    const candidate = prefix + "-" + randomChars(4);
+    if (!(await env.REGISTRY.get("ref:" + candidate))) referral = candidate;
+  }
+  if (!referral) return json(500, { error: "Please try again." }, origin);
+  await env.REGISTRY.put("ref:" + referral, JSON.stringify({ code: referral, serial, name, email, createdAt: new Date().toISOString() }));
+  await env.REGISTRY.put("refserial:" + serial, referral);
+  return json(200, { ok: true, referralCode: referral, existing: false }, origin);
+}
+
+async function checkReferral(url, env, origin) {
+  const code = normaliseReferral(url.searchParams.get("code") || "");
+  const found = code ? await env.REGISTRY.get("ref:" + code, "json") : null;
+  if (!found) return json(200, { valid: false }, origin);
+  return json(200, { valid: true, code, firstName: found.name.split(" ")[0] }, origin);
+}
+
 export async function handleRequest(request, env) {
   const origin = allowedOrigin(request, env);
   if (request.method === "OPTIONS") {
@@ -171,6 +218,8 @@ export async function handleRequest(request, env) {
     if (request.method === "GET" && url.pathname === "/verify") return await verify(url, env, origin);
     if (request.method === "POST" && url.pathname === "/register") return await register(request, env, origin);
     if (request.method === "POST" && url.pathname === "/review") return await review(request, env, origin);
+    if (request.method === "POST" && url.pathname === "/referral-code") return await referralCode(request, env, origin);
+    if (request.method === "GET" && url.pathname === "/referral") return await checkReferral(url, env, origin);
     return json(404, { error: "Not found." }, origin);
   } catch (err) {
     console.error("Registration error:", err && err.message);

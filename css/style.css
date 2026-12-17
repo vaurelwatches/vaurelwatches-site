@@ -1488,3 +1488,45 @@ a.rating-line:hover { color: var(--gold); }
 @media (max-width: 600px) {
   .review-form .form-row { grid-template-columns: 1fr; gap: 0; }
 }
+
+/* ---------- Refer a Friend ---------- */
+.refer-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
+.refer-steps li { text-align: center; }
+.refer-step-number {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 3rem; height: 3rem; border: 1px solid var(--gold); border-radius: 50%;
+  font-family: var(--font-display); font-size: 1.4rem; color: var(--gold); margin-bottom: 1.25rem;
+}
+.refer-steps h2 { font-size: 1.6rem; margin: 0 0 0.5rem; }
+.refer-steps p { color: rgba(255, 255, 255, 0.75); margin: 0 auto; max-width: 320px; }
+.refer-rules { padding-left: 1.2rem; margin: 0 0 1.5rem; }
+.refer-rules li { color: rgba(255, 255, 255, 0.8); margin-bottom: 0.75rem; }
+.refer-rules li::marker { color: var(--gold); }
+#refer-form h2, .refer-result .eyebrow { display: block; }
+#refer-form h2 { margin-bottom: 1.75rem; }
+.refer-result:focus { outline: none; }
+.refer-code { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 3rem); letter-spacing: 0.08em; color: var(--gold); margin: 0.25rem 0 0.5rem; }
+.refer-existing { color: rgba(255, 255, 255, 0.65); font-size: 0.85rem; margin: 0 0 1rem; }
+.refer-link-label { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); margin: 1.5rem 0 0.4rem; }
+.refer-link { font-size: 0.9rem; color: rgba(255, 255, 255, 0.85); overflow-wrap: anywhere; margin: 0 0 1.5rem; padding: 0.75rem 1rem; border: 1px solid var(--black-line); }
+.refer-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* Referral at checkout */
+.bag-total.bag-total--credit span[data-referral-code] { font-size: inherit; letter-spacing: 0.15em; color: rgba(255, 255, 255, 0.7); margin-left: 0.35rem; }
+.bag-total--credit > span:last-child { white-space: nowrap; }
+.bag-total.bag-total--credit span.credit-note { font-size: 0.8rem; letter-spacing: 0.1em; text-transform: none; color: rgba(255, 255, 255, 0.7); }
+
+/* "You've been referred" banner */
+.referral-banner {
+  position: fixed; left: 50%; bottom: 1.25rem; z-index: 150; transform: translateX(-50%);
+  width: min(640px, calc(100% - 2rem));
+  display: flex; align-items: flex-start; gap: 1rem;
+  padding: 1rem 1.25rem; background: var(--black-soft); border: 1px solid var(--gold);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+.referral-banner p { margin: 0; font-size: 0.9rem; color: rgba(255, 255, 255, 0.9); }
+.referral-banner button { flex: none; background: none; border: 0; color: var(--gold); font-size: 1.5rem; line-height: 1; cursor: pointer; padding: 0 0.25rem; }
+
+@media (max-width: 760px) {
+  .refer-steps { grid-template-columns: 1fr; }
+}

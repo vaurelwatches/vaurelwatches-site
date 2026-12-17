@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Refer a Friend: Give $100, Get $100 | Vaurel</title>
+  <meta name="description" content="Refer a friend to Vaurel: they get $100 off their first watch, and you get $100 in store credit.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=25">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">VAUREL</a>
+      <div class="header-actions">
+        <nav aria-label="Main">
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+          <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="men.html">Shop Men</a></li>
+            <li><a href="women.html">Shop Women</a></li>
+            <li><a href="refer.html">Refer a Friend</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="checkout.html" class="cart-toggle" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Refer a Friend</span>
+        <h1>Give $100, Get $100</h1>
+        <p>Share Vaurel with someone special. Your friend gets $100 off their first watch, and you get $100 in store credit when they keep it.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <ol class="refer-steps">
+          <li>
+            <span class="refer-step-number">1</span>
+            <h2>Get your code</h2>
+            <p>Own a Vaurel? Enter the details from your warranty card below to get your personal code and link.</p>
+          </li>
+          <li>
+            <span class="refer-step-number">2</span>
+            <h2>Share it</h2>
+            <p>Your friend uses your link, or enters your code at checkout, and gets $100 off their first Vaurel.</p>
+          </li>
+          <li>
+            <span class="refer-step-number">3</span>
+            <h2>Get $100</h2>
+            <p>Once their watch is delivered and their 14-day return window has passed, we email you a $100 store credit code.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container register-layout">
+        <div class="register-panel">
+          <h2>The Details</h2>
+          <ul class="refer-rules">
+            <li>Referral codes are for Vaurel owners, one code per watch.</li>
+            <li>Your friend must be a new Vaurel customer, and the $100 applies to their first order.</li>
+            <li>You can&rsquo;t refer yourself: your friend needs their own name, email, shipping address and payment card.</li>
+            <li>Your $100 credit is sent once your friend&rsquo;s watch is delivered and not returned within 14 days.</li>
+            <li>There&rsquo;s no limit: refer five friends, earn $500. Credit codes can be combined and are valid for 12 months.</li>
+            <li>Sharing your code online? Please mention that you get a reward, for example &ldquo;I get store credit if you buy one.&rdquo;</li>
+          </ul>
+          <p class="form-note">Full rules in our <a href="terms.html#referrals">Terms &amp; Conditions</a>.</p>
+        </div>
+
+        <div>
+          <form id="refer-form" class="form" novalidate>
+            <h2>Get Your Code</h2>
+            <div class="form-row">
+              <div class="field">
+                <label for="refer-name">Full name</label>
+                <input type="text" id="refer-name" name="name" autocomplete="name" maxlength="120" required>
+              </div>
+              <div class="field">
+                <label for="refer-email">Email</label>
+                <input type="email" id="refer-email" name="email" autocomplete="email" maxlength="200" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="refer-serial">Serial number</label>
+                <input type="text" id="refer-serial" name="serial" placeholder="VRL-MEG-00123" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" required>
+              </div>
+              <div class="field">
+                <label for="refer-code">Registration code</label>
+                <input type="text" id="refer-code" name="code" placeholder="K7Q2-XM9A" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" required>
+              </div>
+            </div>
+            <p class="field-hint">Both are printed on the warranty card that came with your watch.</p>
+            <button type="submit" class="btn btn--solid">Get My Code</button>
+            <p id="refer-message" class="register-message" role="status" aria-live="polite"></p>
+          </form>
+
+          <div id="refer-result" class="form refer-result" tabindex="-1" hidden>
+            <span class="eyebrow">Your referral code</span>
+            <p class="refer-code" data-code></p>
+            <p class="refer-existing" data-existing hidden>This is the code already linked to your watch.</p>
+            <p class="refer-link-label">Your link</p>
+            <p class="refer-link" data-link></p>
+            <div class="refer-actions">
+              <button type="button" class="btn btn--solid" data-copy>Copy Link</button>
+              <button type="button" class="btn" data-share hidden>Share</button>
+              <a class="btn" data-email-share href="#">Email a Friend</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VAUREL</a>
+          <p>Automatic watches with a signature open V. Time, in a higher form.</p>
+          <p class="signup-label">Launch news</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Email address</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn--solid">Notify Me</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="men.html">Shop Men</a></li>
+            <li><a href="women.html">Shop Women</a></li>
+            <li><a href="collection.html">Full Collection</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <ul>
+            <li><a href="warranty.html">Warranty &amp; Shipping</a></li>
+            <li><a href="returns.html">Returns &amp; Exchanges</a></li>
+            <li><a href="register.html">Register Your Watch</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:vaurelwatches@gmail.com" class="icon-link"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg><span>vaurelwatches@gmail.com</span></a></li>
+            <li><a href="https://www.instagram.com/vaurelofficial/" target="_blank" rel="noopener" class="icon-link" aria-label="Vaurel on Instagram, @vaurelofficial (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" class="icon-fill"/></svg><span>@vaurelofficial</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vaurel. All rights reserved.</span>
+        <span>Crafted with precision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js?v=25" defer></script>
+  <script src="js/reviews.js?v=25" defer></script>
+  <script src="js/shop.js?v=25" defer></script>
+  <script src="js/referral.js?v=25" defer></script>
+  <script src="js/cart.js?v=25" defer></script>
+  <script src="js/signup.js?v=25" defer></script>
+  <script src="js/refer.js?v=25" defer></script>
+</body>
+</html>
