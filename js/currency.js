@@ -137,8 +137,10 @@
     (root || document).querySelectorAll("[data-usd]").forEach(paint);
     document.querySelectorAll("[data-currency-note]").forEach(function (note) {
       note.hidden = currency === "USD";
-      note.textContent = currency === "USD" ? "" :
-        "Prices are charged in US dollars. Amounts in " + name(currency) + " (" + currency + ") are approximate, at today\u2019s exchange rate.";
+      var shopOn = window.VAUREL_SHOPIFY_CHECKOUT && window.VAUREL_SHOPIFY_CHECKOUT.on();
+      note.textContent = currency === "USD" ? "" : shopOn
+        ? "Amounts in " + name(currency) + " (" + currency + ") are approximate. Secure checkout shows the exact amount in your currency."
+        : "Prices are charged in US dollars. Amounts in " + name(currency) + " (" + currency + ") are approximate, at today\u2019s exchange rate.";
     });
     document.querySelectorAll(".currency-select select").forEach(function (s) { s.value = currency; });
   }

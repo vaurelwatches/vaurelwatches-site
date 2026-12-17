@@ -194,13 +194,14 @@
         '<div class="bag-total bag-total--muted"><span>Shipping</span><span>Free worldwide</span></div>' +
         '<div class="bag-total" data-bag-total-line hidden><span>Total</span><span data-bag-total></span></div>' +
         '<p class="currency-note" data-currency-note hidden></p>' +
-        '<p class="bag-note">Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.</p>' +
+        '<p class="bag-note" data-shopify-html="Pre-order: pay securely at checkout to reserve your watch. Every watch includes a 2-year warranty, and you can cancel any time before it ships for a full refund.">Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.</p>' +
         '<a href="checkout.html" class="btn btn--solid bag-checkout">Checkout</a>' +
         '<button type="button" class="bag-continue" data-bag-close>Continue shopping</button>' +
       "</div>";
 
     document.body.appendChild(overlay);
     document.body.appendChild(drawer);
+    if (window.VAUREL_SHOPIFY_CHECKOUT) window.VAUREL_SHOPIFY_CHECKOUT.swapWording();
   }
 
   function openBag() {
@@ -280,9 +281,53 @@
     updateCredits();
     window.addEventListener("vaurel:bag-change", updateCredits);
 
+    // With Shopify switched on (js/shopify.js), Shopify's checkout collects the address and payment
+    var shop = window.VAUREL_SHOPIFY_CHECKOUT;
+    var shopOn = !!(shop && shop.on());
+    if (shopOn) {
+      form.querySelectorAll(".email-only [required]").forEach(function (el) { el.required = false; });
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       if (!items.length) return;
+
+      if (shopOn) {
+        var d = new FormData(form);
+        var code = referralCode();
+        var fbs = foundingOff();
+        var foundingCode = (window.VAUREL_SHOPIFY || {}).foundingCode;
+        var isGift = !!d.get("gift");
+        var button = form.querySelector(".checkout-submit");
+        var error = document.getElementById("checkout-error");
+        button.disabled = true;
+        button.textContent = "Opening secure checkout\u2026";
+        if (error) error.hidden = true;
+        shop.start({
+          items: items.map(function (i) { return { id: i.id, qty: i.qty }; }),
+          discountCodes: fbs.off ? [foundingCode] : code ? [code] : [],
+          attributes: {
+            "Gift order": isGift ? "Yes" : "",
+            "Gift wrapping": isGift ? (d.get("gift_wrap") ? "Yes (complimentary)" : "No") : "",
+            "Leave the price out": isGift ? (d.get("hide_price") ? "Yes" : "No") : "",
+            "Gift note": isGift ? (d.get("gift_note") || "").trim() : "",
+            "Founding Edition watches": fbs.watches ? String(fbs.watches) : "",
+            "Referral code": code ? code + (fbs.off ? " (not applied: Founding Edition)" : "") : "",
+            "Prices seen in": window.VAUREL_PRICE ? window.VAUREL_PRICE.currency() : "",
+          },
+          note: (d.get("notes") || "").trim(),
+        }).then(function (url) {
+          window.location.href = url;
+        }).catch(function () {
+          button.disabled = false;
+          button.textContent = "Continue to Secure Checkout";
+          if (error) {
+            error.textContent = "We couldn\u2019t open the secure checkout. Please try again in a moment, or email us at " + ORDER_EMAIL + ".";
+            error.hidden = false;
+          }
+        });
+        return;
+      }
 
       var data = new FormData(form);
       var lines = items.map(function (item) {

@@ -42,7 +42,7 @@
       <div class="container">
         <span class="eyebrow">Checkout</span>
         <h1>Complete Your <span class="nowrap">Pre-order</span></h1>
-        <p>No payment is taken today. Free worldwide shipping and a 2-year warranty are included. We will confirm availability and payment with you by email.</p>
+        <p data-shopify-html="Pay securely at checkout to reserve your watch. Free worldwide shipping and a 2-year warranty are included, and you can cancel any time before it ships for a full refund.">No payment is taken today. Free worldwide shipping and a 2-year warranty are included. We will confirm availability and payment with you by email.</p>
       </div>
     </section>
 
@@ -59,6 +59,7 @@
         <div class="checkout-grid" data-bag-filled hidden>
           <div>
             <form class="form" id="checkout-form">
+              <div class="email-only">
               <h2 class="checkout-heading">Your Details</h2>
               <div class="form-row">
                 <div class="field">
@@ -90,6 +91,7 @@
                   <input type="text" id="country" name="country" autocomplete="country-name" required>
                 </div>
               </div>
+              </div>
               <h2 class="checkout-heading">Gift Options</h2>
               <label class="check">
                 <input type="checkbox" id="is-gift" name="gift" value="yes">
@@ -109,7 +111,7 @@
                   <textarea id="gift-note" name="gift_note" rows="3" maxlength="250" placeholder="Happy anniversary, with all my love…"></textarea>
                   <p class="field-hint"><span id="gift-note-count">0</span> / 250 characters. Complimentary.</p>
                 </div>
-                <p class="field-hint">Sending it straight to the recipient? Enter their name and address in Shipping Address above.</p>
+                <p data-shopify-text="Sending it straight to the recipient? Enter their name and address at secure checkout." class="field-hint">Sending it straight to the recipient? Enter their name and address in Shipping Address above.</p>
               </div>
 
               <h2 class="checkout-heading">Referral &amp; Store Credit</h2>
@@ -117,9 +119,10 @@
                 <div class="field">
                   <label for="referral-code">Referral code <span class="optional">(optional)</span></label>
                   <input type="text" id="referral-code" name="referral" placeholder="MAYA-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16">
+                  <p class="field-hint shopify-only">Have store credit? Enter your gift card code at secure checkout.</p>
                   <p class="field-hint">From a friend who owns a Vaurel: $100 off your first watch. Not combinable with the Founding Edition price. <a href="refer.html">How it works</a></p>
                 </div>
-                <div class="field">
+                <div class="field email-only">
                   <label for="credit-code">Store credit code <span class="optional">(optional)</span></label>
                   <input type="text" id="credit-code" name="credit" placeholder="CREDIT-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80">
                   <p class="field-hint">Earned by referring a friend. Separate several codes with commas.</p>
@@ -130,12 +133,13 @@
                 <label for="notes">Notes (optional)</label>
                 <textarea id="notes" name="notes" rows="3" placeholder="Strap size, delivery instructions…"></textarea>
               </div>
-              <button type="submit" class="btn btn--solid checkout-submit">Place Pre-order</button>
-              <p class="form-note">Your email app will open with your order ready to send. By placing a pre-order you agree to our <a href="terms.html">Terms &amp; Conditions</a>. We use your details only to handle your order: see our <a href="privacy.html">Privacy Policy</a>.</p>
+              <button data-shopify-text="Continue to Secure Checkout" type="submit" class="btn btn--solid checkout-submit">Place Pre-order</button>
+              <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
+              <p data-shopify-html="Next, you&amp;rsquo;ll enter your shipping address and pay on Shopify&amp;rsquo;s secure checkout. By placing a pre-order you agree to our &lt;a href=&quot;terms.html&quot;&gt;Terms &amp;amp; Conditions&lt;/a&gt;. See how we use your details in our &lt;a href=&quot;privacy.html&quot;&gt;Privacy Policy&lt;/a&gt;." class="form-note">Your email app will open with your order ready to send. By placing a pre-order you agree to our <a href="terms.html">Terms &amp; Conditions</a>. We use your details only to handle your order: see our <a href="privacy.html">Privacy Policy</a>.</p>
             </form>
 
             <!-- Shown after "Place Pre-order" -->
-            <div class="form checkout-done" id="checkout-done" tabindex="-1" hidden>
+            <div class="form checkout-done email-only" id="checkout-done" tabindex="-1" hidden>
               <span class="eyebrow">Almost done</span>
               <h2 class="checkout-heading">Press send in your email app</h2>
               <p>Your email app should now be open with your pre-order filled in. Press <strong>Send</strong> to place it, and we will reply to confirm.</p>
@@ -158,7 +162,7 @@
             <div class="bag-total bag-total--credit" data-credit-line hidden><span>Store credit</span><span class="credit-note">On confirmation</span></div>
             <div class="bag-total" data-estimate-line hidden><span>Estimated total</span><span data-estimate></span></div>
             <p class="currency-note" data-currency-note hidden></p>
-            <p class="bag-note">Due today: $0. Payment is arranged once we confirm your pre-order.</p>
+            <p data-shopify-text="You pay at Shopify’s secure checkout, where the final amount is shown in your currency." class="bag-note">Due today: $0. Payment is arranged once we confirm your pre-order.</p>
           </aside>
         </div>
       </div>
@@ -219,6 +223,7 @@
   <script src="js/founding.js?v=27" defer></script>
   <script src="js/reviews.js?v=27" defer></script>
   <script src="js/shop.js?v=27" defer></script>
+  <script src="js/shopify.js?v=27" defer></script>
   <script src="js/referral.js?v=27" defer></script>
   <script src="js/cart.js?v=27" defer></script>
   <script src="js/signup.js?v=27" defer></script>

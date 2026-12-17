@@ -258,7 +258,7 @@
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5 4 9l4 4"/></svg><a href="returns.html">14-day returns</a></li>' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zm0 0c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg><span>Complimentary gift wrapping</span></li>' +
           '</ul>' +
-          '<p class="bag-note">Pre-order: no payment is taken today. We will confirm availability and payment with you by email.</p>' +
+          '<p class="bag-note" data-shopify-html="Pre-order: pay securely at checkout to reserve your watch. We&amp;rsquo;ll email your estimated ship date, and you can cancel any time before it ships for a full refund.">Pre-order: no payment is taken today. We will confirm availability and payment with you by email.</p>' +
           (details ? '<dl class="spec-list">' + details + "</dl>" : "") +
           inTheBox +
         "</div>" +
@@ -269,6 +269,7 @@
     if (navLink) navLink.setAttribute("aria-current", "page");
 
     setUpGallery(root);
+    if (window.VAUREL_SHOPIFY_CHECKOUT) window.VAUREL_SHOPIFY_CHECKOUT.swapWording();
     return product;
   }
 
