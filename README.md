@@ -80,11 +80,11 @@ To publish a review, add it to the list in `js/reviews.js` (the instructions are
 
 ## Founding Edition (first 50 watches)
 
-The first 50 watches are $1,195 instead of $1,395 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
+The first 50 watches sold on the website, counted together across all models (every single watch counts as 1), are $1,195 instead of $1,395 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
 
 **After each founding order you confirm:**
 1. Give each founding watch the next number (01, 02, …) and note it in your order sheet, with the watch's serial number.
-2. In `js/founding.js`, raise `sold` by the number of founding watches in that order, and raise the `?v=` number. The count on the site must always match real orders: showing fewer left than is true is against US consumer law.
+2. In `js/founding.js`, raise `sold` by the number of founding watches in that order (2 watches = raise it by 2, whatever the models), and raise the `?v=` number. The count on the site must always match real orders: showing fewer left than is true is against US consumer law.
 3. Have the number printed on that watch's certificate and warranty card.
 
 When `sold` reaches 50, the site switches to "Founding Edition: Sold Out" by itself. Set `active: false` to remove the offer completely. Pre-order emails for founding watches start with **FOUNDING EDITION**. A referral code on the same order is marked "not applied", because the offers can't be combined.

@@ -78,7 +78,7 @@
   function foundingTag() {
     if (!founding.open()) return "";
     var f = founding.settings;
-    return '<p class="founding-tag">Founding Edition &middot; ' + founding.remaining() + " of " + f.total + " left</p>";
+    return '<p class="founding-tag">Founding price &middot; ' + founding.remaining() + " of " + f.total + " left in the collection</p>";
   }
 
   function foundingBox(product) {
@@ -96,11 +96,11 @@
     return (
       '<div class="founding-box">' +
         '<p class="founding-title">Founding Edition</p>' +
-        "<p>The first " + f.total + " Vaurel watches are numbered 01&ndash;" + f.total +
-          ", each with a numbered certificate and warranty card. Founding price " + money.format(founding.price(product.price)) +
+        "<p>The first " + f.total + " Vaurel watches sold, across the whole collection, are numbered 01&ndash;" + f.total +
+          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + money.format(founding.price(product.price)) +
           ", up to " + f.perOrder + " per order.</p>" +
         '<div class="founding-meter" role="img" aria-label="' + founding.remaining() + " of " + f.total + ' founding watches left"><span style="width:' + pct + '%"></span></div>' +
-        '<p class="founding-count"><strong>' + founding.remaining() + " of " + f.total + "</strong> left</p>" +
+        '<p class="founding-count"><strong>' + founding.remaining() + " of " + f.total + "</strong> left in the collection</p>" +
       "</div>"
     );
   }
