@@ -92,6 +92,14 @@
     return t ? t.forBag(count()) : { watches: 0, off: 0 };
   }
 
+  // Prices on screen follow the visitor's currency (js/currency.js); emails stay in US dollars
+  function showPrice(usd, minus) {
+    return window.VAUREL_PRICE ? window.VAUREL_PRICE.html(usd, { minus: minus }) : (minus ? "\u2212" : "") + money.format(usd);
+  }
+  function setPrice(el, usd, minus) {
+    el.innerHTML = showPrice(usd, minus);
+  }
+
   function commit() {
     save();
     render();
@@ -112,7 +120,7 @@
         '<div class="bag-item-info">' +
           '<p class="bag-item-name">' + name + "</p>" +
           (item.variant ? '<p class="bag-item-variant">' + escapeHtml(item.variant) + "</p>" : "") +
-          '<p class="bag-item-price">' + money.format(item.price) + "</p>" +
+          '<p class="bag-item-price">' + showPrice(item.price) + "</p>" +
           '<div class="qty">' +
             '<button type="button" data-qty="-1" aria-label="Decrease quantity of ' + name + '">&minus;</button>' +
             '<span aria-label="Quantity">' + item.qty + "</span>" +
@@ -139,16 +147,16 @@
       el.innerHTML = items.map(itemHtml).join("");
     });
     document.querySelectorAll("[data-bag-subtotal]").forEach(function (el) {
-      el.textContent = money.format(subtotal());
+      setPrice(el, subtotal());
     });
     document.querySelectorAll("[data-bag-empty]").forEach(function (el) { el.hidden = !empty; });
     document.querySelectorAll("[data-bag-filled]").forEach(function (el) { el.hidden = empty; });
     var fb = foundingOff();
     document.querySelectorAll("[data-founding-line]").forEach(function (el) { el.hidden = !fb.off; });
     document.querySelectorAll("[data-founding-watches]").forEach(function (el) { el.textContent = fb.watches > 1 ? "(" + fb.watches + " watches)" : ""; });
-    document.querySelectorAll("[data-founding-amount]").forEach(function (el) { el.textContent = "\u2212" + money.format(fb.off); });
+    document.querySelectorAll("[data-founding-amount]").forEach(function (el) { setPrice(el, fb.off, true); });
     document.querySelectorAll("[data-bag-total-line]").forEach(function (el) { el.hidden = !fb.off; });
-    document.querySelectorAll("[data-bag-total]").forEach(function (el) { el.textContent = money.format(subtotal() - fb.off); });
+    document.querySelectorAll("[data-bag-total]").forEach(function (el) { setPrice(el, subtotal() - fb.off); });
     window.dispatchEvent(new Event("vaurel:bag-change"));
   }
 
@@ -185,6 +193,7 @@
         '<div class="bag-total bag-total--credit" data-founding-line hidden><span>Founding price <span class="founding-watches" data-founding-watches></span></span><span data-founding-amount></span></div>' +
         '<div class="bag-total bag-total--muted"><span>Shipping</span><span>Free worldwide</span></div>' +
         '<div class="bag-total" data-bag-total-line hidden><span>Total</span><span data-bag-total></span></div>' +
+        '<p class="currency-note" data-currency-note hidden></p>' +
         '<p class="bag-note">Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.</p>' +
         '<a href="checkout.html" class="btn btn--solid bag-checkout">Checkout</a>' +
         '<button type="button" class="bag-continue" data-bag-close>Continue shopping</button>' +
@@ -252,13 +261,13 @@
       var credit = creditInput && creditInput.value.trim();
       var fb = foundingOff();
       document.querySelectorAll("[data-referral-line]").forEach(function (el) { el.hidden = !ref; el.classList.toggle("is-not-applied", !!fb.off); });
-      document.querySelectorAll("[data-referral-value]").forEach(function (el) { el.textContent = fb.off ? "Not combinable" : "\u2212$100"; });
+      document.querySelectorAll("[data-referral-value]").forEach(function (el) { if (fb.off) el.textContent = "Not combinable"; else setPrice(el, 100, true); });
       document.querySelectorAll("[data-referral-note]").forEach(function (el) { el.hidden = !(ref && fb.off); });
       document.querySelectorAll("[data-referral-code]").forEach(function (el) { el.textContent = ref || ""; });
       document.querySelectorAll("[data-credit-line]").forEach(function (el) { el.hidden = !credit; });
       document.querySelectorAll("[data-estimate-line]").forEach(function (el) { el.hidden = !ref && !fb.off; });
       document.querySelectorAll("[data-estimate]").forEach(function (el) {
-        el.textContent = money.format(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0))));
+        setPrice(el, Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0))));
       });
     }
     if (referralInput) {
@@ -300,6 +309,10 @@
       if (ref) extra.push("Referral code: " + ref + (fb.off ? " (not applied: not combinable with the founding price)" : " ($100 off the first watch, if confirmed)"));
       if (credit) extra.push("Store credit code(s): " + credit);
       if (fb.off || ref) extra.push("Estimated total: " + money.format(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0)))));
+      var shownIn = window.VAUREL_PRICE && window.VAUREL_PRICE.currency();
+      if (shownIn && shownIn !== "USD") {
+        extra.push("Customer saw prices in " + shownIn + " (about " + window.VAUREL_PRICE.local(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0)))) + "). Charge in US dollars.");
+      }
       if (extra.length) {
         var afterSubtotal = body.findIndex(function (line) { return line.indexOf("Subtotal:") === 0; }) + 1;
         body.splice.apply(body, [afterSubtotal, 0].concat(extra, [""]));

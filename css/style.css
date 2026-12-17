@@ -1573,3 +1573,27 @@ a.rating-line:hover { color: var(--gold); }
 .bag-total.bag-total--credit span.founding-watches { font-size: 0.75rem; color: rgba(255, 255, 255, 0.6); }
 .bag-total.is-not-applied > span:last-child { color: var(--grey); font-size: 0.8rem; text-transform: none; }
 .referral-note { margin: -0.25rem 0 0.75rem; }
+
+/* ---------- Currency menu (js/currency.js) ---------- */
+.currency-select { display: flex; align-items: center; margin-right: -1.75rem; }
+.currency-select select {
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23edbea3' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat right 0.15rem center / 9px 6px;
+  border: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  padding: 0.6rem 1.1rem 0.6rem 0.25rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.currency-select select:hover, .currency-select select:focus-visible { color: var(--gold); }
+.currency-select select:focus-visible { outline: 1px solid var(--gold); outline-offset: 2px; }
+.currency-select option { background: var(--black-soft); color: var(--white); }
+.currency-note { font-size: 0.75rem; line-height: 1.6; color: var(--grey); margin: 0 0 1rem; }
+.product-summary .currency-note { margin: -0.75rem 0 1.25rem; }
+@media (max-width: 900px) {
+  .currency-select { margin-right: -1.5rem; }
+}

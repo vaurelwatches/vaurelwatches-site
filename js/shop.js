@@ -60,17 +60,21 @@
     );
   }
 
+  // A price in the visitor's currency (js/currency.js); US dollars if that's missing
+  function price(usd, options) {
+    return window.VAUREL_PRICE ? window.VAUREL_PRICE.html(usd, options) : money.format(usd);
+  }
+
   /* ---------- Founding Edition (js/founding.js) ---------- */
   var founding = window.VAUREL_FOUNDING_TOOLS || { open: function () { return false; }, shown: function () { return false; } };
 
   function priceHtml(product, className) {
-    if (!founding.open()) return '<p class="' + className + '">' + money.format(product.price) + "</p>";
-    var now = money.format(founding.price(product.price));
-    var was = money.format(product.price);
+    if (!founding.open()) return '<p class="' + className + '">' + price(product.price) + "</p>";
+    var now = founding.price(product.price);
     return (
       '<p class="' + className + ' price--founding">' +
-        '<span class="visually-hidden">Founding price ' + now + ", regular price " + was + "</span>" +
-        '<span aria-hidden="true">' + now + ' <s class="price-regular">' + was + "</s></span>" +
+        '<span class="visually-hidden">Founding price </span>' + price(now) +
+        ' <s class="price-regular"><span class="visually-hidden">regular price </span>' + price(product.price, { approx: false }) + "</s>" +
       "</p>"
     );
   }
@@ -97,7 +101,7 @@
       '<div class="founding-box">' +
         '<p class="founding-title">Founding Edition</p>' +
         "<p>The first " + f.total + " Vaurel watches sold, across the whole collection, are numbered 01&ndash;" + f.total +
-          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + money.format(founding.price(product.price)) +
+          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + price(founding.price(product.price)) +
           ", up to " + f.perOrder + " per order.</p>" +
         '<div class="founding-meter" role="img" aria-label="' + founding.remaining() + " of " + f.total + ' founding watches left"><span style="width:' + pct + '%"></span></div>' +
         '<p class="founding-count"><strong>' + founding.remaining() + " of " + f.total + "</strong> left in the collection</p>" +
@@ -244,6 +248,7 @@
           "<h1>" + name + "</h1>" +
           ratingLine(product, true) +
           priceHtml(product, "product-detail-price") +
+          '<p class="currency-note" data-currency-note hidden></p>' +
           foundingBox(product) +
           '<p class="product-description">' + escapeHtml(product.description || "") + "</p>" +
           preorderButton(product, "product-detail-btn") +

@@ -50,7 +50,17 @@
     bar.className = "referral-banner";
     bar.setAttribute("role", "status");
     bar.innerHTML = '<p></p><button type="button" aria-label="Close">&times;</button>';
-    bar.querySelector("p").textContent = text;
+    // "$100" follows the visitor's currency
+    var p = bar.querySelector("p");
+    text.split("$100").forEach(function (part, i) {
+      if (i) {
+        var amount = document.createElement("span");
+        amount.textContent = "$100";
+        if (window.VAUREL_PRICE) window.VAUREL_PRICE.set(amount, 100);
+        p.appendChild(amount);
+      }
+      p.appendChild(document.createTextNode(part));
+    });
     bar.querySelector("button").addEventListener("click", function () { bar.remove(); });
     document.body.appendChild(bar);
   }

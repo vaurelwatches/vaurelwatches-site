@@ -23,6 +23,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
+| `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
 | `js/founding.js`  | **Founding Edition** launch offer: first 50 watches, numbered (update `sold` here) |
 | `js/register.js`  | Watch registration page |
 | `refer.html` / `js/refer.js` | Refer a Friend page: owners get their referral code |
@@ -58,7 +59,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=26` and `js/...js?v=26`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=27`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=27` and `js/...js?v=27`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=28`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -77,6 +78,17 @@ Anyone can write a review on a watch page. Reviewers who add the serial number a
 Reviews never appear by themselves: they reach you first. While `VAUREL_SERVER` is empty, they arrive as emails. Once the server is set up, reviews are saved in Cloudflare (KV, entries starting `review:`) with the Verified Owner check already done.
 
 To publish a review, add it to the list in `js/reviews.js` (the instructions are at the top of that file) and raise the `?v=` number. Publish every genuine review, good or bad: US law (the FTC) does not allow hiding honest negative reviews. Never add made-up reviews. Star ratings appear on the watch cards, under the watch name, and in Google search results only once a watch has real reviews.
+
+## Prices in the visitor's currency
+
+Prices are set in US dollars in `js/products.js`. Each visitor sees them in their own currency, chosen in this order:
+1. what they picked in the currency menu (remembered);
+2. where they are, from their device's time zone (for example Paris shows euros, Dubai shows dirhams);
+3. their browser language's country.
+
+The conversion uses today's European Central Bank exchange rates, from the free Frankfurter service, saved for 12 hours. Amounts are rounded to clean numbers, such as ≈ €1,290. Gulf currencies (AED, SAR, QAR, BHD, OMR, JOD) are fixed to the dollar.
+
+Because orders are charged in US dollars, other currencies show as approximate ("≈"), with a note under the price. Pre-order emails stay in US dollars and say which currency the customer saw. Once Stripe or Shopify is connected, customers can pay in their own currency and you are still paid in US dollars.
 
 ## Founding Edition (first 50 watches)
 
