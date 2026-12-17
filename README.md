@@ -11,7 +11,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `women.html`      | Shop Women: the women's collection            |
 | `collection.html` | Full collection: men's and women's together   |
 | `about.html`      | About: story, craft, values                   |
-| `contact.html`    | Contact: form, email, phone, Instagram         |
+| `contact.html`    | Contact: form, email, WhatsApp, Instagram      |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
 | `privacy.html`    | Privacy Policy |
@@ -37,7 +37,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 
 The Home page hero photo is `images/hero.jpg`, with a smaller `images/hero-sm.jpg` for phones.
 
-**Text and contact details.** The brand story is on the Home and About pages. Contact details (email `vaurelwatches@gmail.com`, phone) are on the Contact page and in every footer. Pre-orders are emailed to the address set as `ORDER_EMAIL` in `js/cart.js`.
+**Text and contact details.** The brand story is on the Home and About pages. Contact details (email `vaurelwatches@gmail.com`, WhatsApp chat link `wa.me/15083326405`, Instagram) are on the Contact page and in every footer. Pre-orders are emailed to the address set as `ORDER_EMAIL` in `js/cart.js`.
 
 **Colours & fonts.** Edit the variables at the top of `css/style.css`. The accent colour `--gold` is set to rose gold (`#d29d85`), matched to the rose gold-tone watch cases.
 
