@@ -23,6 +23,8 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/shop.js`      | Builds the watch cards and watch pages from the list |
 | `js/cart.js`      | Shopping bag (bag icon, slide-out panel, checkout) |
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
+| `js/shopify.js`   | **Shopify checkout** settings (switched off until the Shopify store exists) |
+| `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
 | `js/founding.js`  | **Founding Edition** launch offer: first 50 watches, numbered (update `sold` here) |
 | `js/register.js`  | Watch registration page |
 | `refer.html` / `js/refer.js` | Refer a Friend page: owners get their referral code |
@@ -58,7 +60,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=26` and `js/...js?v=26`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=27`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=27` and `js/...js?v=27`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=28`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -77,6 +79,38 @@ Anyone can write a review on a watch page. Reviewers who add the serial number a
 Reviews never appear by themselves: they reach you first. While `VAUREL_SERVER` is empty, they arrive as emails. Once the server is set up, reviews are saved in Cloudflare (KV, entries starting `review:`) with the Verified Owner check already done.
 
 To publish a review, add it to the list in `js/reviews.js` (the instructions are at the top of that file) and raise the `?v=` number. Publish every genuine review, good or bad: US law (the FTC) does not allow hiding honest negative reviews. Never add made-up reviews. Star ratings appear on the watch cards, under the watch name, and in Google search results only once a watch has real reviews.
+
+## Shopify checkout (switch on close to launch)
+
+This website keeps its own pages, bag and checkout page. Shopify is used only for the payment step (the Starter plan is enough). Until it's switched on, pre-orders arrive by email as now.
+
+**Setting up Shopify:**
+1. Create a Shopify store and choose a plan that includes the **Headless** sales channel.
+2. Add each watch as a product. The product **handle** (the end of its address) must match the watch's id in `js/products.js`, such as `mens-emerald-green`. Set its price in US dollars.
+3. Install the **Headless** channel (Settings → Apps and sales channels). Create a storefront and copy its **public Storefront API access token**. This token is meant for websites and is safe to publish.
+4. Discounts (Discounts → Create discount → Amount off products):
+   - **Founding Edition:** code `FOUNDING`, $200 off each eligible watch. The site adds it automatically while the Founding Edition is open (`js/founding.js`). Shopify can't limit the founding price to 2 watches per order or count 50 watches. Keep the 2-per-order rule in mind when checking orders, keep updating `sold`, and turn the code off at 50.
+   - **Referral codes:** create each friend's code, e.g. `MAYA-7Q2K`, as a discount code for $100 off, eligible to customers with no previous orders, one use per customer.
+   - **Store credit:** issue it as Shopify **gift cards**. Customers enter them on Shopify's checkout.
+5. Settings → Markets: turn on local currencies, so customers can pay in their own currency while you are paid in US dollars.
+6. Settings → Checkout: add the Vaurel logo and set black and rose gold colours.
+7. In `js/shopify.js`, fill in `domain` (e.g. `vaurel.myshopify.com`) and `token`, and raise the `?v=` number.
+
+**When it's on:**
+- "Place Pre-order" becomes "Continue to Secure Checkout". The name and address fields leave the Vaurel checkout page, because Shopify asks for them.
+- Gift options, the gift note, notes, the referral code and the Founding Edition count arrive with the order, as order notes and attributes.
+- The wording about payment switches automatically on the watch pages, bag, checkout, Warranty & Shipping, Terms and Privacy Policy: customers pay in full to reserve, and can cancel before shipping for a full refund.
+
+## Prices in the visitor's currency
+
+Prices are set in US dollars in `js/products.js`. Each visitor sees them in their own currency, chosen in this order:
+1. what they picked in the currency menu (remembered);
+2. where they are, from their device's time zone (for example Paris shows euros, Dubai shows dirhams);
+3. their browser language's country.
+
+The conversion uses today's European Central Bank exchange rates, from the free Frankfurter service, saved for 12 hours. Amounts are rounded to clean numbers, such as ≈ €1,290. Gulf currencies (AED, SAR, QAR, BHD, OMR, JOD) are fixed to the dollar.
+
+Because orders are charged in US dollars, other currencies show as approximate ("≈"), with a note under the price. Pre-order emails stay in US dollars and say which currency the customer saw. Once Shopify checkout is switched on, customers can pay in their own currency (Shopify Markets), and you are still paid in US dollars.
 
 ## Founding Edition (first 50 watches)
 

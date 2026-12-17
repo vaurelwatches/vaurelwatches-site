@@ -40,7 +40,9 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
   var t = window.VAUREL_FOUNDING_TOOLS;
   if (!t || !t.shown()) return;
   var f = t.settings;
-  var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+  var money = { format: function (usd) {
+    return window.VAUREL_PRICE ? window.VAUREL_PRICE.html(usd) : "$" + Number(usd).toLocaleString("en-US");
+  } };
   var regular = ((window.VAUREL_PRODUCTS || [])[0] || { price: 1395 }).price;
   var left = t.remaining();
   var pct = Math.round(((f.total - left) / f.total) * 100);
@@ -60,7 +62,7 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
   });
 
   document.querySelectorAll("[data-founding-note]").forEach(function (note) {
-    note.textContent = t.open()
+    note.innerHTML = t.open()
       ? "Founding Edition: " + money.format(t.price(regular)) + " for the first " + f.total + " watches sold across the collection, numbered 01\u2013" + f.total + ". " + left + " of " + f.total + " left."
       : "The Founding Edition is sold out. Thank you to our first " + f.total + " owners.";
     note.hidden = false;

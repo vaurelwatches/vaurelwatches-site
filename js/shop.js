@@ -60,17 +60,21 @@
     );
   }
 
+  // A price in the visitor's currency (js/currency.js); US dollars if that's missing
+  function price(usd, options) {
+    return window.VAUREL_PRICE ? window.VAUREL_PRICE.html(usd, options) : money.format(usd);
+  }
+
   /* ---------- Founding Edition (js/founding.js) ---------- */
   var founding = window.VAUREL_FOUNDING_TOOLS || { open: function () { return false; }, shown: function () { return false; } };
 
   function priceHtml(product, className) {
-    if (!founding.open()) return '<p class="' + className + '">' + money.format(product.price) + "</p>";
-    var now = money.format(founding.price(product.price));
-    var was = money.format(product.price);
+    if (!founding.open()) return '<p class="' + className + '">' + price(product.price) + "</p>";
+    var now = founding.price(product.price);
     return (
       '<p class="' + className + ' price--founding">' +
-        '<span class="visually-hidden">Founding price ' + now + ", regular price " + was + "</span>" +
-        '<span aria-hidden="true">' + now + ' <s class="price-regular">' + was + "</s></span>" +
+        '<span class="visually-hidden">Founding price </span>' + price(now) +
+        ' <s class="price-regular"><span class="visually-hidden">regular price </span>' + price(product.price, { approx: false }) + "</s>" +
       "</p>"
     );
   }
@@ -97,7 +101,7 @@
       '<div class="founding-box">' +
         '<p class="founding-title">Founding Edition</p>' +
         "<p>The first " + f.total + " Vaurel watches sold, across the whole collection, are numbered 01&ndash;" + f.total +
-          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + money.format(founding.price(product.price)) +
+          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + price(founding.price(product.price)) +
           ", up to " + f.perOrder + " per order.</p>" +
         '<div class="founding-meter" role="img" aria-label="' + founding.remaining() + " of " + f.total + ' founding watches left"><span style="width:' + pct + '%"></span></div>' +
         '<p class="founding-count"><strong>' + founding.remaining() + " of " + f.total + "</strong> left in the collection</p>" +
@@ -244,6 +248,7 @@
           "<h1>" + name + "</h1>" +
           ratingLine(product, true) +
           priceHtml(product, "product-detail-price") +
+          '<p class="currency-note" data-currency-note hidden></p>' +
           foundingBox(product) +
           '<p class="product-description">' + escapeHtml(product.description || "") + "</p>" +
           preorderButton(product, "product-detail-btn") +
@@ -253,7 +258,7 @@
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5 4 9l4 4"/></svg><a href="returns.html">14-day returns</a></li>' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zm0 0c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg><span>Complimentary gift wrapping</span></li>' +
           '</ul>' +
-          '<p class="bag-note">Pre-order: no payment is taken today. We will confirm availability and payment with you by email.</p>' +
+          '<p class="bag-note" data-shopify-html="Pre-order: pay securely at checkout to reserve your watch. We&amp;rsquo;ll email your estimated ship date, and you can cancel any time before it ships for a full refund.">Pre-order: no payment is taken today. We will confirm availability and payment with you by email.</p>' +
           (details ? '<dl class="spec-list">' + details + "</dl>" : "") +
           inTheBox +
         "</div>" +
@@ -264,6 +269,7 @@
     if (navLink) navLink.setAttribute("aria-current", "page");
 
     setUpGallery(root);
+    if (window.VAUREL_SHOPIFY_CHECKOUT) window.VAUREL_SHOPIFY_CHECKOUT.swapWording();
     return product;
   }
 
