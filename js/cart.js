@@ -383,10 +383,19 @@
     });
 
     done.querySelector("[data-clear]").addEventListener("click", function () {
-      clear();
+      var firstName = (form.querySelector("#name").value || "").trim().split(/\s+/)[0];
       // A referral is for the first order only
       if (referralCode() && window.VAUREL_REFERRAL) window.VAUREL_REFERRAL.clear();
-      window.location.href = "index.html";
+      // Thank you, with the Refer a Friend offer (checkout.html)
+      var thanks = document.getElementById("checkout-thanks");
+      if (!thanks) { clear(); window.location.href = "index.html"; return; }
+      document.body.classList.add("checkout-complete");
+      thanks.querySelector("[data-thanks-name]").textContent = firstName ? "Thank you, " + firstName + ". " : "";
+      clear();
+      thanks.hidden = false;
+      document.querySelectorAll(".page-hero").forEach(function (h) { h.hidden = true; });
+      window.scrollTo(0, 0);
+      thanks.focus();
     });
   }
 

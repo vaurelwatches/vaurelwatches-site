@@ -27,6 +27,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/shopify.js`   | **Shopify checkout** settings (switched off until the Shopify store exists) |
 | `wishlist.html` / `js/wishlist.js` / `js/wishlist-page.js` | Wishlist: hearts on watches, header heart, My Wishlist page and share links |
 | `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
+| `shopify/`        | Ready-to-paste extras for Shopify, such as the referral section of the order confirmation email |
 | `js/founding.js`  | **Founding Edition** launch offer: first 50 watches, numbered (update `sold` here) |
 | `js/register.js`  | Watch registration page |
 | `refer.html` / `js/refer.js` | Refer a Friend page: owners get their referral code |
@@ -62,7 +63,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=30` and `js/...js?v=30`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=31`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=31` and `js/...js?v=31`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=32`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -96,7 +97,8 @@ This website keeps its own pages, bag and checkout page. Shopify is used only fo
    - **Store credit:** issue it as Shopify **gift cards**. Customers enter them on Shopify's checkout.
 5. Settings → Markets: turn on local currencies, so customers can pay in their own currency while you are paid in US dollars.
 6. Settings → Checkout: add the Vaurel logo and set black and rose gold colours.
-7. In `js/shopify.js`, fill in `domain` (e.g. `vaurel.myshopify.com`) and `token`, and raise the `?v=` number.
+7. Settings → Notifications → Order confirmation: paste `shopify/order-confirmation-referral.html` to add the Refer a Friend offer.
+8. In `js/shopify.js`, fill in `domain` (e.g. `vaurel.myshopify.com`) and `token`, and raise the `?v=` number.
 
 **When it's on:**
 - "Place Pre-order" becomes "Continue to Secure Checkout". The name and address fields leave the Vaurel checkout page, because Shopify asks for them.
@@ -140,6 +142,13 @@ Once the server is connected, this all happens automatically, and the codes are 
 - the code is real (it's in your sheet, or in Cloudflare);
 - the customer has never ordered before;
 - the customer is not the code's owner: their name, email, shipping address and payment card are all different.
+
+**After checkout.** Pressing "I have sent it" on the checkout page shows a Thank You screen with a "Give $100, Get $100" card linking to `refer.html`. When you reply to confirm a pre-order, add the referral offer to your email, for example:
+
+> Thank you for your Vaurel pre-order. Your [watch] is confirmed, and we'll email your estimated delivery date soon.
+> Love your Vaurel? Give $100, get $100: when it arrives, use the serial number and registration code on your warranty card at https://vaurelwatches.github.io/vaurelwatches-site/refer.html to get your personal code. Your friends get $100 off their first watch, and you get $100 in store credit for each friend who keeps theirs.
+
+Once Shopify is on, customers finish on Shopify's own thank-you page. Add the offer to Shopify's order confirmation email by pasting `shopify/order-confirmation-referral.html` into Settings → Notifications → Order confirmation (the instructions are at the top of that file).
 
 **Sending the referrer their $100**, once the friend's watch is delivered and **14 days have passed with no return**:
 1. Make a credit code: `node registration-server/tools/referral-code.mjs CREDIT` gives one like `CREDIT-7Q2K`.
