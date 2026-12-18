@@ -399,6 +399,12 @@
     });
   }
 
+  // For other scripts, e.g. the Gift Guide's "Pre-order the Pair"
+  window.VAUREL_CART = {
+    add: function (product) { add(product); },
+    open: function () { openBag(); },
+  };
+
   /* ---------- Wire everything up ---------- */
   function init() {
     save(); // store the catalogue-synced bag
