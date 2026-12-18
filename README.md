@@ -26,6 +26,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
 | `js/shopify.js`   | **Shopify checkout** settings (switched off until the Shopify store exists) |
 | `wishlist.html` / `js/wishlist.js` / `js/wishlist-page.js` | Wishlist: hearts on watches, header heart, My Wishlist page and share links |
+| `gift-guide.html` / `js/gift-guide.js` | Gift Guide: For Him, For Her, His & Hers pairs, occasions and a seasonal edit (choose the watches in `js/gift-guide.js`) |
 | `js/instagram.js` | Instagram section on the Home page: the photos and the post each one links to |
 | `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
 | `shopify/`        | Ready-to-paste extras for Shopify, such as the referral section of the order confirmation email |
@@ -64,7 +65,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=32` and `js/...js?v=32`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=33`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=33` and `js/...js?v=33`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=34`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 

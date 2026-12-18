@@ -1782,3 +1782,68 @@ a.rating-line:hover { color: var(--gold); }
   }
   .ig-grid li { scroll-snap-align: start; }
 }
+
+/* ---------- Gift Guide ---------- */
+.gift-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 2rem; }
+.gift-jump a {
+  padding: 0.55rem 1.1rem; border: 1px solid var(--black-line); font-size: 0.68rem; letter-spacing: 0.25em;
+  text-transform: uppercase; color: rgba(255, 255, 255, 0.85); transition: border-color 0.3s ease, color 0.3s ease;
+}
+.gift-jump a:hover, .gift-jump a:focus-visible { border-color: var(--gold); color: var(--gold); }
+.gift-section { scroll-margin-top: var(--header-height); }
+.gift-section-head { margin-bottom: 3rem; }
+.gift-section-head .section-title { margin-bottom: 0; }
+.gift-section-lead { max-width: 620px; margin: 1rem auto 0; color: rgba(255, 255, 255, 0.75); }
+
+.gift-pairs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.gift-pair { display: flex; flex-direction: column; background: var(--black-soft); border: 1px solid var(--black-line); transition: border-color 0.4s ease; }
+.gift-pair:hover { border-color: rgba(237, 190, 163, 0.6); }
+.gift-pair-photos { display: grid; grid-template-columns: 1fr 1fr; background: var(--photo-bg); }
+.gift-pair-photos img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.gift-pair-info { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.5rem 1.5rem 1.75rem; flex: 1; }
+.gift-pair-info h3 { font-size: 1.45rem; margin: 0 0 0.5rem; }
+.gift-pair-prices { font-size: 0.8rem; color: rgba(255, 255, 255, 0.65); margin: 0 0 0.35rem; }
+.gift-pair-total { font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin: 0 0 1.25rem; }
+.gift-pair-info .btn { width: 100%; margin-top: auto; }
+
+.gift-occasion {
+  display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center;
+  padding: 2.5rem 0; border-top: 1px solid var(--black-line); scroll-margin-top: var(--header-height);
+}
+.gift-occasion:last-child { border-bottom: 1px solid var(--black-line); }
+.gift-occasion h3 { font-size: clamp(1.8rem, 4vw, 2.4rem); margin: 0 0 0.35rem; }
+.gift-occasion-line { font-family: var(--font-display); font-style: italic; font-size: 1.25rem; color: var(--gold); margin: 0 0 0.9rem; }
+.gift-occasion-text p:last-child { color: rgba(255, 255, 255, 0.75); margin: 0; }
+.gift-minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.gift-minis--wide { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.gift-mini { display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--black-soft); border: 1px solid var(--black-line); padding-bottom: 1rem; transition: border-color 0.4s ease, transform 0.4s ease; }
+.gift-mini:hover, .gift-mini:focus-visible { border-color: rgba(237, 190, 163, 0.6); transform: translateY(-3px); }
+.gift-mini img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--photo-bg); margin-bottom: 0.85rem; }
+.gift-mini-label { font-size: 0.6rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--grey); }
+.gift-mini-name { font-family: var(--font-display); font-size: 1.2rem; color: var(--white); margin: 0.2rem 0; }
+.gift-mini-price { font-size: 0.85rem; color: var(--gold); }
+.gift-seasonal { background: radial-gradient(ellipse at center top, rgba(237, 190, 163, 0.08), transparent 70%); }
+
+.gift-services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.gift-services li { padding: 1.75rem 1.5rem; border: 1px solid var(--black-line); background: var(--black); }
+.gift-services .icon { margin-bottom: 1rem; }
+.gift-services h3 { font-family: var(--font-body); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--white); margin: 0 0 0.5rem; }
+.gift-services p { margin: 0; font-size: 0.9rem; color: rgba(255, 255, 255, 0.7); }
+.gift-services a { color: var(--gold); border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
+
+.gift-helpers { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.gift-helper { padding: clamp(1.75rem, 4vw, 3rem); border: 1px solid rgba(237, 190, 163, 0.35); background: var(--black-soft); }
+.gift-helper h2 { font-size: clamp(1.7rem, 4vw, 2.2rem); margin: 0.35rem 0 0.75rem; }
+.gift-helper p { color: rgba(255, 255, 255, 0.75); margin-bottom: 1.75rem; }
+
+@media (max-width: 1000px) {
+  .gift-pairs { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .gift-occasion { grid-template-columns: 1fr; }
+  .gift-minis--wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gift-services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .gift-minis { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+  .gift-mini-name { font-size: 1rem; }
+  .gift-services, .gift-helpers { grid-template-columns: 1fr; }
+}

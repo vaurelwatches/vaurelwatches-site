@@ -323,5 +323,17 @@
 
   var current = renderProductPage();
   fillGrids(current);
-  window.VAUREL_SHOP = { refresh: function () { fillGrids(current); }, wishlistWatches: wishlistWatches, sharedIds: sharedIds };
+  window.VAUREL_SHOP = {
+    refresh: function () { fillGrids(current); },
+    wishlistWatches: wishlistWatches,
+    sharedIds: sharedIds,
+    // For the Gift Guide
+    find: function (id) { return products.filter(function (p) { return p.id === id; })[0]; },
+    cardHtml: cardHtml,
+    price: price,
+    photo: photo,
+    label: collectionLabel,
+    url: pageUrl,
+    foundingPrice: function (p) { return founding.open() ? founding.price(p.price) : p.price; },
+  };
 })();
