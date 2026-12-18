@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=30">
+  <link rel="stylesheet" href="css/style.css?v=31">
 </head>
 <body>
 
@@ -53,6 +53,38 @@
         <div class="checkout-empty center" data-bag-empty hidden>
           <p>Your bag is empty.</p>
           <a href="collection.html" class="btn btn--solid">Explore the Collection</a>
+        </div>
+
+        <!-- Shown after "I have sent it": thank you, and Refer a Friend -->
+        <div class="checkout-thanks" id="checkout-thanks" tabindex="-1" hidden>
+          <div class="center">
+            <span class="eyebrow">Thank You</span>
+            <h2 class="section-title">Your Pre-order Is On Its Way to Us</h2>
+            <p class="checkout-thanks-lead"><span data-thanks-name></span>We&rsquo;ll reply within 3 business days to confirm your pre-order and your estimated delivery date.</p>
+          </div>
+
+          <div class="refer-card">
+            <div class="refer-card-text">
+              <span class="eyebrow">Refer a Friend</span>
+              <h3>Give $100, Get $100</h3>
+              <p>Love your Vaurel? Share it. Your friends get <strong>$100 off</strong> their first watch, and you get <strong>$100 in store credit</strong> for every friend who keeps theirs. There&rsquo;s no limit.</p>
+              <ol class="refer-card-steps">
+                <li>When your watch arrives, find the serial number and registration code on your warranty card.</li>
+                <li>Enter them on our Refer a Friend page to get your personal code and link.</li>
+                <li>Share it, and earn $100 for each friend.</li>
+              </ol>
+              <div class="refer-actions">
+                <a href="refer.html" class="btn btn--solid">How It Works</a>
+                <a href="collection.html" class="btn">Continue Exploring</a>
+              </div>
+            </div>
+            <div class="refer-card-badge" aria-hidden="true">
+              <span>$100</span>
+              <small>for you</small>
+              <span>$100</span>
+              <small>for a friend</small>
+            </div>
+          </div>
         </div>
 
         <div class="checkout-grid" data-bag-filled hidden>
@@ -219,15 +251,15 @@
     </div>
   </footer>
 
-  <script src="js/products.js?v=30" defer></script>
-  <script src="js/currency.js?v=30" defer></script>
-  <script src="js/founding.js?v=30" defer></script>
-  <script src="js/reviews.js?v=30" defer></script>
-  <script src="js/wishlist.js?v=30" defer></script>
-  <script src="js/shop.js?v=30" defer></script>
-  <script src="js/shopify.js?v=30" defer></script>
-  <script src="js/referral.js?v=30" defer></script>
-  <script src="js/cart.js?v=30" defer></script>
-  <script src="js/signup.js?v=30" defer></script>
+  <script src="js/products.js?v=31" defer></script>
+  <script src="js/currency.js?v=31" defer></script>
+  <script src="js/founding.js?v=31" defer></script>
+  <script src="js/reviews.js?v=31" defer></script>
+  <script src="js/wishlist.js?v=31" defer></script>
+  <script src="js/shop.js?v=31" defer></script>
+  <script src="js/shopify.js?v=31" defer></script>
+  <script src="js/referral.js?v=31" defer></script>
+  <script src="js/cart.js?v=31" defer></script>
+  <script src="js/signup.js?v=31" defer></script>
 </body>
 </html>
