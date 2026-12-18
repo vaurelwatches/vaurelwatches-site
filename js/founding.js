@@ -1,7 +1,7 @@
 /* ==========================================================================
    Vaurel — Founding Edition launch offer
    The first 50 Vaurel watches sold on the website, across the whole collection:
-   $1,195 instead of $1,395, numbered 01–50. It is ONE shared count for all
+   $200 off every watch (men's $1,195, women's $1,050), numbered 01–50. It is ONE shared count for all
    models: every single watch sold counts as 1 (an order of 2 watches uses 2).
 
    AFTER EACH CONFIRMED FOUNDING ORDER: raise `sold` by the number of founding
@@ -43,7 +43,14 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
   var money = { format: function (usd) {
     return window.VAUREL_PRICE ? window.VAUREL_PRICE.html(usd) : "$" + Number(usd).toLocaleString("en-US");
   } };
-  var regular = ((window.VAUREL_PRODUCTS || [])[0] || { price: 1395 }).price;
+  // Founding prices for each collection, e.g. "$1,195 for men's and $1,050 for women's"
+  function priceFor(collection) {
+    var p = (window.VAUREL_PRODUCTS || []).filter(function (x) { return x.collection === collection; })[0];
+    return p ? p.price : null;
+  }
+  var men = priceFor("men"), women = priceFor("women");
+  var prices = [men ? money.format(t.price(men)) + " for men\u2019s" : "", women ? money.format(t.price(women)) + " for women\u2019s" : ""]
+    .filter(Boolean).join(" and ");
   var left = t.remaining();
   var pct = Math.round(((f.total - left) / f.total) * 100);
 
@@ -51,8 +58,8 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
     var body = section.querySelector("[data-founding-body]");
     body.innerHTML = t.open()
       ? '<p class="founding-lead">The first ' + f.total + " Vaurel watches sold, across the whole collection, are numbered 01&ndash;" + f.total +
-          ", each with a numbered certificate and warranty card, at a founding price of <strong>" + money.format(t.price(regular)) +
-          "</strong> instead of " + money.format(regular) + ".</p>" +
+          ", each with a numbered certificate and warranty card, at a founding price of <strong>" + money.format(f.discount) +
+          " off</strong>: " + prices + ".</p>" +
         '<div class="founding-meter founding-meter--wide" role="img" aria-label="' + left + " of " + f.total + ' founding watches left"><span style="width:' + pct + '%"></span></div>' +
         '<p class="founding-count"><strong>' + left + " of " + f.total + "</strong> left in the collection</p>" +
         '<a href="collection.html" class="btn btn--solid">Reserve Yours</a>'
@@ -63,7 +70,7 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
 
   document.querySelectorAll("[data-founding-note]").forEach(function (note) {
     note.innerHTML = t.open()
-      ? "Founding Edition: " + money.format(t.price(regular)) + " for the first " + f.total + " watches sold across the collection, numbered 01\u2013" + f.total + ". " + left + " of " + f.total + " left."
+      ? "Founding Edition: " + money.format(f.discount) + " off the first " + f.total + " watches sold across the collection (" + prices + "), numbered 01\u2013" + f.total + ". " + left + " of " + f.total + " left."
       : "The Founding Edition is sold out. Thank you to our first " + f.total + " owners.";
     note.hidden = false;
   });
