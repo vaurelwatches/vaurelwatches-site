@@ -12,6 +12,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `collection.html` | Full collection: men's and women's together   |
 | `about.html`      | About: story, craft, values                   |
 | `contact.html`    | Contact: form, email, Instagram                |
+| `care.html`       | Watch Care & Service: winding, setting, water, magnets, strap care, cleaning, storage, servicing and repairs |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
 | `privacy.html`    | Privacy Policy |
@@ -61,7 +62,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=28` and `js/...js?v=28`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=29`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=29` and `js/...js?v=29`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=30`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
