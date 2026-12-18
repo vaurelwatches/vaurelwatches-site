@@ -168,7 +168,8 @@
     document.querySelectorAll("[data-product-grid]").forEach(function (grid) {
       var which = grid.getAttribute("data-product-grid");
       var list;
-      if (which === "featured") list = products.filter(function (p) { return p.featured; }).slice(0, 3);
+      if (which === "featured") list = products.filter(function (p) { return p.featured; })
+        .sort(function (a, b) { return Number(a.featured) - Number(b.featured); }).slice(0, 3);
       else if (which === "wishlist") list = wishlistWatches();
       else if (which === "related") list = products.filter(function (p) { return current && p.id !== current.id && p.collection === current.collection; }).slice(0, 3);
       else list = products.filter(function (p) { return p.collection === which; });

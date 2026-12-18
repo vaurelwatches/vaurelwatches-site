@@ -9,7 +9,7 @@
      collection  "men" or "women" (the same name can be used in both)
      type        small label above the name (e.g. "Automatic")
      price       price in US dollars, as a plain number (no $ or commas)
-     featured    true to show it on the Home page (the first 3 are shown)
+     featured    1, 2 or 3 to show it on the Home page in that order (false to hide)
      details     the specification list on the watch page
      description short paragraph on the watch page
      angles      the photos, in order. For each angle there must be two files:
@@ -28,7 +28,7 @@ window.VAUREL_PRODUCTS = [
     collection: "men",
     type: "Automatic",
     price: 1395,
-    featured: true,
+    featured: false,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Rose gold-tone stainless steel", Dial: "Green", Strap: "Genuine leather, green", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
     description: "A deep green dial framed in a warm rose gold-tone case, with Vaurel's signature V opening onto the automatic movement beneath. Finished on a green genuine leather strap."
@@ -50,7 +50,7 @@ window.VAUREL_PRODUCTS = [
     collection: "men",
     type: "Automatic",
     price: 1395,
-    featured: true,
+    featured: false,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Rose gold-tone stainless steel", Dial: "Black", Strap: "Genuine leather, black", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
     description: "A black dial in a rose gold-tone case on black genuine leather: the most classic pairing in the collection."
@@ -61,7 +61,7 @@ window.VAUREL_PRODUCTS = [
     collection: "men",
     type: "Automatic",
     price: 1395,
-    featured: false,
+    featured: 3,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Polished stainless steel", Dial: "Silver", Strap: "Genuine leather, black", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
     description: "A bright silver dial in polished stainless steel on black genuine leather, crisp and understated."
@@ -72,7 +72,7 @@ window.VAUREL_PRODUCTS = [
     collection: "men",
     type: "Automatic",
     price: 1395,
-    featured: false,
+    featured: 2,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Rose gold-tone stainless steel", Dial: "Brown", Strap: "Genuine leather, brown", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
     description: "A rich brown dial in a rose gold-tone case, paired with a brown genuine leather strap."
@@ -82,8 +82,8 @@ window.VAUREL_PRODUCTS = [
     name: "Blush Ivory",
     collection: "women",
     type: "Automatic",
-    price: 1395,
-    featured: false,
+    price: 1250,
+    featured: 1,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Polished stainless steel", Dial: "Ivory", Strap: "Genuine leather, blush", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
     description: "A soft ivory dial in polished stainless steel, paired with a blush genuine leather strap."
@@ -93,8 +93,8 @@ window.VAUREL_PRODUCTS = [
     name: "Rose Pink",
     collection: "women",
     type: "Automatic",
-    price: 1395,
-    featured: true,
+    price: 1250,
+    featured: false,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Rose gold-tone stainless steel", Dial: "Rose pink", Strap: "Genuine leather, blush", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
     description: "A rose pink dial set in a warm rose gold-tone case, on a blush genuine leather strap."
@@ -104,7 +104,7 @@ window.VAUREL_PRODUCTS = [
     name: "Midnight Blue",
     collection: "women",
     type: "Automatic",
-    price: 1395,
+    price: 1250,
     featured: false,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Polished stainless steel", Dial: "Blue", Strap: "Genuine leather, blue", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
@@ -115,7 +115,7 @@ window.VAUREL_PRODUCTS = [
     name: "Emerald Green",
     collection: "women",
     type: "Automatic",
-    price: 1395,
+    price: 1250,
     featured: false,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Rose gold-tone stainless steel", Dial: "Green", Strap: "Genuine leather, green", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
@@ -126,7 +126,7 @@ window.VAUREL_PRODUCTS = [
     name: "Espresso Brown",
     collection: "women",
     type: "Automatic",
-    price: 1395,
+    price: 1250,
     featured: false,
     angles: ["front", "dial", "side", "back", "wrist"],
     details: { Case: "Rose gold-tone stainless steel", Dial: "Brown", Strap: "Genuine leather, brown", Movement: "Automatic", "Water resistance": "5 ATM (50 m)" },
