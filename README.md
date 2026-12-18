@@ -26,6 +26,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `js/signup.js`    | Launch news sign-up forms (Home page and every footer) |
 | `js/shopify.js`   | **Shopify checkout** settings (switched off until the Shopify store exists) |
 | `wishlist.html` / `js/wishlist.js` / `js/wishlist-page.js` | Wishlist: hearts on watches, header heart, My Wishlist page and share links |
+| `js/instagram.js` | Instagram section on the Home page: the photos and the post each one links to |
 | `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
 | `shopify/`        | Ready-to-paste extras for Shopify, such as the referral section of the order confirmation email |
 | `js/founding.js`  | **Founding Edition** launch offer: first 50 watches, numbered (update `sold` here) |
@@ -63,7 +64,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=31` and `js/...js?v=31`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=32`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=32` and `js/...js?v=32`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=33`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -104,6 +105,10 @@ This website keeps its own pages, bag and checkout page. Shopify is used only fo
 - "Place Pre-order" becomes "Continue to Secure Checkout". The name and address fields leave the Vaurel checkout page, because Shopify asks for them.
 - Gift options, the gift note, notes, the referral code and the Founding Edition count arrive with the order, as order notes and attributes.
 - The wording about payment switches automatically on the watch pages, bag, checkout, Warranty & Shipping, Terms and Privacy Policy: customers pay in full to reserve, and can cancel before shipping for a full refund.
+
+## Instagram section
+
+The Home page shows 8 photos under "Follow @vaurelofficial". They are listed in `js/instagram.js`. For now they use the watch photos and open your Instagram profile. As you post, swap in your best posts: put the photo in `images/` (square works best), set `image` to it and `link` to the post's address, then raise the `?v=` number. Or send me the post links and I'll do it. Later, this can show your latest posts automatically, through a feed service such as Behold or the Vaurel server.
 
 ## Prices in the visitor's currency
 
