@@ -28,6 +28,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `wishlist.html` / `js/wishlist.js` / `js/wishlist-page.js` | Wishlist: hearts on watches, header heart, My Wishlist page and share links |
 | `gift-guide.html` / `js/gift-guide.js` | Gift Guide: For Him, For Her, His & Hers pairs, occasions and a seasonal edit (choose the watches in `js/gift-guide.js`) |
 | `finder.html` / `js/finder.js` | Watch Finder: four questions, then the best match and two alternatives |
+| `404.html`        | "Page not found" page, shown by GitHub Pages for any missing address. It finds the site's root itself, so it also works on your own domain. |
 | `js/zoom.js`      | Photo zoom on watch pages (hover to magnify) and the full-screen gallery (pinch, double-tap, swipe) |
 | `js/instagram.js` | Instagram section on the Home page: the photos and the post each one links to |
 | `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
@@ -67,7 +68,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=36` and `js/...js?v=36`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=37`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=37` and `js/...js?v=37`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=38`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
