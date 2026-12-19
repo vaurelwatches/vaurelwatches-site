@@ -70,7 +70,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=42` and `js/...js?v=42`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=43`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=43` and `js/...js?v=43`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=44`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -129,7 +129,7 @@ Because orders are charged in US dollars, other currencies show as approximate (
 
 ## Founding Edition (first 50 watches)
 
-The first 50 watches sold on the website, counted together across all models (every single watch counts as 1), are $200 off: men's $1,195 instead of $1,395, women's $1,050 instead of $1,250 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
+The first 50 watches sold on the website, counted together across all models (every single watch counts as 1), are $200 off: men's $1,295 instead of $1,495, women's $1,195 instead of $1,395 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
 
 **After each founding order you confirm:**
 1. Give each founding watch the next number (01, 02, …) and note it in your order sheet, with the watch's serial number.
