@@ -15,12 +15,17 @@
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return "blocked"; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 
+  // Testing: add ?welcome=test to any page address to open it straight away, whatever happened before
+  var testing = new URLSearchParams(location.search).get("welcome") === "test";
+
   var page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
-  if (/^(checkout|register|refer)\.html$/.test(page) || document.querySelector(".notfound-hero")) return;
-  if (get("vaurel-signed-up")) return;
-  var seen = Number(get(SEEN) || 0);
-  if (get(SEEN) === "blocked" || (seen && Date.now() - seen < DAYS * 864e5)) return;
-  if (window.VAUREL_REFERRAL_ARRIVED || new URLSearchParams(location.search).has("ref")) return; // a referral welcome is already showing
+  if (!testing) {
+    if (/^(checkout|register|refer)\.html$/.test(page) || document.querySelector(".notfound-hero")) return;
+    if (get("vaurel-signed-up")) return;
+    var seen = Number(get(SEEN) || 0);
+    if (get(SEEN) === "blocked" || (seen && Date.now() - seen < DAYS * 864e5)) return;
+    if (window.VAUREL_REFERRAL_ARRIVED || new URLSearchParams(location.search).has("ref")) return; // a referral welcome is already showing
+  }
 
   // Built now (hidden), so js/signup.js wires up its form like the others
   var box = document.createElement("div");
@@ -107,7 +112,7 @@
     window.removeEventListener("scroll", onScroll);
     document.removeEventListener("mouseout", onLeave);
   }
-  timer = setTimeout(open, window.VAUREL_WELCOME_DELAY || DELAY);
+  timer = setTimeout(open, testing ? 600 : (window.VAUREL_WELCOME_DELAY || DELAY));
   window.addEventListener("scroll", onScroll, { passive: true });
   if (window.matchMedia && window.matchMedia("(hover: hover)").matches) document.addEventListener("mouseout", onLeave);
 })();
