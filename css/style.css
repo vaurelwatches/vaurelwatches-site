@@ -2067,3 +2067,21 @@ body.lightbox-open { overflow: hidden; }
 .section--light .eyebrow { color: #8c5a45; }
 .section--light .btn:not(.btn--solid) { color: #8c5a45; border-color: #b98468; }
 .section--light .btn:not(.btn--solid):hover, .section--light .btn:not(.btn--solid):focus-visible { color: var(--white); background: #8c5a45; border-color: #8c5a45; }
+/* Home page story: the wrist photo fills its half, shown from the cuff to the watch */
+.home-story .story-chapter-media img { object-position: 40% 45%; }
+.home-story { min-height: 72vh; }
+@media (max-width: 820px) {
+  .home-story .story-chapter-media { aspect-ratio: 1 / 1; }
+  .home-story .story-chapter-media img { object-position: 45% 40%; }
+}
+
+/* ---------- Phone header: menu on the left, VAUREL centred, wishlist and bag on the right ---------- */
+@media (max-width: 820px) {
+  .site-header .container { display: grid; grid-template-columns: 88px 1fr 44px 44px; align-items: center; justify-content: stretch; }
+  .site-header .header-actions { display: contents; }
+  .site-header nav { grid-column: 1; grid-row: 1; justify-self: start; }
+  .site-header .nav-toggle-label { margin-left: -10px; }
+  .site-header .logo { grid-column: 2; grid-row: 1; justify-self: center; }
+  .site-header .wish-toggle { grid-column: 3; grid-row: 1; margin: 0; }
+  .site-header .cart-toggle { grid-column: 4; grid-row: 1; margin: 0 -10px 0 0; }
+}
