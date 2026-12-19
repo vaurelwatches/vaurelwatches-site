@@ -1901,3 +1901,42 @@ body.lightbox-open { overflow: hidden; }
   .lb-prev, .lb-next { display: none; }
   .lb-thumbs button { width: 44px; }
 }
+
+/* ---------- Watch Finder ---------- */
+.finder { max-width: 980px; margin: 0 auto; scroll-margin-top: calc(var(--header-height) + 1rem); }
+.finder-progress { height: 2px; background: #2a2a2a; margin-bottom: 2rem; }
+.finder-progress span { display: block; height: 100%; width: 0; background: var(--gold-gradient); transition: width 0.4s ease; }
+.finder-step { text-align: center; font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin: 0 0 0.75rem; }
+.finder-title { text-align: center; font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 2.25rem; }
+.finder-title:focus { outline: none; }
+.finder-lead { text-align: center; max-width: 620px; margin: -1.25rem auto 2.5rem; color: rgba(255, 255, 255, 0.75); }
+.finder-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; max-width: 960px; margin: 0 auto; }
+.finder-options > .finder-option { flex: 1 1 200px; max-width: 230px; }
+@media (max-width: 560px) {
+  .finder-options > .finder-option { flex-basis: 100%; max-width: none; min-height: 92px; padding: 1.1rem; }
+}
+.finder-option {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.4rem; text-align: center;
+  min-height: 140px; padding: 1.5rem 1.25rem; cursor: pointer;
+  background: var(--black-soft); border: 1px solid var(--black-line); color: var(--white);
+  font-family: var(--font-body); transition: border-color 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+.finder-option:hover, .finder-option:focus-visible { border-color: var(--gold); transform: translateY(-3px); outline: none; }
+.finder-option.is-selected { border-color: var(--gold); background: rgba(237, 190, 163, 0.08); }
+.finder-option-label { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.2; }
+.finder-option-note { font-size: 0.8rem; color: rgba(255, 255, 255, 0.6); }
+.finder-swatch { width: 34px; height: 34px; border-radius: 50%; margin-bottom: 0.35rem; border: 1px solid rgba(255, 255, 255, 0.15); }
+.finder-swatch--rose { background: linear-gradient(135deg, #f3cdb6, #dca991 50%, #b98468); }
+.finder-swatch--steel { background: linear-gradient(135deg, #f2f2f2, #b9bcc0 50%, #8a8d91); }
+.finder-swatch--light { background: linear-gradient(135deg, #f7f1e6, #e7dccb); }
+.finder-swatch--dark { background: linear-gradient(135deg, #3a2a22, #0d0d0d); }
+.finder-swatch--colour { background: conic-gradient(#1f5b45 0 33%, #1d2c57 0 66%, #e3a9ad 0); }
+.finder-back { display: block; margin: 2rem auto 0; background: none; border: 0; cursor: pointer; color: rgba(255, 255, 255, 0.65); font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; padding: 0.75rem; }
+.finder-back:hover, .finder-back:focus-visible { color: var(--gold); }
+.finder-results { align-items: start; }
+.finder-badge { text-align: center; font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255, 255, 255, 0.6); margin: 0 0 0.75rem; }
+.finder-result:first-child .finder-badge { color: var(--gold); }
+.finder-result:first-child .product { border-color: rgba(237, 190, 163, 0.6); }
+.finder-why { text-align: center; font-size: 0.85rem; color: rgba(255, 255, 255, 0.7); margin: 1rem 0 0; padding: 0 0.5rem; }
+.finder-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 3rem; }
+.page-note--finder a { color: var(--gold); border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
