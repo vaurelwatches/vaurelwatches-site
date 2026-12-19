@@ -31,7 +31,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `404.html`        | "Page not found" page, shown by GitHub Pages for any missing address. It finds the site's root itself, so it also works on your own domain. |
 | `js/zoom.js`      | Photo zoom on watch pages (hover to magnify) and the full-screen gallery (pinch, double-tap, swipe) |
 | `js/instagram.js` | Instagram section on the Home page: the photos and the post each one links to |
-| `js/currency.js`  | Prices in the visitor's currency, and the currency menu in the header |
+| `js/currency.js`  | Prices in the visitor's currency (chosen automatically), and the currency menu in the footer |
 | `shopify/`        | Ready-to-paste extras for Shopify, such as the referral section of the order confirmation email |
 | `js/founding.js`  | **Founding Edition** launch offer: first 50 watches, numbered (update `sold` here) |
 | `js/register.js`  | Watch registration page |
@@ -68,7 +68,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=37` and `js/...js?v=37`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=38`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=38` and `js/...js?v=38`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=39`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -117,7 +117,7 @@ The Home page shows 8 photos under "Follow @vaurelofficial". They are listed in 
 ## Prices in the visitor's currency
 
 Prices are set in US dollars in `js/products.js`. Each visitor sees them in their own currency, chosen in this order:
-1. what they picked in the currency menu (remembered);
+1. what they picked in the currency menu at the bottom of every page (remembered);
 2. where they are, from their device's time zone (for example Paris shows euros, Dubai shows dirhams);
 3. their browser language's country.
 

@@ -179,12 +179,16 @@
     currency: function () { return currency; },
   };
 
-  // The currency menu, next to the bag
+  // The currency menu, in the footer (the currency is chosen automatically; this is for changing it)
   function buildPicker() {
-    document.querySelectorAll(".header-actions").forEach(function (actions) {
+    document.querySelectorAll(".footer-bottom").forEach(function (actions) {
       if (actions.querySelector(".currency-select")) return;
       var wrap = document.createElement("label");
       wrap.className = "currency-select";
+      var text = document.createElement("span");
+      text.className = "currency-select-label";
+      text.textContent = "Currency";
+      wrap.appendChild(text);
       var select = document.createElement("select");
       select.setAttribute("aria-label", "Currency");
       CURRENCIES.forEach(function (code) {
@@ -201,8 +205,7 @@
         window.dispatchEvent(new Event("vaurel:currency-change"));
       });
       wrap.appendChild(select);
-      var bag = actions.querySelector(".cart-toggle");
-      actions.insertBefore(wrap, bag || null);
+      actions.insertBefore(wrap, actions.children[1] || null);
     });
   }
 
