@@ -321,8 +321,45 @@
     });
   }
 
+  // Sticky Pre-order bar on phones and tablets: appears once the main Pre-order button scrolls away
+  function setUpStickyBar(product) {
+    var mainBtn = document.querySelector(".product-detail-btn");
+    if (!product || !mainBtn || !("IntersectionObserver" in window)) return;
+    var name = escapeHtml(product.name);
+    var bar = document.createElement("div");
+    bar.className = "sticky-buy";
+    bar.setAttribute("aria-hidden", "true");
+    bar.innerHTML =
+      '<img src="' + photo(product, product.angles[0], true) + '" alt="" width="56" height="70">' +
+      '<div class="sticky-buy-info">' +
+        '<p class="sticky-buy-label">' + escapeHtml(collectionLabel(product)) + "</p>" +
+        '<p class="sticky-buy-name">' + name + "</p>" +
+        '<p class="sticky-buy-price">' + price(founding.open() ? founding.price(product.price) : product.price) +
+          (founding.open() ? ' <s class="price-regular">' + price(product.price, { approx: false }) + "</s>" : "") + "</p>" +
+      "</div>" +
+      preorderButton(product, "sticky-buy-btn");
+    document.body.appendChild(bar);
+
+    var mainVisible = true, footerVisible = false;
+    function update() {
+      var show = !mainVisible && !footerVisible && !document.body.classList.contains("bag-open");
+      bar.classList.toggle("is-shown", show);
+      bar.setAttribute("aria-hidden", show ? "false" : "true");
+      bar.querySelectorAll("button").forEach(function (b) { b.tabIndex = show ? 0 : -1; });
+    }
+    new IntersectionObserver(function (entries) {
+      mainVisible = entries[0].isIntersecting || entries[0].boundingClientRect.top > 0;
+      update();
+    }).observe(mainBtn);
+    var footer = document.querySelector(".site-footer");
+    if (footer) new IntersectionObserver(function (entries) { footerVisible = entries[0].isIntersecting; update(); }).observe(footer);
+    new MutationObserver(update).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+    update();
+  }
+
   var current = renderProductPage();
   fillGrids(current);
+  setUpStickyBar(current);
   window.VAUREL_SHOP = {
     refresh: function () { fillGrids(current); },
     wishlistWatches: wishlistWatches,

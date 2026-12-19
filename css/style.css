@@ -1940,3 +1940,29 @@ body.lightbox-open { overflow: hidden; }
 .finder-why { text-align: center; font-size: 0.85rem; color: rgba(255, 255, 255, 0.7); margin: 1rem 0 0; padding: 0 0.5rem; }
 .finder-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 3rem; }
 .page-note--finder a { color: var(--gold); border-bottom: 1px solid rgba(237, 190, 163, 0.4); }
+
+/* ---------- Sticky Pre-order bar (phones and tablets) ---------- */
+.sticky-buy { display: none; }
+@media (max-width: 960px) {
+  .sticky-buy {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 140;
+    display: flex; align-items: center; gap: 0.85rem;
+    padding: 0.65rem var(--gutter) calc(0.65rem + env(safe-area-inset-bottom, 0px));
+    background: rgba(17, 17, 17, 0.96); border-top: 1px solid rgba(237, 190, 163, 0.35);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
+    transform: translateY(110%); visibility: hidden;
+    transition: transform 0.35s ease, visibility 0.35s;
+  }
+  .sticky-buy.is-shown { transform: translateY(0); visibility: visible; }
+  .sticky-buy img { flex: none; width: 44px; height: 55px; object-fit: cover; background: var(--photo-bg); }
+  .sticky-buy-info { flex: 1; min-width: 0; }
+  .sticky-buy-label { margin: 0; font-size: 0.58rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--grey); }
+  .sticky-buy-name { margin: 0; font-family: var(--font-display); font-size: 1.05rem; color: var(--white); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sticky-buy-price { margin: 0.1rem 0 0; font-size: 0.85rem; color: var(--gold); white-space: nowrap; }
+  .sticky-buy-price .price-regular { font-size: 0.75rem; margin-left: 0.3rem; }
+  .sticky-buy-btn { flex: none; padding-left: 1.2rem; padding-right: 1.2rem; }
+  /* Keep messages above the bar */
+  body:has(.sticky-buy.is-shown) .wish-toast,
+  body:has(.sticky-buy.is-shown) .referral-banner { bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)); }
+}
