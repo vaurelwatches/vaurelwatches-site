@@ -44,6 +44,7 @@
   }
   if (!code) return;
   write(code);
+  window.VAUREL_REFERRAL_ARRIVED = true; // the welcome pop-up then stays away
 
   function banner(text) {
     var bar = document.createElement("div");
