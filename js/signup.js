@@ -21,7 +21,14 @@
     el.classList.toggle("is-error", !!isError);
   }
 
+  // Remember that this visitor has signed up (the welcome pop-up then never shows)
+  function remember() {
+    try { localStorage.setItem("vaurel-signed-up", "1"); } catch (e) {}
+    window.dispatchEvent(new Event("vaurel:signed-up"));
+  }
+
   function done(form) {
+    remember();
     form.classList.add("is-done");
     setMessage(form, "Thank you. You’re on the list for Vaurel launch news.");
   }
@@ -45,6 +52,7 @@
         var body = "Please add me to the Vaurel launch news list.\n\nEmail: " + email;
         window.location.href = "mailto:" + SIGNUP_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
         setMessage(form, "Your email app has opened with your sign-up. Press Send to join the list.");
+        remember();
         return;
       }
 

@@ -342,7 +342,7 @@
 
     var mainVisible = true, footerVisible = false;
     function update() {
-      var show = !mainVisible && !footerVisible && !document.body.classList.contains("bag-open");
+      var show = !mainVisible && !footerVisible && !document.body.classList.contains("bag-open") && !document.body.classList.contains("welcome-open");
       bar.classList.toggle("is-shown", show);
       bar.setAttribute("aria-hidden", show ? "false" : "true");
       bar.querySelectorAll("button").forEach(function (b) { b.tabIndex = show ? 0 : -1; });
