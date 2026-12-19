@@ -2067,3 +2067,10 @@ body.lightbox-open { overflow: hidden; }
 .section--light .eyebrow { color: #8c5a45; }
 .section--light .btn:not(.btn--solid) { color: #8c5a45; border-color: #b98468; }
 .section--light .btn:not(.btn--solid):hover, .section--light .btn:not(.btn--solid):focus-visible { color: var(--white); background: #8c5a45; border-color: #8c5a45; }
+/* Home page story: the wrist photo fills its half, shown from the cuff to the watch */
+.home-story .story-chapter-media img { object-position: 40% 45%; }
+.home-story { min-height: 72vh; }
+@media (max-width: 820px) {
+  .home-story .story-chapter-media { aspect-ratio: 1 / 1; }
+  .home-story .story-chapter-media img { object-position: 45% 40%; }
+}
