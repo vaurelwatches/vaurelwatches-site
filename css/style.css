@@ -392,7 +392,10 @@ p { margin: 0 0 1.25rem; }
   animation: marquee 45s linear infinite;
 }
 
-.marquee:hover .marquee-track { animation-play-state: paused; }
+/* Pause on mouse-over (computers only: on phones a tap counts as hover and would freeze it) */
+@media (hover: hover) and (pointer: fine) {
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+}
 
 .marquee-group {
   display: flex;
