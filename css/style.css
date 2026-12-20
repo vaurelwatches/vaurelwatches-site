@@ -2147,3 +2147,27 @@ body.welcome-open { overflow: hidden; }
   .welcome-later { display: inline-block; float: right; margin: 0.55rem 0 0; }
   .welcome-close { top: 0.5rem; right: 0.5rem; }
 }
+
+/* ---------- Home hero on phones: the photo fills the whole first screen, text over its lower part ---------- */
+@media (max-width: 820px) {
+  .hero { min-height: 100vh; min-height: 100svh; }
+  .hero-media { top: 0; bottom: var(--marquee-height); height: auto; width: 100%; }
+  .hero-media img { object-position: 50% 30%; }
+  .hero-media::after {
+    background:
+      linear-gradient(to top, var(--black) 0%, rgba(10, 10, 10, 0.88) 22%, rgba(10, 10, 10, 0.45) 42%, rgba(10, 10, 10, 0) 60%),
+      linear-gradient(to bottom, rgba(10, 10, 10, 0.55) 0%, rgba(10, 10, 10, 0) 16%);
+  }
+  .hero > .container { align-items: flex-end; padding-bottom: 1.5rem; }
+  .hero .eyebrow { margin-bottom: 0.5rem; }
+  .hero h1 { font-size: clamp(2.5rem, 11.5vw, 3.3rem); margin-bottom: 0.6rem; }
+  .hero p { font-size: 0.95rem; line-height: 1.55; margin-bottom: 1.25rem; max-width: 34rem; }
+  .hero-actions { gap: 0.65rem; }
+  .hero-actions .btn { padding-top: 0.85rem; padding-bottom: 0.85rem; }
+}
+/* Short phones (e.g. iPhone SE): keep the watches in view */
+@media (max-width: 820px) and (max-height: 620px) {
+  .hero p { display: none; }
+  .hero h1 { font-size: 2.4rem; }
+  .hero-media img { object-position: 50% 22%; }
+}
