@@ -2227,3 +2227,46 @@ body.welcome-open { overflow: hidden; }
   .site-header .nav-list { gap: 3rem; }
   .site-header .nav-list a { font-size: 0.7rem; letter-spacing: 0.3em; }
 }
+
+/* ---------- Home hero on computers and sideways iPads: show both watches in full ----------
+   The photo starts below the header, and its width follows the screen height, so the
+   portrait photo isn't cropped at the top on wide, short screens. A narrow fade blends it. */
+@media (min-width: 821px) and (hover: hover), (min-width: 821px) and (orientation: landscape) {
+  .hero-media {
+    top: var(--header-height);
+    bottom: var(--marquee-height);
+    width: min(60%, calc((100svh - var(--header-height) - var(--marquee-height)) * 1.02));
+  }
+  .hero-media img { object-position: 50% 40%; }
+  .hero-media::after {
+    background:
+      linear-gradient(to right, var(--black) 0%, rgba(10, 10, 10, 0.55) 9%, rgba(10, 10, 10, 0) 24%),
+      linear-gradient(to top, var(--black) 0%, rgba(10, 10, 10, 0) 14%),
+      linear-gradient(to bottom, rgba(10, 10, 10, 0.35) 0%, rgba(10, 10, 10, 0) 8%);
+  }
+}
+/* Small laptops: a narrower text column so it doesn't run over the watches */
+@media (min-width: 821px) and (max-width: 1180px) and (hover: hover), (min-width: 821px) and (max-width: 1180px) and (orientation: landscape) {
+  .hero-content { max-width: 400px; }
+  .hero h1 { font-size: clamp(3rem, 6.2vw, 4.4rem); }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .hero-actions .btn { width: 340px; max-width: 100%; text-align: center; }
+}
+/* Computers and sideways iPads: the photo melts into a warm brown glow (taken from the photo's own
+   left edge, #2f1e10) that reaches across towards the wording before fading into black.
+   The glow and the photo's edge start from the same solid brown, with the same top and bottom fades, so there's no seam. */
+@media (min-width: 821px) and (hover: hover), (min-width: 821px) and (orientation: landscape) {
+  .hero-media::before {
+    content: ""; position: absolute; top: 0; bottom: 0; right: 100%; width: 42vw; pointer-events: none;
+    background:
+      linear-gradient(to top, var(--black) 0%, rgba(10, 10, 10, 0) 14%),
+      linear-gradient(to bottom, rgba(10, 10, 10, 0.35) 0%, rgba(10, 10, 10, 0) 8%),
+      linear-gradient(to left, #2f1e10 0%, rgba(47, 30, 16, 0.62) 28%, rgba(36, 24, 14, 0.25) 62%, rgba(10, 10, 10, 0) 100%);
+  }
+  .hero-media::after {
+    background:
+      linear-gradient(to top, var(--black) 0%, rgba(10, 10, 10, 0) 14%),
+      linear-gradient(to bottom, rgba(10, 10, 10, 0.35) 0%, rgba(10, 10, 10, 0) 8%),
+      linear-gradient(to right, #2f1e10 0%, rgba(47, 30, 16, 0.55) 9%, rgba(47, 30, 16, 0) 26%);
+  }
+}
