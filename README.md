@@ -31,7 +31,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `404.html`        | "Page not found" page, shown by GitHub Pages for any missing address. It finds the site's root itself, so it also works on your own domain. |
 | `js/recent.js`    | Recently viewed watches: a row on watch pages and thumbnails in the bag |
 | `js/welcome.js`   | Welcome pop-up for launch news: once, after about 15 seconds, half a page or leaving; never after signing up; away for 30 days after closing. To test it, add `?welcome=test` to any page address. |
-| `js/marquee.js`   | Home page moving banner: always moves; a tap, click, Enter or Space pauses it and plays it again |
+| `js/marquee.js`   | Home page: sizes the first screen to the phone's real visible height (on open and rotation), and the moving banner (always moves; a tap, click, Enter or Space pauses and plays it) |
 | `js/zoom.js`      | Photo zoom on watch pages (hover to magnify) and the full-screen gallery (pinch, double-tap, swipe) |
 | `js/instagram.js` | Instagram section on the Home page: the photos and the post each one links to |
 | `js/currency.js`  | Prices in the visitor's currency (chosen automatically), and the currency menu in the footer |
@@ -71,7 +71,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=52` and `js/...js?v=52`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=53`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=53` and `js/...js?v=53`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=54`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
