@@ -2276,3 +2276,13 @@ body.welcome-open { overflow: hidden; }
 @media (max-width: 820px) {
   .hero { min-height: var(--screen-h, 100svh); }
 }
+
+/* Newer iPhone Safari draws the page behind its floating address bar: the first screen reaches down behind
+   it, and the moving banner's band carries on under the bar with its words just above it (js/marquee.js) */
+.hero .marquee { box-sizing: border-box; height: calc(var(--marquee-height) + var(--bar-gap, 0px)); padding-bottom: var(--bar-gap, 0px); }
+@media (max-width: 820px) {
+  .hero-media { bottom: calc(var(--marquee-height) + var(--bar-gap, 0px)); }
+}
+@media (min-width: 821px) and (max-width: 1100px) and (orientation: portrait) {
+  .hero-media { bottom: calc(var(--marquee-height) + var(--bar-gap, 0px)); }
+}
