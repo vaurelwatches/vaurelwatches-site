@@ -26,11 +26,31 @@
 
   // Fill the first screen exactly: use the real visible height, measured once (and again on rotation),
   // not on every scroll, so the page doesn't jump when the browser's toolbar shrinks or grows.
+  // Newer iPhone Safari draws the page behind its floating, see-through address bar. That covered strip
+  // (the full screen height minus the visible height) is measured too: the first screen reaches down behind
+  // the bar, and the moving banner keeps its words just above it.
   var lastWidth = 0;
+  function fullHeight() {
+    if (window.VAUREL_TEST_FULL_HEIGHT) return window.VAUREL_TEST_FULL_HEIGHT;
+    var probe = document.createElement("div");
+    probe.style.cssText = "position:fixed;top:0;left:0;width:1px;height:100vh;height:100lvh;visibility:hidden;pointer-events:none";
+    document.body.appendChild(probe);
+    var h = probe.getBoundingClientRect().height;
+    probe.remove();
+    return h;
+  }
   function measure() {
     if (window.innerWidth === lastWidth) return;
     lastWidth = window.innerWidth;
-    document.documentElement.style.setProperty("--screen-h", window.innerHeight + "px");
+    var visible = window.innerHeight;
+    var gap = Math.max(0, Math.min(160, Math.round(fullHeight() - visible)));
+    // Safety net for iPhone Safari 26+ (floating glass bar), in case it doesn't report the covered strip:
+    // extend the banner's band below the visible area. Its words stay above the bar either way.
+    var ua = navigator.userAgent, v = ua.match(/Version\/(\d+)/);
+    if (/iPhone/.test(ua) && v && Number(v[1]) >= 26 && !/CriOS|FxiOS|EdgiOS|Instagram|FBAN|FBAV/.test(ua) && gap < 40) gap = 120;
+    var root = document.documentElement.style;
+    root.setProperty("--screen-h", visible + gap + "px");
+    root.setProperty("--bar-gap", gap + "px");
   }
   measure();
   window.addEventListener("resize", measure);
