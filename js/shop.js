@@ -8,6 +8,16 @@
   var products = window.VAUREL_PRODUCTS || [];
   var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 
+  // The model's own details, then the specifications shared by its collection (js/products.js)
+  function specs(product) {
+    var out = {};
+    var shared = (window.VAUREL_SPECS || {})[product.collection] || {};
+    [product.details || {}, shared].forEach(function (group) {
+      Object.keys(group).forEach(function (key) { out[key] = group[key]; });
+    });
+    return out;
+  }
+
   function escapeHtml(text) {
     return String(text).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -224,8 +234,9 @@
         }).join("") +
       "</div>";
 
-    var details = Object.keys(product.details || {}).map(function (key) {
-      return "<div><dt>" + escapeHtml(key) + "</dt><dd>" + escapeHtml(product.details[key]) + "</dd></div>";
+    var allSpecs = specs(product);
+    var details = Object.keys(allSpecs).map(function (key) {
+      return "<div><dt>" + escapeHtml(key) + "</dt><dd>" + escapeHtml(allSpecs[key]) + "</dd></div>";
     }).join("");
 
     var boxItems = IN_THE_BOX.slice();
@@ -362,6 +373,7 @@
   fillGrids(current);
   setUpStickyBar(current);
   window.VAUREL_SHOP = {
+    specs: specs,
     refresh: function () { fillGrids(current); },
     wishlistWatches: wishlistWatches,
     sharedIds: sharedIds,

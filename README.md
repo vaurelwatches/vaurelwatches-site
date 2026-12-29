@@ -72,7 +72,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=55` and `js/...js?v=55`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=56`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=56` and `js/...js?v=56`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=57`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -169,6 +169,20 @@ Once Shopify is on, customers finish on Shopify's own thank-you page. Add the of
 3. Email it to the referrer. When a customer enters a credit code at checkout, check it in your sheet, take it off their payment, and mark it used.
 
 Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
+
+## Watch specifications
+
+Each watch page lists its specifications. The model's own case, dial and strap are in its `details` in `js/products.js`. The sizes, movement and water resistance shared by every men's or women's watch are in `window.VAUREL_SPECS` at the bottom of the same file, so a change there updates every watch in that collection.
+
+| | Men's | Women's |
+|---|---|---|
+| Case size (without crown) | 34 × 40.7 mm | 26 × 31.2 mm |
+| Lug to lug | 49 mm | 37.7 mm |
+| Strap width | 22 mm | 16 mm |
+| Movement | Miyota 8N24 automatic | Miyota 6T28 automatic |
+| Water resistance | 5 ATM (50 m), every watch pressure tested | same |
+
+Case thickness isn't listed yet: add it to `VAUREL_SPECS` and to the sizes answer in `faq.html` once you have it.
 
 ## FAQ page
 
