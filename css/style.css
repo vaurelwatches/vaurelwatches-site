@@ -2286,3 +2286,39 @@ body.welcome-open { overflow: hidden; }
 @media (min-width: 821px) and (max-width: 1100px) and (orientation: portrait) {
   .hero-media { bottom: calc(var(--marquee-height) + var(--bar-gap, 0px)); }
 }
+
+/* ---------- FAQ page (faq.html, js/faq.js) ---------- */
+.faq-search { margin-bottom: 2rem; }
+.faq-search label { display: block; font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+.faq-search input {
+  width: 100%; box-sizing: border-box; padding: 0.95rem 1.1rem; font: inherit; font-size: 1rem;
+  color: #fff; background: #0d0d0d; border: 1px solid var(--black-line); border-radius: 0;
+  -webkit-appearance: none; appearance: none;
+}
+.faq-search input::placeholder { color: var(--grey); }
+.faq-search input:focus { outline: none; border-color: var(--gold); }
+.faq-search-status { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--grey) !important; }
+.faq-search-status:empty { display: none; }
+.faq-topics ul { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.faq-topics li { margin: 0; }
+.faq-topics a {
+  display: inline-block; padding: 0.55rem 1rem; border: 1px solid var(--black-line);
+  font-size: 0.78rem; letter-spacing: 0.08em; color: rgba(255, 255, 255, 0.85); text-decoration: none;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+.faq-topics a:hover, .faq-topics a:focus-visible { border-color: var(--gold); color: var(--gold); }
+.faq-group { margin-top: 3.5rem; }
+.faq-group h2 { scroll-margin-top: calc(var(--header-height) + 1rem); }
+.faq-group[hidden] { display: none; }
+.faq details { scroll-margin-top: calc(var(--header-height) + 1rem); }
+.faq details[hidden] { display: none; }
+.faq .care-faq details p { margin: 0 0 1rem; }
+.faq .care-faq details > :last-child { margin-bottom: 1.25rem; }
+.faq-table-wrap { overflow-x: auto; margin: 0 0 1rem; }
+.faq-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.faq-table th, .faq-table td { padding: 0.6rem 0.75rem; text-align: left; border-bottom: 1px solid var(--black-line); color: rgba(255, 255, 255, 0.85); font-weight: 400; }
+.faq-table thead th { color: var(--gold); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.faq-table tbody th { color: var(--grey); }
+.faq > h2:last-of-type { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--black-line); }
+.product-faq-link { font-size: 0.85rem; color: var(--grey); margin: 0.75rem 0 1.5rem; }
+.product-faq-link a { color: var(--gold); }

@@ -13,6 +13,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `about.html`      | About: story, craft, values                   |
 | `contact.html`    | Contact: form, email, Instagram                |
 | `care.html`       | Watch Care & Service: winding, setting, water, magnets, strap care, cleaning, storage, servicing and repairs |
+| `faq.html`        | FAQ: 25 questions in 7 topics, with a search box (`js/faq.js`). Linked from every footer, the contact page and each watch page |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
 | `privacy.html`    | Privacy Policy |
@@ -168,6 +169,14 @@ Once Shopify is on, customers finish on Shopify's own thank-you page. Add the of
 3. Email it to the referrer. When a customer enters a credit code at checkout, check it in your sheet, take it off their payment, and mark it used.
 
 Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
+
+## FAQ page
+
+`faq.html` groups the questions into topics (Ordering, Shipping, Returns & Warranty, The Watch, Care, Gifting, About). Each question is a `<details>` block: to add one, copy a block into the right topic. `js/faq.js` adds the search box behaviour and builds the questions and answers for Google (FAQ structured data) from the page itself, so nothing else needs updating.
+
+- Watch sizes are in the "What size are the watches?" answer (from the manufacturer's drawings). Case thickness is not listed yet: add a row to that table once you have it.
+- Some questions can be linked to directly, for example `faq.html#q-size`, `#q-water`, `#q-delivery`, `#q-service`, `#q-founding`.
+- If the Founding Edition, the referral amount or the service advice changes, update the matching answer too.
 
 ## Contact form
 
