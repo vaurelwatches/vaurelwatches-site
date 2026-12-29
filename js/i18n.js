@@ -47,9 +47,9 @@
     } catch (e) { return null; }
   }
 
-  // The same page in another language
+  // The same page in another language (from the "page not found" page: that language's Home page)
   function urlFor(code) {
-    var file = location.pathname.split("/").pop() || "index.html";
+    var file = document.documentElement.hasAttribute("data-no-language-switch") ? "index.html" : (location.pathname.split("/").pop() || "index.html");
     return (data.base || "") + (code === "en" ? "" : code + "/") + file + location.search + location.hash;
   }
 

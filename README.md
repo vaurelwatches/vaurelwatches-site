@@ -73,7 +73,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=57` and `js/...js?v=57`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=58`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=58` and `js/...js?v=58`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=59`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -170,6 +170,12 @@ Once Shopify is on, customers finish on Shopify's own thank-you page. Add the of
 3. Email it to the referrer. When a customer enters a credit code at checkout, check it in your sheet, take it off their payment, and mark it used.
 
 Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
+
+## Colour swatches and His & Hers
+
+Each watch page shows round swatches for every colour in its collection, under the price: the dial colour inside a ring of the case colour (rose gold or steel). The current watch is circled, and tapping another opens it. The swatch colours are set in `DIAL_COLOURS` in `js/shop.js`, matched to each watch's `Dial` in `js/products.js`: add a colour there if you add a new dial.
+
+When the other collection has a watch with exactly the same name (today Emerald Green, Midnight Blue and Espresso Brown), a **His & Hers** box shows it with its price, the price for both together, and **Pre-order the Pair**, which adds both to the bag.
 
 ## Watch specifications
 

@@ -72,6 +72,12 @@
   ]
  },
  {
+  "text": "1 review",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "1 star",
   "where": [
    "js/product-reviews.js",
@@ -422,7 +428,7 @@
   ]
  },
  {
-  "text": "<strong>{left} of {total}</strong> left in the collection",
+  "text": "<strong>{left}</strong> founding numbers remaining",
   "where": [
    "js/founding.js",
    "js/shop.js"
@@ -826,6 +832,24 @@
   ]
  },
  {
+  "text": "Be One of the First 50",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Be One of the First {total}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Be one of the first {total}: the first {total} Vaurel watches are numbered 01–{total}, at {discount} off ({prices}). {left} founding numbers remaining.",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
   "text": "Be the First to Know",
   "where": [
    "index.html",
@@ -836,12 +860,6 @@
   "text": "Be the first to share your experience with the {name}.",
   "where": [
    "js/product-reviews.js"
-  ]
- },
- {
-  "text": "Be the first to write a review",
-  "where": [
-   "js/shop.js"
   ]
  },
  {
@@ -1109,6 +1127,12 @@
   "text": "Collection | Vaurel",
   "where": [
    "collection.html"
+  ]
+ },
+ {
+  "text": "Colour",
+  "where": [
+   "js/shop.js"
   ]
  },
  {
@@ -1892,7 +1916,6 @@
  {
   "text": "Founding Edition",
   "where": [
-   "js/shop.js",
    "terms.html"
   ]
  },
@@ -1903,21 +1926,9 @@
   ]
  },
  {
-  "text": "Founding Edition: {discount} off the first {total} watches sold across the collection ({prices}), numbered 01–{total}. {left} of {total} left.",
-  "where": [
-   "js/founding.js"
-  ]
- },
- {
   "text": "Founding price",
   "where": [
    "js/cart.js",
-   "js/shop.js"
-  ]
- },
- {
-  "text": "Founding price &middot; {left} of {total} left in the collection",
-  "where": [
    "js/shop.js"
   ]
  },
@@ -2224,7 +2235,8 @@
  {
   "text": "His &amp; Hers",
   "where": [
-   "gift-guide.html"
+   "gift-guide.html",
+   "js/shop.js"
   ]
  },
  {
@@ -2593,12 +2605,6 @@
   "where": [
    "index.html",
    "js/welcome.js"
-  ]
- },
- {
-  "text": "Launch Offer",
-  "where": [
-   "index.html"
   ]
  },
  {
@@ -3098,6 +3104,12 @@
   ]
  },
  {
+  "text": "One of the first {total} &middot; {left} left",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "Online Boutique",
   "where": [
    "contact.html"
@@ -3107,6 +3119,13 @@
   "text": "Online authenticity checks are coming soon. Register your watch below and we’ll confirm it by email.",
   "where": [
    "js/register.js"
+  ]
+ },
+ {
+  "text": "Only <strong>1</strong> founding number remaining",
+  "where": [
+   "js/founding.js",
+   "js/shop.js"
   ]
  },
  {
@@ -3443,7 +3462,8 @@
  {
   "text": "Pre-order the Pair",
   "where": [
-   "js/gift-guide.js"
+   "js/gift-guide.js",
+   "js/shop.js"
   ]
  },
  {
@@ -3962,6 +3982,7 @@
  {
   "text": "Reviews",
   "where": [
+   "js/shop.js",
    "privacy.html",
    "product.html"
   ]
@@ -4677,13 +4698,13 @@
   ]
  },
  {
-  "text": "The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card, at a founding price of <strong>{discount} off</strong>: {prices}.",
+  "text": "The matching men’s {name}",
   "where": [
-   "js/founding.js"
+   "js/shop.js"
   ]
  },
  {
-  "text": "The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card. Every watch counts as one of the {total}. Founding price {price}, up to {perOrder} per order.",
+  "text": "The matching women’s {name}",
   "where": [
    "js/shop.js"
   ]
@@ -4932,7 +4953,8 @@
  {
   "text": "Together {price}",
   "where": [
-   "js/gift-guide.js"
+   "js/gift-guide.js",
+   "js/shop.js"
   ]
  },
  {
@@ -5041,6 +5063,18 @@
   "text": "Vaurel began behind the counter of our family&rsquo;s jewelry stores. For over 30 years, we&rsquo;ve served Cape Cod and the Islands, in Massachusetts, and as the second generation, I grew up working on watches every day.",
   "where": [
    "index.html"
+  ]
+ },
+ {
+  "text": "Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at <strong>{discount} off</strong>: {prices}.",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at the founding price of {price}. Up to {perOrder} per order.",
+  "where": [
+   "js/shop.js"
   ]
  },
  {
@@ -5812,6 +5846,12 @@
   ]
  },
  {
+  "text": "Write a review",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "Write to us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> or visit our <a href=\"contact.html\">contact page</a>.",
   "where": [
    "returns.html",
@@ -6220,7 +6260,19 @@
   ]
  },
  {
+  "text": "rose gold-tone",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "side and crown",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "steel",
   "where": [
    "js/shop.js"
   ]
@@ -6299,6 +6351,12 @@
   ]
  },
  {
+  "text": "{name}, {case} case",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "{name}, {collection} | Vaurel",
   "where": [
    "js/shop.js"
@@ -6314,6 +6372,12 @@
   "text": "{n} questions match “{q}”.",
   "where": [
    "js/faq.js"
+  ]
+ },
+ {
+  "text": "{n} reviews",
+  "where": [
+   "js/shop.js"
   ]
  },
  {

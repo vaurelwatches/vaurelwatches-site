@@ -133,9 +133,9 @@
     if (focus) form.querySelector('input[name="rating"]').focus();
   }
   toggle.addEventListener("click", function () { openForm(true); });
-  // "Be the first to write a review" link under the watch name
+  // "Write a review" link under the watch name (js/shop.js): open the form as the page jumps to it
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest('a.rating-line--empty');
+    var a = e.target.closest && e.target.closest("[data-write-review]");
     if (a) setTimeout(function () { openForm(false); }, 0);
   });
   if (location.hash === "#write-review") openForm(false);
