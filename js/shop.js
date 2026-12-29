@@ -89,10 +89,15 @@
     );
   }
 
+  // "50 founding numbers remaining" (and "Only 1 founding number remaining")
+  function foundingCount(left) {
+    return left === 1 ? T("Only <strong>1</strong> founding number remaining") : T("<strong>{left}</strong> founding numbers remaining", { left: left });
+  }
+
   function foundingTag() {
     if (!founding.open()) return "";
     var f = founding.settings;
-    return '<p class="founding-tag">' + T("Founding price &middot; {left} of {total} left in the collection", { left: founding.remaining(), total: f.total }) + "</p>";
+    return '<p class="founding-tag">' + T("One of the first {total} &middot; {left} left", { left: founding.remaining(), total: f.total }) + "</p>";
   }
 
   function foundingBox(product) {
@@ -109,10 +114,10 @@
     var pct = Math.round(((f.total - founding.remaining()) / f.total) * 100);
     return (
       '<div class="founding-box">' +
-        '<p class="founding-title">' + T("Founding Edition") + "</p>" +
-        "<p>" + T("The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card. Every watch counts as one of the {total}. Founding price {price}, up to {perOrder} per order.", { total: f.total, price: price(founding.price(product.price)), perOrder: f.perOrder }) + "</p>" +
+        '<p class="founding-title">' + T("Be One of the First {total}", { total: f.total }) + "</p>" +
+        "<p>" + T("Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at the founding price of {price}. Up to {perOrder} per order.", { total: f.total, price: price(founding.price(product.price)), perOrder: f.perOrder }) + "</p>" +
         '<div class="founding-meter" role="img" aria-label="' + escapeHtml(T("{left} of {total} founding watches left", { left: founding.remaining(), total: f.total })) + '"><span style="width:' + pct + '%"></span></div>' +
-        '<p class="founding-count">' + T("<strong>{left} of {total}</strong> left in the collection", { left: founding.remaining(), total: f.total }) + "</p>" +
+        '<p class="founding-count">' + foundingCount(founding.remaining()) + "</p>" +
       "</div>"
     );
   }

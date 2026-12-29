@@ -59,9 +59,9 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
   document.querySelectorAll("[data-founding-section]").forEach(function (section) {
     var body = section.querySelector("[data-founding-body]");
     body.innerHTML = t.open()
-      ? '<p class="founding-lead">' + T("The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card, at a founding price of <strong>{discount} off</strong>: {prices}.", { total: f.total, discount: money.format(f.discount), prices: prices }) + "</p>" +
+      ? '<p class="founding-lead">' + T("Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at <strong>{discount} off</strong>: {prices}.", { total: f.total, discount: money.format(f.discount), prices: prices }) + "</p>" +
         '<div class="founding-meter founding-meter--wide" role="img" aria-label="' + T("{left} of {total} founding watches left", { left: left, total: f.total }) + '"><span style="width:' + pct + '%"></span></div>' +
-        '<p class="founding-count">' + T("<strong>{left} of {total}</strong> left in the collection", { left: left, total: f.total }) + "</p>" +
+        '<p class="founding-count">' + (left === 1 ? T("Only <strong>1</strong> founding number remaining") : T("<strong>{left}</strong> founding numbers remaining", { left: left })) + "</p>" +
         '<a href="collection.html" class="btn btn--solid">' + T("Reserve Yours") + "</a>"
       : '<p class="founding-lead">' + T("All {total} numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.", { total: f.total }) + "</p>" +
         '<a href="collection.html" class="btn">' + T("Explore the Collection") + "</a>";
@@ -70,7 +70,7 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
 
   document.querySelectorAll("[data-founding-note]").forEach(function (note) {
     note.innerHTML = t.open()
-      ? T("Founding Edition: {discount} off the first {total} watches sold across the collection ({prices}), numbered 01\u2013{total}. {left} of {total} left.", { discount: money.format(f.discount), total: f.total, prices: prices, left: left })
+      ? T("Be one of the first {total}: the first {total} Vaurel watches are numbered 01\u2013{total}, at {discount} off ({prices}). {left} founding numbers remaining.", { discount: money.format(f.discount), total: f.total, prices: prices, left: left })
       : T("The Founding Edition is sold out. Thank you to our first {total} owners.", { total: f.total });
     note.hidden = false;
   });
