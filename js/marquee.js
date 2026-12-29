@@ -3,25 +3,23 @@
    First screen: sized to the phone's real visible height (measured when the
    page opens and when it's rotated), so it fills the screen exactly, even
    with Safari's floating toolbar. CSS falls back to 100svh without this.
-   The banner always moves. Tapping or clicking it (or Enter / Space) pauses
-   it, and doing it again starts it, so anyone can stop the motion (WCAG 2.2.2).
+   The banner always moves. Tapping or clicking it pauses it, and doing it
+   again starts it, so anyone can stop the motion (WCAG 2.2.2). Keyboard and
+   screen reader users get a real Pause / Play button, shown when focused.
    ========================================================================== */
 (function () {
   "use strict";
   document.querySelectorAll(".marquee").forEach(function (bar) {
-    bar.setAttribute("role", "button");
-    bar.setAttribute("tabindex", "0");
-    bar.setAttribute("aria-pressed", "false");
-    bar.setAttribute("aria-label", T("Vaurel highlights, moving. Press to pause."));
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "marquee-toggle";
+    btn.textContent = T("Pause the moving banner");
+    bar.appendChild(btn);
     function toggle() {
       var paused = bar.classList.toggle("is-paused");
-      bar.setAttribute("aria-pressed", paused ? "true" : "false");
-      bar.setAttribute("aria-label", paused ? T("Vaurel highlights, paused. Press to play.") : T("Vaurel highlights, moving. Press to pause."));
+      btn.textContent = paused ? T("Play the moving banner") : T("Pause the moving banner");
     }
-    bar.addEventListener("click", toggle);
-    bar.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
-    });
+    bar.addEventListener("click", toggle);   // a click on the button reaches here too
   });
 
   // Fill the first screen exactly: use the real visible height, measured once (and again on rotation),

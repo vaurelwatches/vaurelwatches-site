@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Built by tools/i18n.py. Don't edit: run  python3 tools/i18n.py build  -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/accessibility.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/accessibility.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/accessibility.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/accessibility.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/accessibility.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/care.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/care.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/care.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/care.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/care.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/care.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/care.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/care.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/care.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/care.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/care.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/care.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/care.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/care.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/care.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/care.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/care.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/collection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/collection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/collection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/collection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/collection.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/collection.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/contact.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/faq.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/finder.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/finder.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/finder.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/finder.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/finder.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/finder.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/gift-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/gift-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/gift-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/gift-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/gift-guide.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/men.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/men.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/men.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/men.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/men.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/men.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/men.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/men.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/men.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/men.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/men.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/men.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/men.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/men.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/men.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/men.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/men.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-obsidian-black</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-obsidian-black</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-obsidian-black</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-obsidian-black"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-obsidian-black"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-silver-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-silver-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-silver-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-silver-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-silver-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=mens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=mens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-blush-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-blush-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-blush-ivory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-blush-ivory"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-blush-ivory"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-rose-pink</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-rose-pink</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-rose-pink</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-rose-pink"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-rose-pink"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-midnight-blue</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-midnight-blue"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-midnight-blue"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-emerald-green</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-emerald-green"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-emerald-green"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-espresso-brown</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/product.html?id=womens-espresso-brown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/product.html?id=womens-espresso-brown"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/refer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/refer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/refer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/refer.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/refer.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/refer.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/register.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/register.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/register.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/register.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/register.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/register.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/register.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/register.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/register.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/register.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/register.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/register.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/register.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/register.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/register.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/register.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/returns.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/returns.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/returns.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/returns.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/returns.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/returns.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/terms.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/warranty.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/warranty.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/warranty.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/warranty.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/warranty.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/warranty.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/women.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/women.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/women.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/women.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/fr/women.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/women.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/women.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/women.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/es/women.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/women.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/women.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/women.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+  </url>
+  <url>
+    <loc>https://vaurelwatches.github.io/vaurelwatches-site/ar/women.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/women.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/women.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/women.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/women.html"/>
+  </url>
+</urlset>

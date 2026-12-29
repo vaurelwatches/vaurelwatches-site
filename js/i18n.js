@@ -53,6 +53,20 @@
     return (data.base || "") + (code === "en" ? "" : code + "/") + file + location.search + location.hash;
   }
 
+  // Photos are shown as lighter .webp copies (tools/webp.py). If one can't load (a new photo
+  // not converted yet, or a very old browser), show the original .jpg instead.
+  document.addEventListener("error", function (e) {
+    var img = e.target;
+    if (!img || img.tagName !== "IMG" || img.getAttribute("data-jpg-fallback")) return;
+    var src = img.currentSrc || img.src || "";
+    if (!/\.webp(\?|$)/.test(src)) return;
+    img.setAttribute("data-jpg-fallback", "1");
+    if (img.srcset) img.srcset = img.srcset.replace(/\.webp/g, ".jpg");
+    var picture = img.parentNode && img.parentNode.tagName === "PICTURE" ? img.parentNode : null;
+    if (picture) picture.querySelectorAll("source").forEach(function (s) { s.remove(); });
+    img.src = img.src.replace(/\.webp/, ".jpg");
+  }, true);
+
   window.T = T;
   window.VAUREL_ASSET = asset;
   window.VAUREL_LANGUAGE = { lang: data.lang, dir: data.dir || "ltr", languages: LANGS, urlFor: urlFor };

@@ -341,6 +341,41 @@ def translate_page(src, page, lang, cat, missing):
     return out
 
 
+# Pages left out of the sitemap: private or not useful in search results
+SITEMAP_SKIP = {"checkout.html", "wishlist.html"}
+
+
+def product_ids():
+    src = read(os.path.join(ROOT, "js", "products.js"))
+    return re.findall(r'\bid:\s*"([a-z0-9-]+)"', src)
+
+
+def sitemap():
+    """sitemap.xml: every page in every language, with its translations (hreflang) for Google."""
+    urls = []
+    for page in pages():
+        if page in SITEMAP_SKIP:
+            continue
+        if page == "product.html":
+            urls += ["product.html?id=" + pid for pid in product_ids()]
+        else:
+            urls.append("" if page == "index.html" else page)
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<!-- Built by tools/i18n.py. Don\'t edit: run  python3 tools/i18n.py build  -->',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for u in urls:
+        loc = lambda code: html.escape(SITE + ("" if code == "en" else code + "/") + u)
+        alts = "".join('\n    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (c, loc(c)) for c in ["en"] + list(LANGS))
+        alts += '\n    <xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % loc("en")
+        for code in ["en"] + list(LANGS):
+            out.append("  <url>\n    <loc>%s</loc>%s\n  </url>" % (loc(code), alts))
+    out.append("</urlset>")
+    write(os.path.join(ROOT, "sitemap.xml"), "\n".join(out) + "\n")
+    write(os.path.join(ROOT, "robots.txt"),
+          "# Built by tools/i18n.py\nUser-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE)
+    return len(urls) * (1 + len(LANGS))
+
+
 def build(only_check=False):
     texts = strings_report()
     js = js_strings()
@@ -375,6 +410,7 @@ def build(only_check=False):
         report = [{"text": k, "where": sorted(v)} for k, v in sorted(texts.items())]
         report.append({"text": LEGAL_NOTE, "where": sorted(LEGAL_PAGES)})
         write(os.path.join(ROOT, "i18n", "strings.json"), json.dumps(report, ensure_ascii=False, indent=1) + "\n")
+        summary.append("sitemap.xml: %d addresses" % sitemap())
     print("\n".join(summary))
     for p in problems:
         print("CHECK", p)

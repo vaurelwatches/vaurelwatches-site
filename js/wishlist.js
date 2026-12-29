@@ -37,18 +37,19 @@ window.VAUREL_WISHLIST = (function () {
   var HEART = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 20.3s-7.8-4.7-7.8-10.4A4.4 4.4 0 0 1 12 7.3a4.4 4.4 0 0 1 7.8 2.6c0 5.7-7.8 10.4-7.8 10.4z"/></svg>';
 
   // Heart button for a watch: shop.js places these on cards and watch pages
+  // With a visible label, screen readers read that label (so it matches what people see and say), plus the watch name
   function button(id, extraClass, withLabel) {
     return '<button type="button" class="wish-btn ' + (extraClass || "") + '" data-wish="' + id + '" aria-pressed="' + has(id) + '"' +
-      ' aria-label="' + T("Save the {name} to your wishlist", { name: nameOf(id) }) + '">' + HEART +
-      (withLabel ? '<span class="wish-label">' + (has(id) ? T("Saved to Wishlist") : T("Add to Wishlist")) + "</span>" : "") + "</button>";
+      (withLabel ? ">" : ' aria-label="' + T("Save the {name} to your wishlist", { name: nameOf(id) }) + '">') + HEART +
+      (withLabel ? '<span class="wish-label">' + (has(id) ? T("Saved to Wishlist") : T("Add to Wishlist")) + '</span><span class="visually-hidden">, ' + nameOf(id) + "</span>" : "") + "</button>";
   }
 
   function paint() {
     document.querySelectorAll("[data-wish]").forEach(function (btn) {
       var on = has(btn.getAttribute("data-wish"));
       btn.setAttribute("aria-pressed", on);
-      btn.setAttribute("aria-label", on ? T("Remove the {name} from your wishlist", { name: nameOf(btn.getAttribute("data-wish")) }) : T("Save the {name} to your wishlist", { name: nameOf(btn.getAttribute("data-wish")) }));
       var label = btn.querySelector(".wish-label");
+      if (!label) btn.setAttribute("aria-label", on ? T("Remove the {name} from your wishlist", { name: nameOf(btn.getAttribute("data-wish")) }) : T("Save the {name} to your wishlist", { name: nameOf(btn.getAttribute("data-wish")) }));
       if (label) label.textContent = on ? T("Saved to Wishlist") : T("Add to Wishlist");
     });
     document.querySelectorAll("[data-wish-count]").forEach(function (el) {

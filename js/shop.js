@@ -46,7 +46,7 @@
   }
 
   function photo(product, angle, small) {
-    return window.VAUREL_ASSET("images/watches/" + product.id + "/" + angle + (small ? "-sm" : "") + ".jpg?v=" + (window.VAUREL_PHOTO_VERSION || 1));
+    return window.VAUREL_ASSET("images/watches/" + product.id + "/" + angle + (small ? "-sm" : "") + ".webp?v=" + (window.VAUREL_PHOTO_VERSION || 1));
   }
 
   function collectionLabel(product) {
@@ -274,6 +274,10 @@
 
     var name = escapeHtml(product.name);
     var label = collectionLabel(product);
+    // The language links in the head point to this same watch in each language
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (l) {
+      l.href = l.href.split("?")[0] + "?id=" + encodeURIComponent(product.id);
+    });
     document.title = T("{name}, {collection} | Vaurel", { name: product.name, collection: label });
 
     var slides = product.angles.map(function (angle, i) {

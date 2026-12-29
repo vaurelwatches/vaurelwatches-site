@@ -33,7 +33,8 @@ window.VAUREL_INSTAGRAM = {
   }
 
   grid.innerHTML = ig.posts.map(function (post) {
-    var src = window.VAUREL_ASSET(post.image) + (post.image.indexOf("?") === -1 ? "?v=" + version : "");
+    // Our own photos are shown as their lighter .webp copies (tools/webp.py)
+    var src = window.VAUREL_ASSET(/^images\/.*\.jpg$/.test(post.image) ? post.image.replace(/\.jpg$/, ".webp") : post.image) + (post.image.indexOf("?") === -1 ? "?v=" + version : "");
     return (
       '<li><a href="' + esc(post.link || profile) + '" target="_blank" rel="noopener" class="ig-tile"' +
         ' aria-label="' + esc(T("{name}, on Instagram (opens in a new tab)", { name: post.alt })) + '">' +

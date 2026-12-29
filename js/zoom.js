@@ -70,7 +70,7 @@
       '<p class="lb-hint">' + (finePointer ? T("Click or scroll to zoom") : T("Pinch or double-tap to zoom")) + "</p></div>" +
       '<div class="lb-thumbs" role="group" aria-label="' + T("Choose a photo") + '">' +
         slides.map(function (img, i) {
-          return '<button type="button" data-lb="' + i + '" aria-label="' + T("Photo {n}", { n: i + 1 }) + '"><img src="' + img.getAttribute("src").replace(/(\.jpg)/, "-sm$1").replace(/-sm-sm/, "-sm") + '" alt=""></button>';
+          return '<button type="button" data-lb="' + i + '" aria-label="' + T("Photo {n}", { n: i + 1 }) + '"><img src="' + img.getAttribute("src").replace(/(\.(?:jpg|webp))/, "-sm$1").replace(/-sm-sm/, "-sm") + '" alt=""></button>';
         }).join("") +
       "</div>";
     document.body.appendChild(box);
