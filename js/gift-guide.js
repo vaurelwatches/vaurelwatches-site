@@ -15,25 +15,26 @@ window.VAUREL_GIFT_GUIDE = {
   ],
 
   occasions: [
-    { id: "anniversary", title: "Anniversary", line: "Time, shared.",
-      text: "Mark the years together with a watch made to be worn every day. Add a handwritten note to say the rest.",
+    { id: "anniversary", title: T("Anniversary"), line: T("Time, shared."),
+      text: T("Mark the years together with a watch made to be worn every day. Add a handwritten note to say the rest."),
       picks: ["womens-rose-pink", "mens-obsidian-black", "womens-blush-ivory"] },
-    { id: "wedding", title: "Wedding &amp; Engagement", line: "For the start of forever.",
-      text: "A gift for the couple, or from the bride or groom on the day. Our His &amp; Hers pairs were made for this.",
+    { id: "wedding", title: T("Wedding &amp; Engagement"), line: T("For the start of forever."),
+      text: T("A gift for the couple, or from the bride or groom on the day. Our His &amp; Hers pairs were made for this."),
       picks: ["mens-silver-ivory", "womens-blush-ivory", "mens-midnight-blue"] },
-    { id: "milestones", title: "Graduation &amp; Milestones", line: "A first fine watch.",
-      text: "For a new chapter: a graduation, a first job, a promotion. Something to wear for years and remember the moment by.",
+    { id: "milestones", title: T("Graduation &amp; Milestones"), line: T("A first fine watch."),
+      text: T("For a new chapter: a graduation, a first job, a promotion. Something to wear for years and remember the moment by."),
       picks: ["mens-espresso-brown", "womens-midnight-blue", "mens-emerald-green"] },
-    { id: "birthday", title: "Birthday", line: "Another year, beautifully kept.",
-      text: "A birthday gift that lasts far beyond the day, wrapped and ready, at no extra cost.",
+    { id: "birthday", title: T("Birthday"), line: T("Another year, beautifully kept."),
+      text: T("A birthday gift that lasts far beyond the day, wrapped and ready, at no extra cost."),
       picks: ["womens-emerald-green", "mens-obsidian-black", "womens-rose-pink"] },
   ],
 
   // A seasonal edit. Change the season and picks, or set active: false to hide it.
   seasonal: {
     active: true,
-    title: "The Winter Edit",
-    text: "Deep, rich tones for the colder months: espresso brown, midnight blue and emerald green, on genuine leather straps.",
+    title: T("The Winter Edit"),
+    short: T("Winter Edit"),   // for the menu at the top of the guide
+    text: T("Deep, rich tones for the colder months: espresso brown, midnight blue and emerald green, on genuine leather straps."),
     picks: ["mens-espresso-brown", "womens-midnight-blue", "mens-emerald-green", "womens-espresso-brown"],
   },
 };
@@ -77,10 +78,10 @@ window.VAUREL_GIFT_GUIDE = {
           return '<a href="' + shop.url(p) + '" aria-label="' + esc(shop.label(p) + " " + p.name) + '"><img src="' + shop.photo(p, p.angles[0], true) + '" alt="" width="560" height="700" loading="lazy"></a>';
         }).join("") + "</div>" +
         '<div class="gift-pair-info">' +
-          "<h3>" + esc(ps[0].name) + " for Him &amp; Her</h3>" +
+          "<h3>" + T("{name} for Him &amp; Her", { name: esc(ps[0].name) }) + "</h3>" +
           '<p class="gift-pair-prices">' + ps.map(function (p) { return shop.label(p) + " " + shop.price(shop.foundingPrice(p)); }).join(" &middot; ") + "</p>" +
-          '<p class="gift-pair-total">Together ' + shop.price(total) + "</p>" +
-          '<button type="button" class="btn btn--solid" data-add-pair="' + pair.join(",") + '">Pre-order the Pair</button>' +
+          '<p class="gift-pair-total">' + T("Together {price}", { price: shop.price(total) }) + "</p>" +
+          '<button type="button" class="btn btn--solid" data-add-pair="' + pair.join(",") + '">' + T("Pre-order the Pair") + "</button>" +
         "</div>" +
       "</article>"
     );
@@ -119,7 +120,7 @@ window.VAUREL_GIFT_GUIDE = {
       season.querySelector("[data-season-title]").innerHTML = guide.seasonal.title;
       season.querySelector("[data-season-text]").innerHTML = guide.seasonal.text;
       season.querySelector("[data-season-picks]").innerHTML = watches(guide.seasonal.picks).map(mini).join("");
-      document.querySelectorAll('a[href="#seasonal"]').forEach(function (a) { a.innerHTML = guide.seasonal.title.replace(/^The /, ""); });
+      document.querySelectorAll('a[href="#seasonal"]').forEach(function (a) { a.innerHTML = guide.seasonal.short || guide.seasonal.title; });
     }
   }
   if (window.VAUREL_WISHLIST) window.VAUREL_WISHLIST.paint();

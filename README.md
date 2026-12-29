@@ -13,6 +13,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `about.html`      | About: story, craft, values                   |
 | `contact.html`    | Contact: form, email, Instagram                |
 | `care.html`       | Watch Care & Service: winding, setting, water, magnets, strap care, cleaning, storage, servicing and repairs |
+| `fr/`, `es/`, `ar/` | The French, Spanish and Arabic pages, built by `tools/i18n.py` (see Languages below) |
 | `faq.html`        | FAQ: 25 questions in 7 topics, with a search box (`js/faq.js`). Linked from every footer, the contact page and each watch page |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
@@ -72,7 +73,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=56` and `js/...js?v=56`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=57`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=57` and `js/...js?v=57`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=58`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -183,6 +184,33 @@ Each watch page lists its specifications. The model's own case, dial and strap a
 | Water resistance | 5 ATM (50 m), every watch pressure tested | same |
 
 Case thickness isn't listed yet: add it to `VAUREL_SPECS` and to the sizes answer in `faq.html` once you have it.
+
+## Languages (French, Spanish, Arabic)
+
+The English pages in the main folder are the originals. The French, Spanish and Arabic pages are copies in `fr/`, `es/` and `ar/`, built from the English pages and a translation file for each language: `i18n/fr.json`, `i18n/es.json`, `i18n/ar.json`. Each file maps the English text to its translation.
+
+- **Visitors** see their device's language on their first visit (French, Spanish or Arabic; anything else stays English). The **Language** menu in the footer, next to the currency menu, changes it, and their choice is remembered. Links to a translated page always open in that language.
+- **Arabic** pages read right to left, with Arabic fonts (Noto Naskh Arabic for headings, Tajawal for text).
+- **Watch names** (Espresso Brown, Blush Ivory…) stay in English in every language, like Cartier's Tank or Santos.
+- **Legal pages** (Terms, Privacy, Returns, Warranty) show a note that the English version applies if there's any difference. Please have the translations checked by a native speaker before launch, and the legal pages by a lawyer.
+- **Order, review and registration emails** sent to you stay in English, and pre-order emails say which language the customer used, so you know to reply in it.
+- Google is told about the languages with `hreflang` links in each page's head (the site address is `SITE` at the top of `tools/i18n.py`: change it when the domain changes, then rebuild).
+
+**After changing any English wording, or the `?v=` number, rebuild the translated pages** (Python 3, nothing to install):
+
+```
+python3 tools/i18n.py build
+```
+
+It lists how many texts each language is missing. New or changed English text shows in English on the translated pages until it's translated. To see exactly what's missing:
+
+```
+python3 tools/i18n.py missing fr
+```
+
+That prints the missing French texts as `"English": ""` pairs: fill in each translation and add them to `i18n/fr.json`, then run `build` again. Keep any HTML tags and `{placeholders}` (like `{name}` or `{total}`) exactly as they are; `build` warns if one is missing. `i18n/strings.json` lists every English text and where it's used. Don't edit the files in `fr/`, `es/`, `ar/` or `js/lang/` by hand: `build` replaces them.
+
+In the scripts, visible text is written as `T("English text")` (from `js/i18n.js`), so it can be translated. The watch details and specifications in `js/products.js` are translated automatically.
 
 ## FAQ page
 

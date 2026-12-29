@@ -29,21 +29,21 @@
     result.querySelector("[data-code]").textContent = code;
     result.querySelector("[data-link]").textContent = link;
     result.querySelector("[data-existing]").hidden = !existing;
-    var shareText = "I love my Vaurel watch. Here’s $75 off your first one: " + link + " (I get store credit if you buy one.)";
+    var shareText = T("I love my Vaurel watch. Here’s $75 off your first one: {link} (I get store credit if you buy one.)", { link: link });
     result.querySelector("[data-copy]").addEventListener("click", function (e) {
       var btn = e.currentTarget;
-      var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy Link"; }, 2000); };
+      var done = function () { btn.textContent = T("Copied"); setTimeout(function () { btn.textContent = T("Copy Link"); }, 2000); };
       if (navigator.clipboard) navigator.clipboard.writeText(link).then(done, function () {});
     });
     var share = result.querySelector("[data-share]");
     if (navigator.share) {
       share.hidden = false;
       share.addEventListener("click", function () {
-        navigator.share({ title: "$75 off your first Vaurel", text: shareText }).catch(function () {});
+        navigator.share({ title: T("$75 off your first Vaurel"), text: shareText }).catch(function () {});
       });
     }
     result.querySelector("[data-email-share]").href =
-      "mailto:?subject=" + encodeURIComponent("$75 off your first Vaurel watch") + "&body=" + encodeURIComponent(shareText);
+      "mailto:?subject=" + encodeURIComponent(T("$75 off your first Vaurel watch")) + "&body=" + encodeURIComponent(shareText);
     result.focus();
   }
 
@@ -56,10 +56,10 @@
       code: form.code.value.trim().toUpperCase(),
     };
     var problem =
-      !data.name ? ["name", "Please enter your name."] :
-      !VALID_EMAIL.test(data.email) ? ["email", "Please enter a valid email address."] :
-      !/^VRL-?[MW][A-Z]{2}-?\d{5}$/.test(data.serial.replace(/\s+/g, "")) ? ["serial", "Please enter the serial number from your warranty card, e.g. VRL-MEG-00123."] :
-      data.code.replace(/[^A-Z0-9]/g, "").length !== 8 ? ["code", "Please enter the 8-character registration code from your warranty card."] : null;
+      !data.name ? ["name", T("Please enter your name.")] :
+      !VALID_EMAIL.test(data.email) ? ["email", T("Please enter a valid email address.")] :
+      !/^VRL-?[MW][A-Z]{2}-?\d{5}$/.test(data.serial.replace(/\s+/g, "")) ? ["serial", T("Please enter the serial number from your warranty card, e.g. VRL-MEG-00123.")] :
+      data.code.replace(/[^A-Z0-9]/g, "").length !== 8 ? ["code", T("Please enter the 8-character registration code from your warranty card.")] : null;
     if (problem) {
       say(problem[1], true);
       form[problem[0]].focus();
@@ -77,23 +77,23 @@
       ].join("\n");
       window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Referral code request " + data.serial) +
         "&body=" + encodeURIComponent(body);
-      say("Your email app should open with your request. Just press send, and we’ll email your code within 3 business days.");
+      say(T("Your email app should open with your request. Just press send, and we’ll email your code within 3 business days."));
       return;
     }
 
     var button = form.querySelector('button[type="submit"]');
     button.disabled = true;
-    say("Checking your warranty card…");
+    say(T("Checking your warranty card…"));
     fetch(endpoint + "/referral-code", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
       .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (res) {
         button.disabled = false;
         if (res.ok && res.d.ok) { say(""); showCode(res.d.referralCode, res.d.existing); }
-        else say(res.d.error || "Something went wrong. Please try again.", true);
+        else say(res.d.error || T("Something went wrong. Please try again."), true);
       })
       .catch(function () {
         button.disabled = false;
-        say("We couldn’t reach our server. Please try again, or email " + EMAIL + ".", true);
+        say(T("We couldn’t reach our server. Please try again, or email {email}.", { email: EMAIL }), true);
       });
   });
 })();

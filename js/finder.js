@@ -27,30 +27,35 @@ window.VAUREL_FINDER = {
   var products = window.VAUREL_PRODUCTS || [];
 
   var QUESTIONS = [
-    { key: "for", title: "Who is it for?", options: [
-      { value: "me-men", label: "For me", note: "Men’s collection" },
-      { value: "me-women", label: "For me", note: "Women’s collection" },
-      { value: "him", label: "A gift for him" },
-      { value: "her", label: "A gift for her" },
-      { value: "any", label: "Not sure yet", note: "Show me both collections" },
+    { key: "for", title: T("Who is it for?"), options: [
+      { value: "me-men", label: T("For me"), note: T("Men’s collection") },
+      { value: "me-women", label: T("For me"), note: T("Women’s collection") },
+      { value: "him", label: T("A gift for him") },
+      { value: "her", label: T("A gift for her") },
+      { value: "any", label: T("Not sure yet"), note: T("Show me both collections") },
     ] },
-    { key: "case", title: "Which case colour?", options: [
-      { value: "rose", label: "Warm rose gold-tone", note: "Soft and glowing", swatch: "rose" },
-      { value: "steel", label: "Cool silver steel", note: "Crisp and polished", swatch: "steel" },
-      { value: "any", label: "No preference" },
+    { key: "case", title: T("Which case colour?"), options: [
+      { value: "rose", label: T("Warm rose gold-tone"), note: T("Soft and glowing"), swatch: "rose" },
+      { value: "steel", label: T("Cool silver steel"), note: T("Crisp and polished"), swatch: "steel" },
+      { value: "any", label: T("No preference") },
     ] },
-    { key: "dial", title: "Which dial speaks to you?", options: [
-      { value: "light", label: "Light and classic", note: "Ivory, silver, blush", swatch: "light" },
-      { value: "dark", label: "Dark and bold", note: "Black, espresso", swatch: "dark" },
-      { value: "colour", label: "Rich colour", note: "Emerald, midnight blue, rose", swatch: "colour" },
-      { value: "any", label: "Surprise me" },
+    { key: "dial", title: T("Which dial speaks to you?"), options: [
+      { value: "light", label: T("Light and classic"), note: T("Ivory, silver, blush"), swatch: "light" },
+      { value: "dark", label: T("Dark and bold"), note: T("Black, espresso"), swatch: "dark" },
+      { value: "colour", label: T("Rich colour"), note: T("Emerald, midnight blue, rose"), swatch: "colour" },
+      { value: "any", label: T("Surprise me") },
     ] },
-    { key: "wear", title: "Where will it be worn most?", options: [
-      { value: "everyday", label: "Every day", note: "Work, weekends, everything in between" },
-      { value: "formal", label: "Office and formal", note: "Suits, meetings, black tie" },
-      { value: "evening", label: "Evenings and occasions", note: "Dinners, celebrations, nights out" },
+    { key: "wear", title: T("Where will it be worn most?"), options: [
+      { value: "everyday", label: T("Every day"), note: T("Work, weekends, everything in between") },
+      { value: "formal", label: T("Office and formal"), note: T("Suits, meetings, black tie") },
+      { value: "evening", label: T("Evenings and occasions"), note: T("Dinners, celebrations, nights out") },
     ] },
   ];
+
+  var DIAL_PHRASES = {
+    Ivory: T("an ivory dial"), Silver: T("a silver dial"), "Rose pink": T("a rose pink dial"), Black: T("a black dial"),
+    Brown: T("a brown dial"), Green: T("a green dial"), Blue: T("a blue dial"),
+  };
 
   var answers = {};
   var step = 0;
@@ -65,14 +70,14 @@ window.VAUREL_FINDER = {
     var s = 0, why = [];
     var dial = dialOf(p);
     if (answers["case"] && answers["case"] !== "any") {
-      if (toneOf(p) === answers["case"]) { s += 3; why.push(answers["case"] === "rose" ? "a warm rose gold-tone case" : "a polished silver steel case"); }
+      if (toneOf(p) === answers["case"]) { s += 3; why.push(answers["case"] === "rose" ? T("a warm rose gold-tone case") : T("a polished silver steel case")); }
     }
     if (answers.dial && answers.dial !== "any") {
-      if ((cfg.dials[answers.dial] || []).indexOf(dial) !== -1) { s += 3; why.push((/^[aeiou]/i.test(dial) ? "an " : "a ") + dial.toLowerCase() + " dial"); }
+      if ((cfg.dials[answers.dial] || []).indexOf(dial) !== -1) { s += 3; why.push(DIAL_PHRASES[dial] || T("a {dial} dial", { dial: T(dial).toLowerCase() })); }
     }
     if (answers.wear && (cfg.wear[answers.wear] || []).indexOf(p.id) !== -1) {
       s += 2;
-      why.push({ everyday: "easy to wear every day", formal: "made for the office and formal dress", evening: "made for evenings out" }[answers.wear]);
+      why.push({ everyday: T("easy to wear every day"), formal: T("made for the office and formal dress"), evening: T("made for evenings out") }[answers.wear]);
     }
     if (p.featured) s += 0.5;   // gentle tie-break towards Signature Pieces
     return { p: p, s: s, why: why };
@@ -89,10 +94,10 @@ window.VAUREL_FINDER = {
   }
 
   function sentence(why) {
-    if (!why.length) return "A beautiful all-rounder from the collection.";
-    var last = why.length > 1 ? " and " + why[why.length - 1] : "";
-    var text = (why.length > 1 ? why.slice(0, -1).join(", ") : why[0]) + last;
-    return text.charAt(0).toUpperCase() + text.slice(1) + ".";
+    if (!why.length) return T("A beautiful all-rounder from the collection.");
+    var last = why.length > 1 ? T(" and ") + why[why.length - 1] : "";
+    var text = (why.length > 1 ? why.slice(0, -1).join(T(", ")) : why[0]) + last;
+    return text.charAt(0).toUpperCase() + text.slice(1) + T(".");
   }
 
   function progress() {
@@ -104,7 +109,7 @@ window.VAUREL_FINDER = {
     var q = QUESTIONS[step];
     app.innerHTML =
       '<div class="finder-progress" aria-hidden="true"><span></span></div>' +
-      '<p class="finder-step">Question ' + (step + 1) + " of " + QUESTIONS.length + "</p>" +
+      '<p class="finder-step">' + T("Question {n} of {total}", { n: step + 1, total: QUESTIONS.length }) + "</p>" +
       '<h2 class="finder-title" tabindex="-1">' + esc(q.title) + "</h2>" +
       '<div class="finder-options" role="group" aria-label="' + esc(q.title) + '">' +
         q.options.map(function (o) {
@@ -118,7 +123,7 @@ window.VAUREL_FINDER = {
           );
         }).join("") +
       "</div>" +
-      (step > 0 ? '<button type="button" class="finder-back">&larr; Back</button>' : "");
+      (step > 0 ? '<button type="button" class="finder-back">' + T("&larr; Back") + "</button>" : "");
     progress();
     app.querySelector(".finder-title").focus({ preventScroll: true });
   }
@@ -134,16 +139,16 @@ window.VAUREL_FINDER = {
     var gift = answers["for"] === "him" || answers["for"] === "her";
     app.innerHTML =
       '<div class="finder-progress" aria-hidden="true"><span style="width:100%"></span></div>' +
-      '<p class="finder-step">Your matches</p>' +
-      '<h2 class="finder-title" tabindex="-1">' + (gift ? "The Perfect Gift" : "Your Vaurel") + "</h2>" +
+      '<p class="finder-step">' + T("Your matches") + "</p>" +
+      '<h2 class="finder-title" tabindex="-1">' + (gift ? T("The Perfect Gift") : T("Your Vaurel")) + "</h2>" +
       '<p class="finder-lead">' + (gift
-        ? "Our picks for " + (answers["for"] === "him" ? "him" : "her") + ", with complimentary gift wrapping and a handwritten note at checkout."
-        : "Based on your answers, these are the watches we think you&rsquo;ll love.") + "</p>" +
+        ? (answers["for"] === "him" ? T("Our picks for him, with complimentary gift wrapping and a handwritten note at checkout.") : T("Our picks for her, with complimentary gift wrapping and a handwritten note at checkout."))
+        : T("Based on your answers, these are the watches we think you&rsquo;ll love.")) + "</p>" +
       '<div class="grid finder-results">' +
         list.map(function (m, i) {
           return (
             '<div class="finder-result">' +
-              '<p class="finder-badge">' + (i === 0 ? "Best match" : "Also consider") + "</p>" +
+              '<p class="finder-badge">' + (i === 0 ? T("Best match") : T("Also consider")) + "</p>" +
               shop.cardHtml(m.p, "h3") +
               '<p class="finder-why">' + esc(sentence(m.why)) + "</p>" +
             "</div>"
@@ -151,9 +156,9 @@ window.VAUREL_FINDER = {
         }).join("") +
       "</div>" +
       '<div class="finder-actions">' +
-        '<button type="button" class="btn finder-restart">Start Again</button>' +
-        '<button type="button" class="btn finder-share">Copy Link to Results</button>' +
-        '<a href="collection.html" class="btn">See the Full Collection</a>' +
+        '<button type="button" class="btn finder-restart">' + T("Start Again") + "</button>" +
+        '<button type="button" class="btn finder-share">' + T("Copy Link to Results") + "</button>" +
+        '<a href="collection.html" class="btn">' + T("See the Full Collection") + "</a>" +
       "</div>";
     app.querySelector(".finder-title").focus({ preventScroll: true });
     if (window.VAUREL_WISHLIST) window.VAUREL_WISHLIST.paint();
@@ -179,8 +184,8 @@ window.VAUREL_FINDER = {
     var shareBtn = e.target.closest(".finder-share");
     if (shareBtn && navigator.clipboard) {
       navigator.clipboard.writeText(share()).then(function () {
-        shareBtn.textContent = "Link Copied";
-        setTimeout(function () { shareBtn.textContent = "Copy Link to Results"; }, 2000);
+        shareBtn.textContent = T("Link Copied");
+        setTimeout(function () { shareBtn.textContent = T("Copy Link to Results"); }, 2000);
       }, function () {});
     }
   });

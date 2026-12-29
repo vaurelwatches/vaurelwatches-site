@@ -30,7 +30,7 @@
   function done(form) {
     remember();
     form.classList.add("is-done");
-    setMessage(form, "Thank you. You’re on the list for Vaurel launch news.");
+    setMessage(form, T("Thank you. You’re on the list for Vaurel launch news."));
   }
 
   document.querySelectorAll("[data-signup]").forEach(function (form) {
@@ -41,7 +41,7 @@
       event.preventDefault();
       var email = input.value.trim();
       if (!VALID.test(email)) {
-        setMessage(form, "Please enter a valid email address.", true);
+        setMessage(form, T("Please enter a valid email address."), true);
         input.focus();
         return;
       }
@@ -51,13 +51,13 @@
         var subject = "Launch news sign-up";
         var body = "Please add me to the Vaurel launch news list.\n\nEmail: " + email;
         window.location.href = "mailto:" + SIGNUP_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-        setMessage(form, "Your email app has opened with your sign-up. Press Send to join the list.");
+        setMessage(form, T("Your email app has opened with your sign-up. Press Send to join the list."));
         remember();
         return;
       }
 
       button.disabled = true;
-      setMessage(form, "Signing you up…");
+      setMessage(form, T("Signing you up…"));
       fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
@@ -67,7 +67,7 @@
         done(form);
         input.value = "";
       }).catch(function () {
-        setMessage(form, "Sorry, that didn’t work. Please try again, or email " + SIGNUP_EMAIL + ".", true);
+        setMessage(form, T("Sorry, that didn’t work. Please try again, or email {email}.", { email: SIGNUP_EMAIL }), true);
       }).then(function () {
         button.disabled = false;
       });

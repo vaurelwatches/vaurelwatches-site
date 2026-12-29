@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<!-- Built by tools/i18n.py from ../checkout.html and i18n/fr.json. Don't edit this file: edit the English page or the translation, then run  python3 tools/i18n.py build  -->
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commande | Vaurel</title>
+  <meta name="description" content="Finalisez votre précommande Vaurel.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=57">
+  <script src="../js/lang/fr.js?v=57"></script>
+  <script src="../js/i18n.js?v=57"></script>
+  <!-- languages (tools/i18n.py) -->
+  <link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/checkout.html">
+  <link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/checkout.html">
+  <link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/checkout.html">
+  <link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/checkout.html">
+  <link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/checkout.html">
+  <!-- /languages -->
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">VAUREL</a>
+      <div class="header-actions">
+        <nav aria-label="Principal">
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+          <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+          <ul class="nav-list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="men.html">Homme</a></li>
+            <li><a href="women.html">Femme</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="checkout.html" class="cart-toggle" aria-label="Panier">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <span class="eyebrow">Commander</span>
+        <h1>Finalisez votre <span class="nowrap">précommande</span></h1>
+        <p data-shopify-html="Réglez en toute sécurité pour réserver votre montre. La livraison offerte dans le monde entier et une garantie de 2 ans sont incluses, et vous pouvez annuler à tout moment avant l’expédition pour un remboursement intégral.">Aucun paiement n’est prélevé aujourd’hui. La livraison offerte dans le monde entier et une garantie de 2 ans sont incluses. Nous vous confirmerons la disponibilité et le paiement par e-mail.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <noscript><p class="center">Veuillez activer JavaScript pour utiliser le panier, ou écrivez-nous à <a href="mailto:vaurelwatches@gmail.com">vaurelwatches@gmail.com</a> pour précommander.</p></noscript>
+
+        <!-- Shown when the bag is empty -->
+        <div class="checkout-empty center" data-bag-empty hidden>
+          <p>Votre panier est vide.</p>
+          <a href="collection.html" class="btn btn--solid">Découvrir la collection</a>
+        </div>
+
+        <!-- Shown after "I have sent it": thank you, and Refer a Friend -->
+        <div class="checkout-thanks" id="checkout-thanks" tabindex="-1" hidden>
+          <div class="center">
+            <span class="eyebrow">Merci</span>
+            <h2 class="section-title">Votre précommande est en route vers nous</h2>
+            <p class="checkout-thanks-lead"><span data-thanks-name></span>Nous vous répondrons sous 3 jours ouvrés pour confirmer votre précommande et votre date de livraison estimée.</p>
+          </div>
+
+          <div class="refer-card">
+            <div class="refer-card-text">
+              <span class="eyebrow">Parrainer un proche</span>
+              <h3>Offrez 75 $, recevez 75 $</h3>
+              <p>Vous aimez votre Vaurel ? Partagez-la. Vos proches bénéficient de <strong>75 $ de réduction</strong> sur leur première montre, et vous recevez <strong>75 $ d’avoir</strong> pour chaque proche qui garde la sienne. Sans limite.</p>
+              <ol class="refer-card-steps">
+                <li>À l’arrivée de votre montre, vous trouverez le numéro de série et le code d’enregistrement sur votre carte de garantie.</li>
+                <li>Saisissez-les sur notre page Parrainage pour obtenir votre code et votre lien personnels.</li>
+                <li>Partagez-la, et gagnez 75 $ pour chaque proche.</li>
+              </ol>
+              <div class="refer-actions">
+                <a href="refer.html" class="btn btn--solid">Comment ça marche</a>
+                <a href="collection.html" class="btn">Continuer la visite</a>
+              </div>
+            </div>
+            <div class="refer-card-badge" aria-hidden="true">
+              <span>$75</span>
+              <small>pour vous</small>
+              <span>$75</span>
+              <small>pour un proche</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="checkout-grid" data-bag-filled hidden>
+          <div>
+            <form class="form" id="checkout-form">
+              <div class="email-only">
+              <h2 class="checkout-heading">Vos coordonnées</h2>
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Nom complet</label>
+                  <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="email">E-mail</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="phone">Téléphone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" required>
+              </div>
+
+              <h2 class="checkout-heading">Adresse de livraison</h2>
+              <div class="field">
+                <label for="address">Adresse</label>
+                <input type="text" id="address" name="address" autocomplete="street-address" required>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="city">Ville</label>
+                  <input type="text" id="city" name="city" autocomplete="address-level2" required>
+                </div>
+                <div class="field">
+                  <label for="country">Pays</label>
+                  <input type="text" id="country" name="country" autocomplete="country-name" required>
+                </div>
+              </div>
+              </div>
+              <h2 class="checkout-heading">Options cadeau</h2>
+              <label class="check">
+                <input type="checkbox" id="is-gift" name="gift" value="yes">
+                <span>C’est un cadeau</span>
+              </label>
+              <div class="gift-options" id="gift-options" hidden>
+                <label class="check">
+                  <input type="checkbox" name="gift_wrap" value="yes" checked>
+                  <span>Ajouter un emballage cadeau offert</span>
+                </label>
+                <label class="check">
+                  <input type="checkbox" name="hide_price" value="yes" checked>
+                  <span>Ne pas indiquer le prix dans le colis</span>
+                </label>
+                <div class="field">
+                  <label for="gift-note">Mot pour le cadeau (facultatif, écrit à la main par nos soins)</label>
+                  <textarea id="gift-note" name="gift_note" rows="3" maxlength="250" placeholder="Joyeux anniversaire de mariage, avec tout mon amour…"></textarea>
+                  <p class="field-hint"><span id="gift-note-count">0</span> / 250 caractères. Offert.</p>
+                </div>
+                <p data-shopify-text="Vous l’envoyez directement au destinataire ? Saisissez son nom et son adresse lors du paiement sécurisé." class="field-hint">Vous l’envoyez directement au destinataire ? Saisissez son nom et son adresse dans l’adresse de livraison ci-dessus.</p>
+              </div>
+
+              <h2 class="checkout-heading">Parrainage et avoir</h2>
+              <div class="form-row">
+                <div class="field">
+                  <label for="referral-code">Code de parrainage <span class="optional">(facultatif)</span></label>
+                  <input type="text" id="referral-code" name="referral" placeholder="MAYA-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16">
+                  <p class="field-hint shopify-only">Vous avez un avoir ? Saisissez votre code de carte cadeau lors du paiement sécurisé.</p>
+                  <p class="field-hint">D’un proche qui possède une Vaurel : 75 $ de réduction sur votre première montre. Non cumulable avec le prix de l’Édition Fondatrice. <a href="refer.html">Comment ça marche</a></p>
+                </div>
+                <div class="field email-only">
+                  <label for="credit-code">Code d’avoir <span class="optional">(facultatif)</span></label>
+                  <input type="text" id="credit-code" name="credit" placeholder="CREDIT-7Q2K" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="80">
+                  <p class="field-hint">Obtenu en parrainant un proche. Séparez plusieurs codes par des virgules.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="notes">Remarques (facultatif)</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Taille du bracelet, instructions de livraison…"></textarea>
+              </div>
+              <button data-shopify-text="Accéder au paiement sécurisé" type="submit" class="btn btn--solid checkout-submit">Passer la précommande</button>
+              <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
+              <p data-shopify-html="Ensuite, vous saisirez votre adresse de livraison et réglerez sur le paiement sécurisé de Shopify. En passant une précommande, vous acceptez nos &lt;a href=&quot;terms.html&quot;&gt;conditions générales&lt;/a&gt;. Découvrez comment nous utilisons vos données dans notre &lt;a href=&quot;privacy.html&quot;&gt;politique de confidentialité&lt;/a&gt;." class="form-note">Votre messagerie s’ouvrira avec votre commande prête à envoyer. En passant une précommande, vous acceptez nos <a href="terms.html">conditions générales</a>. Nous utilisons vos données uniquement pour traiter votre commande : consultez notre <a href="privacy.html">politique de confidentialité</a>.</p>
+            </form>
+
+            <!-- Shown after "Place Pre-order" -->
+            <div class="form checkout-done email-only" id="checkout-done" tabindex="-1" hidden>
+              <span class="eyebrow">Presque terminé</span>
+              <h2 class="checkout-heading">Appuyez sur Envoyer dans votre messagerie</h2>
+              <p>Votre messagerie devrait maintenant être ouverte avec votre précommande remplie. Appuyez sur <strong>Envoyer</strong> pour la passer, et nous vous répondrons pour la confirmer.</p>
+              <p>Rien ne s’est ouvert ? <a data-resend href="mailto:vaurelwatches@gmail.com">Réessayez</a>, ou envoyez votre commande à <a href="mailto:vaurelwatches@gmail.com">vaurelwatches@gmail.com</a>.</p>
+              <button type="button" class="btn btn--solid" data-clear>Je l’ai envoyé</button>
+            </div>
+          </div>
+
+          <aside class="order-summary" aria-labelledby="summary-title">
+            <h2 class="checkout-heading" id="summary-title">Récapitulatif de la commande</h2>
+            <ul class="bag-items" data-bag-items></ul>
+            <div class="bag-total"><span>Sous-total</span><span data-bag-subtotal></span></div>
+            <div class="bag-total bag-total--muted"><span>Livraison</span><span>Offerte dans le monde entier</span></div>
+            <div class="bag-total bag-total--muted"><span>Garantie</span><span><a href="warranty.html#warranty">2 ans inclus</a></span></div>
+            <div class="bag-total bag-total--muted"><span>Retours</span><span><a href="returns.html">14 jours, non portée</a></span></div>
+            <div class="bag-total bag-total--muted"><span>Emballage cadeau</span><span>Offert</span></div>
+            <div class="bag-total bag-total--credit" data-founding-line hidden><span>Prix fondateur <span class="founding-watches" data-founding-watches></span></span><span data-founding-amount></span></div>
+            <div class="bag-total bag-total--credit" data-referral-line hidden><span>Parrainage <span data-referral-code></span></span><span data-referral-value>&minus;$75</span></div>
+            <p class="field-hint referral-note" data-referral-note hidden>Les codes de parrainage ne sont pas cumulables avec le prix de l’Édition Fondatrice, qui vous fait déjà économiser davantage.</p>
+            <div class="bag-total bag-total--credit" data-credit-line hidden><span>Avoir</span><span class="credit-note">À la confirmation</span></div>
+            <div class="bag-total" data-estimate-line hidden><span>Total estimé</span><span data-estimate></span></div>
+            <p class="currency-note" data-currency-note hidden></p>
+            <p data-shopify-text="Vous réglez sur le paiement sécurisé de Shopify, où le montant final s’affiche dans votre devise." class="bag-note">À régler aujourd’hui : 0 $. Le paiement est organisé une fois votre précommande confirmée.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VAUREL</a>
+          <p>Des montres automatiques au V ouvert signature. Le temps, sous une forme plus noble.</p>
+          <p class="signup-label">Actualités du lancement</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Adresse e-mail</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Votre adresse e-mail" required>
+            <button type="submit" class="btn btn--solid">Me prévenir</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h4>Explorer</h4>
+          <ul>
+            <li><a href="men.html">Homme</a></li>
+            <li><a href="women.html">Femme</a></li>
+            <li><a href="collection.html">Toute la collection</a></li>
+            <li><a href="gift-guide.html">Guide des cadeaux</a></li>
+            <li><a href="finder.html">Trouver ma montre</a></li>
+            <li><a href="refer.html">Parrainer un proche</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Service client</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="warranty.html">Garantie et livraison</a></li>
+            <li><a href="care.html">Entretien et service</a></li>
+            <li><a href="returns.html">Retours et échanges</a></li>
+            <li><a href="register.html">Enregistrer votre montre</a></li>
+            <li><a href="privacy.html">Politique de confidentialité</a></li>
+            <li><a href="terms.html">Conditions générales</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:vaurelwatches@gmail.com" class="icon-link"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg><span>vaurelwatches@gmail.com</span></a></li>
+            <li><a href="https://www.instagram.com/vaurelofficial/" target="_blank" rel="noopener" class="icon-link" aria-label="Vaurel sur Instagram, @vaurelofficial (s’ouvre dans un nouvel onglet)"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" class="icon-fill"/></svg><span>@vaurelofficial</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vaurel. Tous droits réservés.</span>
+        <span>Façonnée avec précision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/products.js?v=57" defer></script>
+  <script src="../js/currency.js?v=57" defer></script>
+  <script src="../js/founding.js?v=57" defer></script>
+  <script src="../js/reviews.js?v=57" defer></script>
+  <script src="../js/wishlist.js?v=57" defer></script>
+  <script src="../js/shop.js?v=57" defer></script>
+  <script src="../js/shopify.js?v=57" defer></script>
+  <script src="../js/referral.js?v=57" defer></script>
+  <script src="../js/cart.js?v=57" defer></script>
+  <script src="../js/recent.js?v=57" defer></script>
+  <script src="../js/welcome.js?v=57" defer></script>
+  <script src="../js/signup.js?v=57" defer></script>
+</body>
+</html>

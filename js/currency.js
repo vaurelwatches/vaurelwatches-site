@@ -92,6 +92,10 @@
 
   var currency = detect();
   var lang = (navigator.languages && navigator.languages[0]) || navigator.language || "en-US";
+  // On a translated page, write prices the way that language does
+  var pageLang = (window.VAUREL_LANGUAGE || {}).lang || "en";
+  if (pageLang !== "en" && lang.slice(0, 2).toLowerCase() !== pageLang) lang = pageLang;
+  if (pageLang === "ar") lang = "en-US";   // "$845", "AED 3,100": how prices are usually written on Gulf shopping sites
 
   // Clean numbers: 3 significant figures for large amounts (€1,286 -> €1,290)
   function tidy(n) {
@@ -130,7 +134,7 @@
     var minus = el.getAttribute("data-minus") === "yes" ? "\u2212" : "";
     var text = (approx ? "\u2248\u00a0" : "") + minus + local(usd);
     if (el.textContent !== text) el.textContent = text;
-    el.title = currency === "USD" ? "" : fmt("USD", Number(usd)) + " (charged in US dollars)";
+    el.title = currency === "USD" ? "" : T("{price} (charged in US dollars)", { price: fmt("USD", Number(usd)) });
   }
 
   function paintAll(root) {
@@ -139,15 +143,15 @@
       note.hidden = currency === "USD";
       var shopOn = window.VAUREL_SHOPIFY_CHECKOUT && window.VAUREL_SHOPIFY_CHECKOUT.on();
       note.textContent = currency === "USD" ? "" : shopOn
-        ? "Amounts in " + name(currency) + " (" + currency + ") are approximate. Secure checkout shows the exact amount in your currency."
-        : "Prices are charged in US dollars. Amounts in " + name(currency) + " (" + currency + ") are approximate, at today\u2019s exchange rate.";
+        ? T("Amounts in {currency} ({code}) are approximate. Secure checkout shows the exact amount in your currency.", { currency: name(currency), code: currency })
+        : T("Prices are charged in US dollars. Amounts in {currency} ({code}) are approximate, at today\u2019s exchange rate.", { currency: name(currency), code: currency });
     });
     document.querySelectorAll(".currency-select select").forEach(function (s) { s.value = currency; });
   }
 
   var names;
   function name(code) {
-    try { names = names || new Intl.DisplayNames(["en"], { type: "currency" }); return names.of(code) || code; }
+    try { names = names || new Intl.DisplayNames([pageLang, "en"], { type: "currency" }); return names.of(code) || code; }
     catch (e) { return code; }
   }
 
@@ -187,10 +191,10 @@
       wrap.className = "currency-select";
       var text = document.createElement("span");
       text.className = "currency-select-label";
-      text.textContent = "Currency";
+      text.textContent = T("Currency");
       wrap.appendChild(text);
       var select = document.createElement("select");
-      select.setAttribute("aria-label", "Currency");
+      select.setAttribute("aria-label", T("Currency"));
       CURRENCIES.forEach(function (code) {
         var o = document.createElement("option");
         o.value = code;

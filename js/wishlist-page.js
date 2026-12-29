@@ -18,15 +18,15 @@
 
   if (shared) {
     var found = shop.wishlistWatches();
-    title.textContent = "A Wishlist for You";
+    title.textContent = T("A Wishlist for You");
     intro.textContent = found.length
-      ? "Someone shared the Vaurel watches they love. Planning a gift? Add complimentary gift wrapping and a handwritten note at checkout."
-      : "This shared wishlist is empty or out of date. Explore the collection instead.";
+      ? T("Someone shared the Vaurel watches they love. Planning a gift? Add complimentary gift wrapping and a handwritten note at checkout.")
+      : T("This shared wishlist is empty or out of date. Explore the collection instead.");
     mine.hidden = true;
     theirs.hidden = !found.length;
     theirs.querySelector("[data-save-all]").addEventListener("click", function (e) {
       found.forEach(function (p) { wl.add(p.id); });
-      e.currentTarget.textContent = "Saved to My Wishlist";
+      e.currentTarget.textContent = T("Saved to My Wishlist");
       e.currentTarget.disabled = true;
     });
     return;
@@ -46,18 +46,18 @@
 
   var copy = mine.querySelector("[data-copy-wishlist]");
   copy.addEventListener("click", function () {
-    var done = function () { copy.textContent = "Link Copied"; setTimeout(function () { copy.textContent = "Copy Link"; }, 2000); };
+    var done = function () { copy.textContent = T("Link Copied"); setTimeout(function () { copy.textContent = T("Copy Link"); }, 2000); };
     if (navigator.clipboard) navigator.clipboard.writeText(link()).then(done, function () {});
   });
   var share = mine.querySelector("[data-share-wishlist]");
   if (navigator.share) {
     share.hidden = false;
     share.addEventListener("click", function () {
-      navigator.share({ title: "My Vaurel wishlist", text: "The Vaurel watches I love:", url: link() }).catch(function () {});
+      navigator.share({ title: T("My Vaurel wishlist"), text: T("The Vaurel watches I love:"), url: link() }).catch(function () {});
     });
   }
   mine.querySelector("[data-email-wishlist]").addEventListener("click", function (e) {
-    e.currentTarget.href = "mailto:?subject=" + encodeURIComponent("My Vaurel wishlist") +
-      "&body=" + encodeURIComponent("The Vaurel watches I love: " + link());
+    e.currentTarget.href = "mailto:?subject=" + encodeURIComponent(T("My Vaurel wishlist")) +
+      "&body=" + encodeURIComponent(T("The Vaurel watches I love:") + " " + link());
   });
 })();

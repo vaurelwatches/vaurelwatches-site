@@ -31,7 +31,7 @@ window.VAUREL_WISHLIST = (function () {
 
   function nameOf(id) {
     var p = (window.VAUREL_PRODUCTS || []).filter(function (x) { return x.id === id; })[0];
-    return p ? (p.collection === "women" ? "Women\u2019s " : "Men\u2019s ") + p.name : "watch";
+    return p ? (p.collection === "women" ? T("Women\u2019s") : T("Men\u2019s")) + " " + p.name : T("watch");
   }
 
   var HEART = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 20.3s-7.8-4.7-7.8-10.4A4.4 4.4 0 0 1 12 7.3a4.4 4.4 0 0 1 7.8 2.6c0 5.7-7.8 10.4-7.8 10.4z"/></svg>';
@@ -39,24 +39,24 @@ window.VAUREL_WISHLIST = (function () {
   // Heart button for a watch: shop.js places these on cards and watch pages
   function button(id, extraClass, withLabel) {
     return '<button type="button" class="wish-btn ' + (extraClass || "") + '" data-wish="' + id + '" aria-pressed="' + has(id) + '"' +
-      ' aria-label="Save the ' + nameOf(id) + ' to your wishlist">' + HEART +
-      (withLabel ? '<span class="wish-label">' + (has(id) ? "Saved to Wishlist" : "Add to Wishlist") + "</span>" : "") + "</button>";
+      ' aria-label="' + T("Save the {name} to your wishlist", { name: nameOf(id) }) + '">' + HEART +
+      (withLabel ? '<span class="wish-label">' + (has(id) ? T("Saved to Wishlist") : T("Add to Wishlist")) + "</span>" : "") + "</button>";
   }
 
   function paint() {
     document.querySelectorAll("[data-wish]").forEach(function (btn) {
       var on = has(btn.getAttribute("data-wish"));
       btn.setAttribute("aria-pressed", on);
-      btn.setAttribute("aria-label", (on ? "Remove the " : "Save the ") + nameOf(btn.getAttribute("data-wish")) + (on ? " from your wishlist" : " to your wishlist"));
+      btn.setAttribute("aria-label", on ? T("Remove the {name} from your wishlist", { name: nameOf(btn.getAttribute("data-wish")) }) : T("Save the {name} to your wishlist", { name: nameOf(btn.getAttribute("data-wish")) }));
       var label = btn.querySelector(".wish-label");
-      if (label) label.textContent = on ? "Saved to Wishlist" : "Add to Wishlist";
+      if (label) label.textContent = on ? T("Saved to Wishlist") : T("Add to Wishlist");
     });
     document.querySelectorAll("[data-wish-count]").forEach(function (el) {
       el.textContent = ids.length;
       el.hidden = ids.length === 0;
     });
     document.querySelectorAll(".wish-toggle").forEach(function (el) {
-      el.setAttribute("aria-label", "Wishlist, " + ids.length + (ids.length === 1 ? " watch" : " watches"));
+      el.setAttribute("aria-label", ids.length === 1 ? T("Wishlist, 1 watch") : T("Wishlist, {n} watches", { n: ids.length }));
     });
   }
 
@@ -75,7 +75,7 @@ window.VAUREL_WISHLIST = (function () {
     t.appendChild(p);
     var a = document.createElement("a");
     a.href = "wishlist.html";
-    a.textContent = "View wishlist";
+    a.textContent = T("View wishlist");
     t.appendChild(a);
     t.classList.add("is-shown");
     clearTimeout(toastTimer);
@@ -105,7 +105,7 @@ window.VAUREL_WISHLIST = (function () {
     btn.classList.remove("is-popping");
     void btn.offsetWidth;
     if (on) btn.classList.add("is-popping");
-    if (on && !/wishlist\.html$/.test(location.pathname)) toast("The " + nameOf(id) + " is saved to your wishlist.");
+    if (on && !/wishlist\.html$/.test(location.pathname)) toast(T("The {name} is saved to your wishlist.", { name: nameOf(id) }));
   });
 
   // Another tab changed the wishlist

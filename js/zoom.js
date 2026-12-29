@@ -62,15 +62,15 @@
     box.setAttribute("aria-label", (document.querySelector(".product-summary h1") || {}).textContent + " photos");
     box.hidden = true;
     box.innerHTML =
-      '<button type="button" class="lb-btn lb-close" aria-label="Close">' + ICON.close + "</button>" +
+      '<button type="button" class="lb-btn lb-close" aria-label="' + T("Close") + '">' + ICON.close + "</button>" +
       '<div class="lb-stage"><img class="lb-img" alt="" draggable="false"></div>' +
-      '<button type="button" class="lb-btn lb-prev" aria-label="Previous photo">' + ICON.prev + "</button>" +
-      '<button type="button" class="lb-btn lb-next" aria-label="Next photo">' + ICON.next + "</button>" +
+      '<button type="button" class="lb-btn lb-prev" aria-label="' + T("Previous photo") + '">' + ICON.prev + "</button>" +
+      '<button type="button" class="lb-btn lb-next" aria-label="' + T("Next photo") + '">' + ICON.next + "</button>" +
       '<div class="lb-bar"><p class="lb-count" aria-live="polite"></p>' +
-      '<p class="lb-hint">' + (finePointer ? "Click or scroll to zoom" : "Pinch or double-tap to zoom") + "</p></div>" +
-      '<div class="lb-thumbs" role="group" aria-label="Choose a photo">' +
+      '<p class="lb-hint">' + (finePointer ? T("Click or scroll to zoom") : T("Pinch or double-tap to zoom")) + "</p></div>" +
+      '<div class="lb-thumbs" role="group" aria-label="' + T("Choose a photo") + '">' +
         slides.map(function (img, i) {
-          return '<button type="button" data-lb="' + i + '" aria-label="Photo ' + (i + 1) + '"><img src="' + img.getAttribute("src").replace(/(\.jpg)/, "-sm$1").replace(/-sm-sm/, "-sm") + '" alt=""></button>';
+          return '<button type="button" data-lb="' + i + '" aria-label="' + T("Photo {n}", { n: i + 1 }) + '"><img src="' + img.getAttribute("src").replace(/(\.jpg)/, "-sm$1").replace(/-sm-sm/, "-sm") + '" alt=""></button>';
         }).join("") +
       "</div>";
     document.body.appendChild(box);
@@ -251,7 +251,7 @@
     var slide = img.parentElement;
     slide.setAttribute("role", "button");
     slide.setAttribute("tabindex", "0");
-    slide.setAttribute("aria-label", "View " + img.alt + " full screen");
+    slide.setAttribute("aria-label", T("View {name} full screen", { name: img.alt }));
     slide.addEventListener("click", function () { open(i); });
     slide.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(i); }
@@ -261,7 +261,7 @@
   var expand = document.createElement("button");
   expand.type = "button";
   expand.className = "gallery-expand";
-  expand.setAttribute("aria-label", "View photos full screen");
+  expand.setAttribute("aria-label", T("View photos full screen"));
   expand.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5M10.5 8v5"/></svg>';
   expand.addEventListener("click", function () { open(current()); });
   (track ? track.parentElement : gallery).appendChild(expand);

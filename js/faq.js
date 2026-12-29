@@ -32,8 +32,9 @@
       groups.forEach(function (g) { g.hidden = !g.querySelector("details:not([hidden])"); });
       if (topics) topics.hidden = words.length > 0;
       status.textContent = !words.length ? "" :
-        shown ? shown + (shown === 1 ? " question matches" : " questions match") + " \u201c" + input.value.trim() + "\u201d." :
-        "No questions match \u201c" + input.value.trim() + "\u201d. Try another word, or contact us.";
+        shown === 1 ? T("1 question matches \u201c{q}\u201d.", { q: input.value.trim() }) :
+        shown ? T("{n} questions match \u201c{q}\u201d.", { n: shown, q: input.value.trim() }) :
+        T("No questions match \u201c{q}\u201d. Try another word, or contact us.", { q: input.value.trim() });
     });
   }
 

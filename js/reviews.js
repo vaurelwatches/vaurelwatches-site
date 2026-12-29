@@ -49,7 +49,7 @@ window.VAUREL_REVIEW_TOOLS = (function () {
     size = size || 16;
     var pct = Math.max(0, Math.min(100, (Number(rating) / 5) * 100));
     return (
-      '<span class="stars" role="img" aria-label="' + (label || rating + " out of 5 stars") + '">' +
+      '<span class="stars" role="img" aria-label="' + (label || T("{rating} out of 5 stars", { rating: rating })) + '">' +
         '<span class="stars-empty">' + row(size) + "</span>" +
         '<span class="stars-fill" style="width:' + pct + '%">' + row(size) + "</span>" +
       "</span>"
