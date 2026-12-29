@@ -2556,3 +2556,16 @@ main:focus { outline: none; }
 .product-tools a { color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .founding-more { display: inline-block; margin-top: 0.9rem; font-size: 0.8rem; color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
 .founding-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+
+/* ---------- Watch page on computers and sideways tablets ----------
+   The photo and its thumbnails fit on the screen without scrolling: the gallery's width follows the
+   screen height (photos are 4:5), and it stays in view while the details beside it scroll. */
+@media (min-width: 821px) and (hover: hover), (min-width: 821px) and (orientation: landscape) {
+  .product-detail .gallery {
+    width: 100%;
+    max-width: max(300px, calc((100svh - var(--header-height) - 15.5rem) * 0.8));
+    justify-self: center;
+    position: sticky;
+    top: calc(var(--header-height) + 1.25rem);
+  }
+}
