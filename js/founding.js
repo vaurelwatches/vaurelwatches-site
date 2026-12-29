@@ -62,7 +62,7 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
       ? '<p class="founding-lead">' + T("Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at <strong>{discount} off</strong>: {prices}.", { total: f.total, discount: money.format(f.discount), prices: prices }) + "</p>" +
         '<div class="founding-meter founding-meter--wide" role="img" aria-label="' + T("{left} of {total} founding watches left", { left: left, total: f.total }) + '"><span style="width:' + pct + '%"></span></div>' +
         '<p class="founding-count">' + (left === 1 ? T("Only <strong>1</strong> founding number remaining") : T("<strong>{left}</strong> founding numbers remaining", { left: left })) + "</p>" +
-        '<a href="collection.html" class="btn btn--solid">' + T("Reserve Yours") + "</a>"
+        '<div class="founding-actions"><a href="collection.html" class="btn btn--solid">' + T("Reserve Yours") + '</a><a href="founding.html" class="btn">' + T("About the Founding 50") + "</a></div>"
       : '<p class="founding-lead">' + T("All {total} numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.", { total: f.total }) + "</p>" +
         '<a href="collection.html" class="btn">' + T("Explore the Collection") + "</a>";
     section.hidden = false;

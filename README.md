@@ -15,6 +15,9 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `care.html`       | Watch Care & Service: winding, setting, water, magnets, strap care, cleaning, storage, servicing and repairs |
 | `fr/`, `es/`, `ar/` | The French, Spanish and Arabic pages, built by `tools/i18n.py` (see Languages below) |
 | `accessibility.html` | Accessibility statement: our WCAG 2.1 AA commitment, what we've done, and how to get help. Linked from every footer |
+| `size-guide.html` | Size Guide: both watches drawn at true size (after matching a bank card on screen), on the visitor's wrist size, with fit advice and a print-at-true-size option (`js/size-guide.js`) |
+| `compare.html`    | Compare Watches: up to three watches side by side, with "Show only the differences" (`js/compare.js`). Links can choose the watches: `compare.html?ids=mens-espresso-brown,womens-espresso-brown` |
+| `founding.html`   | The Founding 50: what founding owners receive, the 50 numbered tiles (reserved ones filled in from `sold` in `js/founding.js`), and how numbering works (`js/founding-page.js`) |
 | `faq.html`        | FAQ: 25 questions in 7 topics, with a search box (`js/faq.js`). Linked from every footer, the contact page and each watch page |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
@@ -74,7 +77,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=59` and `js/...js?v=59`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=60`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=60` and `js/...js?v=60`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=61`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -171,6 +174,13 @@ Once Shopify is on, customers finish on Shopify's own thank-you page. Add the of
 3. Email it to the referrer. When a customer enters a credit code at checkout, check it in your sheet, take it off their payment, and mark it used.
 
 Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
+
+## Size Guide, Compare, Anatomy and the Founding 50
+
+- **Sizes** for the Size Guide and Compare pages come from `window.VAUREL_SIZES` in `js/products.js` (millimetres, without the crown). Keep them the same as `VAUREL_SPECS`. The fit advice compares the lug to lug with the top of the wrist (about 37% of the wrist's circumference).
+- **Anatomy of a Vaurel** is on the About page (`about.html#anatomy`). Each numbered dot has a position (`left` and `top`, in percent of the photo) and matches the detail with the same number in the list beside it; edit the text there. `js/anatomy.js` highlights them together.
+- **The Founding 50 page** updates by itself from `sold` in `js/founding.js`: reserved numbers fill in, the count goes down, and it says which number the next founding owner receives.
+- Watch pages link to all three ("See it on your wrist", "Compare watches", "Anatomy of a Vaurel"), the Founding box links to the Founding 50 page, and the footer lists Size Guide, Compare Watches and The Founding 50.
 
 ## Accessibility
 
