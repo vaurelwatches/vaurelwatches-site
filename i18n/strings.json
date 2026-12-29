@@ -1112,6 +1112,12 @@
   ]
  },
  {
+  "text": "Colour",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "Coming soon.",
   "where": [
    "collection.html",
@@ -2224,7 +2230,8 @@
  {
   "text": "His &amp; Hers",
   "where": [
-   "gift-guide.html"
+   "gift-guide.html",
+   "js/shop.js"
   ]
  },
  {
@@ -3443,7 +3450,8 @@
  {
   "text": "Pre-order the Pair",
   "where": [
-   "js/gift-guide.js"
+   "js/gift-guide.js",
+   "js/shop.js"
   ]
  },
  {
@@ -4689,6 +4697,18 @@
   ]
  },
  {
+  "text": "The matching men’s {name}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "The matching women’s {name}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "The open V dial of the Vaurel Silver Ivory",
   "where": [
    "about.html"
@@ -4932,7 +4952,8 @@
  {
   "text": "Together {price}",
   "where": [
-   "js/gift-guide.js"
+   "js/gift-guide.js",
+   "js/shop.js"
   ]
  },
  {
@@ -6220,7 +6241,19 @@
   ]
  },
  {
+  "text": "rose gold-tone",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "side and crown",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "steel",
   "where": [
    "js/shop.js"
   ]
@@ -6296,6 +6329,12 @@
   "text": "{name}, on Instagram (opens in a new tab)",
   "where": [
    "js/instagram.js"
+  ]
+ },
+ {
+  "text": "{name}, {case} case",
+  "where": [
+   "js/shop.js"
   ]
  },
  {

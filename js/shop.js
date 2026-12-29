@@ -130,6 +130,59 @@
     return linked ? '<a href="#reviews" class="rating-line">' + inner + "</a>" : '<p class="rating-line">' + inner + "</p>";
   }
 
+  /* ---------- Colour swatches and His & Hers (watch page) ---------- */
+  // Swatches show each dial colour in a ring of its case colour (rose gold or steel); tapping one opens that watch.
+  // His & Hers: the watch with the same name in the other collection. Dial colours match "Dial" in js/products.js:
+  var DIAL_COLOURS = { Green: "#1e4636", Blue: "#1c2a4b", Black: "#131313", Silver: "#cfd2d6", Brown: "#4c2f1f", Ivory: "#ede4d4", "Rose pink": "#e2b0a8" };
+  function caseTone(p) { return /rose gold/i.test((p.details || {}).Case || "") ? "rose" : "steel"; }
+  function sameCollection(product) { return products.filter(function (p) { return p.collection === product.collection; }); }
+  function swatchesHtml(product) {
+    var list = sameCollection(product);
+    if (list.length < 2) return "";
+    return (
+      '<div class="swatches">' +
+        '<p class="swatches-label">' + T("Colour") + ': <span>' + escapeHtml(product.name) + "</span></p>" +
+        "<ul>" + list.map(function (p) {
+          var current = p.id === product.id;
+          var inner = '<span class="swatch-dial" style="background:' + (DIAL_COLOURS[(p.details || {}).Dial] || "#333") + '"></span>';
+          return '<li><a href="' + pageUrl(p) + '" class="swatch swatch--' + caseTone(p) + (current ? " is-current" : "") + '"' +
+            (current ? ' aria-current="true"' : "") + ' title="' + escapeHtml(p.name) + '" aria-label="' + escapeHtml(T("{name}, {case} case", { name: p.name, case: caseTone(p) === "rose" ? T("rose gold-tone") : T("steel") })) + '">' + inner + "</a></li>";
+        }).join("") + "</ul>" +
+      "</div>"
+    );
+  }
+  function pairOf(product) {
+    return products.filter(function (p) { return p.collection !== product.collection && p.name === product.name; })[0] || null;
+  }
+  function pairHtml(product) {
+    var match = pairOf(product);
+    if (!match) return "";
+    var total = (founding.open() ? founding.price(product.price) + founding.price(match.price) : product.price + match.price);
+    return (
+      '<div class="pair-box">' +
+        '<p class="pair-eyebrow">' + T("His &amp; Hers") + "</p>" +
+        '<a href="' + pageUrl(match) + '" class="pair-link">' +
+          '<img src="' + photo(match, match.angles[0], true) + '" alt="" width="80" height="100" loading="lazy">' +
+          "<span>" +
+            '<span class="pair-title">' + (match.collection === "women" ? T("The matching women’s {name}", { name: escapeHtml(match.name) }) : T("The matching men’s {name}", { name: escapeHtml(match.name) })) + "</span>" +
+            '<span class="pair-price">' + price(founding.open() ? founding.price(match.price) : match.price) + "</span>" +
+          "</span>" +
+        "</a>" +
+        '<p class="pair-total">' + T("Together {price}", { price: price(total) }) + "</p>" +
+        '<button type="button" class="btn pair-btn" data-pair="' + product.id + "," + match.id + '">' + T("Pre-order the Pair") + "</button>" +
+      "</div>"
+    );
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("[data-pair]");
+    if (!btn || !window.VAUREL_CART) return;
+    btn.getAttribute("data-pair").split(",").forEach(function (id) {
+      var p = products.filter(function (x) { return x.id === id; })[0];
+      if (p) window.VAUREL_CART.add({ id: p.id, name: p.name, variant: collectionLabel(p), price: p.price, image: photo(p, p.angles[0], true) });
+    });
+    window.VAUREL_CART.open();
+  });
+
   // Heart button (js/wishlist.js)
   function wishButton(id, extraClass, withLabel) {
     return window.VAUREL_WISHLIST ? window.VAUREL_WISHLIST.button(id, extraClass, withLabel) : "";
@@ -275,11 +328,13 @@
           "<h1>" + name + "</h1>" +
           ratingLine(product, true) +
           priceHtml(product, "product-detail-price") +
+          swatchesHtml(product) +
           '<p class="currency-note" data-currency-note hidden></p>' +
           foundingBox(product) +
           '<p class="product-description">' + escapeHtml(T(product.description || "")) + "</p>" +
           preorderButton(product, "product-detail-btn") +
           wishButton(product.id, "wish-btn--wide btn", true) +
+          pairHtml(product) +
           '<ul class="product-perks">' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><a href="warranty.html#shipping">' + T("Free worldwide shipping") + "</a></li>" +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3.2 5 6v5.5c0 4.3 2.9 7.9 7 9.3 4.1-1.4 7-5 7-9.3V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg><a href="warranty.html#warranty">' + T("2-year warranty") + "</a></li>" +
