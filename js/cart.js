@@ -57,6 +57,7 @@
     var existing = find(product.id);
     if (existing) existing.qty += 1;
     else items.push({ id: product.id, name: product.name, variant: product.variant, price: product.price, image: product.image, qty: 1 });
+    items = syncWithCatalogue(items); // English labels and plain photo paths, whatever the page language
     commit();
   }
 
@@ -105,6 +106,12 @@
     render();
   }
 
+  // The website language the customer used, for the order email (empty for English)
+  function pageLanguage() {
+    var names = { fr: "French", es: "Spanish", ar: "Arabic" };
+    return names[(window.VAUREL_LANGUAGE || {}).lang] || "";
+  }
+
   /* ---------- Rendering ---------- */
   function escapeHtml(text) {
     return String(text).replace(/[&<>"']/g, function (c) {
@@ -116,18 +123,18 @@
     var name = escapeHtml(item.name);
     return (
       '<li class="bag-item" data-id="' + escapeHtml(item.id) + '">' +
-        '<img src="' + escapeHtml(item.image) + '" alt="" width="80" height="100">' +
+        '<img src="' + escapeHtml(window.VAUREL_ASSET(item.image)) + '" alt="" width="80" height="100">' +
         '<div class="bag-item-info">' +
           '<p class="bag-item-name">' + name + "</p>" +
-          (item.variant ? '<p class="bag-item-variant">' + escapeHtml(item.variant) + "</p>" : "") +
+          (item.variant ? '<p class="bag-item-variant">' + escapeHtml(T(item.variant)) + "</p>" : "") +
           '<p class="bag-item-price">' + showPrice(item.price) + "</p>" +
           '<div class="qty">' +
-            '<button type="button" data-qty="-1" aria-label="Decrease quantity of ' + name + '">&minus;</button>' +
-            '<span aria-label="Quantity">' + item.qty + "</span>" +
-            '<button type="button" data-qty="1" aria-label="Increase quantity of ' + name + '">+</button>' +
+            '<button type="button" data-qty="-1" aria-label="' + escapeHtml(T("Decrease quantity of {name}", { name: item.name })) + '">&minus;</button>' +
+            '<span aria-label="' + escapeHtml(T("Quantity")) + '">' + item.qty + "</span>" +
+            '<button type="button" data-qty="1" aria-label="' + escapeHtml(T("Increase quantity of {name}", { name: item.name })) + '">+</button>' +
           "</div>" +
         "</div>" +
-        '<button type="button" class="bag-item-remove" data-remove aria-label="Remove ' + name + ' from bag">Remove</button>' +
+        '<button type="button" class="bag-item-remove" data-remove aria-label="' + escapeHtml(T("Remove {name} from bag", { name: item.name })) + '">' + T("Remove") + "</button>" +
       "</li>"
     );
   }
@@ -141,7 +148,7 @@
       el.hidden = empty;
     });
     document.querySelectorAll(".cart-toggle").forEach(function (el) {
-      el.setAttribute("aria-label", "Shopping bag, " + n + (n === 1 ? " item" : " items"));
+      el.setAttribute("aria-label", n === 1 ? T("Shopping bag, 1 item") : T("Shopping bag, {n} items", { n: n }));
     });
     document.querySelectorAll("[data-bag-items]").forEach(function (el) {
       el.innerHTML = items.map(itemHtml).join("");
@@ -153,7 +160,7 @@
     document.querySelectorAll("[data-bag-filled]").forEach(function (el) { el.hidden = empty; });
     var fb = foundingOff();
     document.querySelectorAll("[data-founding-line]").forEach(function (el) { el.hidden = !fb.off; });
-    document.querySelectorAll("[data-founding-watches]").forEach(function (el) { el.textContent = fb.watches > 1 ? "(" + fb.watches + " watches)" : ""; });
+    document.querySelectorAll("[data-founding-watches]").forEach(function (el) { el.textContent = fb.watches > 1 ? T("({n} watches)", { n: fb.watches }) : ""; });
     document.querySelectorAll("[data-founding-amount]").forEach(function (el) { setPrice(el, fb.off, true); });
     document.querySelectorAll("[data-bag-total-line]").forEach(function (el) { el.hidden = !fb.off; });
     document.querySelectorAll("[data-bag-total]").forEach(function (el) { setPrice(el, subtotal() - fb.off); });
@@ -176,27 +183,27 @@
     drawer.setAttribute("aria-labelledby", "bag-title");
     drawer.innerHTML =
       '<div class="bag-header">' +
-        '<h2 id="bag-title">Your Bag</h2>' +
-        '<button type="button" class="bag-close" data-bag-close aria-label="Close bag">' +
+        '<h2 id="bag-title">' + T("Your Bag") + "</h2>" +
+        '<button type="button" class="bag-close" data-bag-close aria-label="' + T("Close bag") + '">' +
           '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>' +
         "</button>" +
       "</div>" +
       '<div class="bag-body">' +
         '<div class="bag-empty" data-bag-empty>' +
-          "<p>Your bag is empty.</p>" +
-          '<a href="collection.html" class="btn">Explore the Collection</a>' +
+          "<p>" + T("Your bag is empty.") + "</p>" +
+          '<a href="collection.html" class="btn">' + T("Explore the Collection") + "</a>" +
         "</div>" +
         '<ul class="bag-items" data-bag-items></ul>' +
       "</div>" +
       '<div class="bag-footer" data-bag-filled>' +
-        '<div class="bag-total"><span>Subtotal</span><span data-bag-subtotal></span></div>' +
-        '<div class="bag-total bag-total--credit" data-founding-line hidden><span>Founding price <span class="founding-watches" data-founding-watches></span></span><span data-founding-amount></span></div>' +
-        '<div class="bag-total bag-total--muted"><span>Shipping</span><span>Free worldwide</span></div>' +
-        '<div class="bag-total" data-bag-total-line hidden><span>Total</span><span data-bag-total></span></div>' +
+        '<div class="bag-total"><span>' + T("Subtotal") + "</span><span data-bag-subtotal></span></div>" +
+        '<div class="bag-total bag-total--credit" data-founding-line hidden><span>' + T("Founding price") + ' <span class="founding-watches" data-founding-watches></span></span><span data-founding-amount></span></div>' +
+        '<div class="bag-total bag-total--muted"><span>' + T("Shipping") + "</span><span>" + T("Free worldwide") + "</span></div>" +
+        '<div class="bag-total" data-bag-total-line hidden><span>' + T("Total") + "</span><span data-bag-total></span></div>" +
         '<p class="currency-note" data-currency-note hidden></p>' +
-        '<p class="bag-note" data-shopify-html="Pre-order: pay securely at checkout to reserve your watch. Every watch includes a 2-year warranty, and you can cancel any time before it ships for a full refund.">Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.</p>' +
-        '<a href="checkout.html" class="btn btn--solid bag-checkout">Checkout</a>' +
-        '<button type="button" class="bag-continue" data-bag-close>Continue shopping</button>' +
+        '<p class="bag-note" data-shopify-html="' + escapeHtml(T("Pre-order: pay securely at checkout to reserve your watch. Every watch includes a 2-year warranty, and you can cancel any time before it ships for a full refund.")) + '">' + T("Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.") + "</p>" +
+        '<a href="checkout.html" class="btn btn--solid bag-checkout">' + T("Checkout") + "</a>" +
+        '<button type="button" class="bag-continue" data-bag-close>' + T("Continue shopping") + "</button>" +
       "</div>";
 
     document.body.appendChild(overlay);
@@ -262,7 +269,7 @@
       var credit = creditInput && creditInput.value.trim();
       var fb = foundingOff();
       document.querySelectorAll("[data-referral-line]").forEach(function (el) { el.hidden = !ref; el.classList.toggle("is-not-applied", !!fb.off); });
-      document.querySelectorAll("[data-referral-value]").forEach(function (el) { if (fb.off) el.textContent = "Not combinable"; else setPrice(el, 75, true); });
+      document.querySelectorAll("[data-referral-value]").forEach(function (el) { if (fb.off) el.textContent = T("Not combinable"); else setPrice(el, 75, true); });
       document.querySelectorAll("[data-referral-note]").forEach(function (el) { el.hidden = !(ref && fb.off); });
       document.querySelectorAll("[data-referral-code]").forEach(function (el) { el.textContent = ref || ""; });
       document.querySelectorAll("[data-credit-line]").forEach(function (el) { el.hidden = !credit; });
@@ -301,7 +308,7 @@
         var button = form.querySelector(".checkout-submit");
         var error = document.getElementById("checkout-error");
         button.disabled = true;
-        button.textContent = "Opening secure checkout\u2026";
+        button.textContent = T("Opening secure checkout\u2026");
         if (error) error.hidden = true;
         shop.start({
           items: items.map(function (i) { return { id: i.id, qty: i.qty }; }),
@@ -314,15 +321,16 @@
             "Founding Edition watches": fbs.watches ? String(fbs.watches) : "",
             "Referral code": code ? code + (fbs.off ? " (not applied: Founding Edition)" : "") : "",
             "Prices seen in": window.VAUREL_PRICE ? window.VAUREL_PRICE.currency() : "",
+            "Site language": pageLanguage(),
           },
           note: (d.get("notes") || "").trim(),
         }).then(function (url) {
           window.location.href = url;
         }).catch(function () {
           button.disabled = false;
-          button.textContent = "Continue to Secure Checkout";
+          button.textContent = T("Continue to Secure Checkout");
           if (error) {
-            error.textContent = "We couldn\u2019t open the secure checkout. Please try again in a moment, or email us at " + ORDER_EMAIL + ".";
+            error.textContent = T("We couldn\u2019t open the secure checkout. Please try again in a moment, or email us at {email}.", { email: ORDER_EMAIL });
             error.hidden = false;
           }
         });
@@ -346,6 +354,7 @@
         "Shipping address: " + data.get("address") + ", " + data.get("city") + ", " + data.get("country"),
         "Notes: " + (data.get("notes") || "-")
       ];
+      if (pageLanguage()) body.push("Site language: " + pageLanguage() + " (the customer used the " + pageLanguage() + " website)");
       var ref = referralCode();
       var credit = (data.get("credit") || "").trim().toUpperCase();
       var fb = foundingOff();
@@ -390,7 +399,7 @@
       var thanks = document.getElementById("checkout-thanks");
       if (!thanks) { clear(); window.location.href = "index.html"; return; }
       document.body.classList.add("checkout-complete");
-      thanks.querySelector("[data-thanks-name]").textContent = firstName ? "Thank you, " + firstName + ". " : "";
+      thanks.querySelector("[data-thanks-name]").textContent = firstName ? T("Thank you, {name}. ", { name: firstName }) : "";
       clear();
       thanks.hidden = false;
       document.querySelectorAll(".page-hero").forEach(function (h) { h.hidden = true; });

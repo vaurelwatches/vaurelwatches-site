@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!-- Built by tools/i18n.py from ../register.html and i18n/es.json. Don't edit this file: edit the English page or the translation, then run  python3 tools/i18n.py build  -->
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registrar su reloj | Vaurel</title>
+  <meta name="description" content="Compruebe que su reloj Vaurel es auténtico y regístrelo con el número de serie de su tarjeta de garantía NFC.">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=57">
+  <script src="../js/lang/es.js?v=57"></script>
+  <script src="../js/i18n.js?v=57"></script>
+  <!-- languages (tools/i18n.py) -->
+  <link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html">
+  <link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/register.html">
+  <link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/register.html">
+  <link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/register.html">
+  <link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/register.html">
+  <!-- /languages -->
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">VAUREL</a>
+      <div class="header-actions">
+        <nav aria-label="Principal">
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir el menú">
+          <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+          <ul class="nav-list">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="men.html">Hombre</a></li>
+            <li><a href="women.html">Mujer</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <a href="checkout.html" class="cart-toggle" aria-label="Bolsa de compra">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Atención al cliente</span>
+        <h1>Registrar su reloj</h1>
+        <p>Acerque su tarjeta de garantía a su teléfono, o introduzca sus datos abajo, para confirmar que su Vaurel es auténtico y registrarlo a su nombre.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container register-layout">
+        <div class="register-panel">
+          <h2>Comprobar autenticidad</h2>
+          <p>Cada Vaurel tiene su propio número de serie, impreso en la tarjeta de garantía que lo acompaña.</p>
+          <form id="verify-form" class="verify-form" novalidate>
+            <div class="field">
+              <label for="verify-serial">Número de serie</label>
+              <input type="text" id="verify-serial" name="serial" placeholder="VRL-MEG-00123" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20">
+            </div>
+            <button type="submit" class="btn">Comprobar</button>
+          </form>
+          <div id="verify-result" class="verify-result" role="status" aria-live="polite" hidden></div>
+
+          <h3>Cómo funciona</h3>
+          <ol class="steps">
+            <li>Acerque su tarjeta de garantía a la parte trasera de su teléfono. La página de registro se abre con sus datos ya rellenados.</li>
+            <li>¿Sin NFC? Escriba el número de serie y el código de registro impresos en la tarjeta.</li>
+            <li>Cada reloj solo puede registrarse una vez, así que su registro también le protege de las copias.</li>
+          </ol>
+        </div>
+
+        <form id="register-form" class="form register-form" novalidate>
+          <h2>Registrar</h2>
+          <div class="form-row">
+            <div class="field">
+              <label for="reg-serial">Número de serie</label>
+              <input type="text" id="reg-serial" name="serial" placeholder="VRL-MEG-00123" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" required>
+            </div>
+            <div class="field">
+              <label for="reg-code">Código de registro</label>
+              <input type="text" id="reg-code" name="code" placeholder="K7Q2-XM9A" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="reg-name">Nombre completo</label>
+              <input type="text" id="reg-name" name="name" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="field">
+              <label for="reg-email">Correo electrónico</label>
+              <input type="email" id="reg-email" name="email" autocomplete="email" maxlength="200" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="reg-date">Fecha de compra <span class="optional">(opcional)</span></label>
+              <input type="date" id="reg-date" name="purchaseDate">
+            </div>
+            <div class="field">
+              <label for="reg-order">Número de pedido <span class="optional">(opcional)</span></label>
+              <input type="text" id="reg-order" name="orderNumber" maxlength="60">
+            </div>
+          </div>
+          <div class="field">
+            <label for="reg-country">País</label>
+            <input type="text" id="reg-country" name="country" autocomplete="country-name" maxlength="80" required>
+          </div>
+          <button type="submit" class="btn btn--solid">Registrar mi reloj</button>
+          <p id="register-message" class="register-message" role="status" aria-live="polite"></p>
+          <p class="form-note">El registro es opcional. Su <a href="warranty.html">garantía de 2 años</a> se aplica desde la fecha de entrega de su reloj en cualquier caso. Vea cómo usamos sus datos en nuestra <a href="privacy.html#registration">política de privacidad</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VAUREL</a>
+          <p>Relojes automáticos con una V abierta característica. El tiempo, en una forma más elevada.</p>
+          <p class="signup-label">Novedades del lanzamiento</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Correo electrónico</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Su correo electrónico" required>
+            <button type="submit" class="btn btn--solid">Avisarme</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <ul>
+            <li><a href="men.html">Hombre</a></li>
+            <li><a href="women.html">Mujer</a></li>
+            <li><a href="collection.html">Colección completa</a></li>
+            <li><a href="gift-guide.html">Guía de regalos</a></li>
+            <li><a href="finder.html">Buscador de relojes</a></li>
+            <li><a href="refer.html">Recomendar a un amigo</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Atención al cliente</h4>
+          <ul>
+            <li><a href="faq.html">Preguntas frecuentes</a></li>
+            <li><a href="warranty.html">Garantía y envío</a></li>
+            <li><a href="care.html">Cuidado y servicio</a></li>
+            <li><a href="returns.html">Devoluciones y cambios</a></li>
+            <li><a href="register.html">Registrar su reloj</a></li>
+            <li><a href="privacy.html">Política de privacidad</a></li>
+            <li><a href="terms.html">Términos y condiciones</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:vaurelwatches@gmail.com" class="icon-link"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg><span>vaurelwatches@gmail.com</span></a></li>
+            <li><a href="https://www.instagram.com/vaurelofficial/" target="_blank" rel="noopener" class="icon-link" aria-label="Vaurel en Instagram, @vaurelofficial (se abre en una pestaña nueva)"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" class="icon-fill"/></svg><span>@vaurelofficial</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vaurel. Todos los derechos reservados.</span>
+        <span>Creado con precisión.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/products.js?v=57" defer></script>
+  <script src="../js/currency.js?v=57" defer></script>
+  <script src="../js/founding.js?v=57" defer></script>
+  <script src="../js/reviews.js?v=57" defer></script>
+  <script src="../js/wishlist.js?v=57" defer></script>
+  <script src="../js/shop.js?v=57" defer></script>
+  <script src="../js/shopify.js?v=57" defer></script>
+  <script src="../js/referral.js?v=57" defer></script>
+  <script src="../js/cart.js?v=57" defer></script>
+  <script src="../js/recent.js?v=57" defer></script>
+  <script src="../js/welcome.js?v=57" defer></script>
+  <script src="../js/signup.js?v=57" defer></script>
+  <script src="../js/register.js?v=57" defer></script>
+</body>
+</html>

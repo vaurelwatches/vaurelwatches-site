@@ -1,0 +1,6359 @@
+[
+ {
+  "text": " and ",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "$75 off your first Vaurel",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "$75 off your first Vaurel watch",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "$75 off your first Vaurel watch is saved, and will be applied at checkout with code {code}.",
+  "where": [
+   "js/referral.js"
+  ]
+ },
+ {
+  "text": "&copy; 2026 Vaurel. All rights reserved.",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "&larr; Back",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "&ldquo;I worked on watches every day. Vaurel is the watch I always wanted to make.&rdquo;",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "({n} watches)",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "1 question matches “{q}”.",
+  "where": [
+   "js/faq.js"
+  ]
+ },
+ {
+  "text": "1 star",
+  "where": [
+   "js/product-reviews.js",
+   "product.html"
+  ]
+ },
+ {
+  "text": "14 days, unworn",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "14-Day Returns &amp; Exchanges",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "14-day returns",
+  "where": [
+   "gift-guide.html",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "16 mm",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "2 stars",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "2 years included",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "2-Year Warranty",
+  "where": [
+   "index.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "2-year warranty",
+  "where": [
+   "gift-guide.html",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "22 mm",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "26 mm",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "26 mm tall",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "26 × 31.2 mm",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "3 stars",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "31.2 mm",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "34 mm",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "34 mm tall",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "34 × 40.7 mm",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "37.7 mm",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "4 stars",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "40.7 mm",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "49 mm",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "5 ATM (50 m), every watch pressure tested",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "5 ATM Water Resistance",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "5 stars",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "<span class=\"verified-badge\">Verified Owner</span> Own this watch?",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "<span data-thanks-name></span>We&rsquo;ll reply within 3 business days to confirm your pre-order and your estimated delivery date.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "<span id=\"gift-note-count\">0</span> / 250 characters. Complimentary.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "<strong>Chemicals:</strong> perfume, hand cream and cleaning products can mark the strap and the case. Put them on first, and your watch on last.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "<strong>Cloudflare</strong> runs our watch registration service and stores watch registrations.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>Fair use:</strong> we may refuse or cancel referral rewards and credit gained through fraud, misuse or breaking these rules. We may change or end the programme at any time; credit already earned will still be honoured.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Founding price:</strong> $150 off the regular price, for the first 50 watches sold on our website. This is one shared total for the whole collection, not 50 of each model: every watch counts as one of the 50, so an order of 2 watches uses 2. Up to 2 founding watches per order.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Frankfurter</strong>, a free exchange rate service using European Central Bank rates, provides today&rsquo;s rates for showing prices in your currency. Your browser asks it for the rates, so it receives your IP address, but nothing about you or your order.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>GitHub Pages</strong> hosts this website. Like any website host, it records basic technical information such as your IP address when you visit.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>Gmail</strong> (Google) is where we receive your pre-orders and messages.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>Google Fonts</strong> provides the typefaces on this website. Your browser downloads them from Google, which receives your IP address.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>How many are left:</strong> the number shown on our website is updated as we confirm orders. If several orders arrive for the last founding watches, they go to the orders we received first. If your order arrives after all 50 are taken, we will tell you before you pay, and you can buy at the regular price or cancel.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Knocks:</strong> the movement is precise. Take your watch off for sports like tennis and golf, and for heavy work.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "<strong>Magnets:</strong> strong magnets can affect the movement and make the watch run fast. Keep it away from speakers, magnetic phone and tablet cases, bag clasps and induction hobs. If your watch suddenly starts running much faster, it may be magnetised. This is quick to fix.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "<strong>No self-referrals:</strong> your friend must be a different person, with their own name, email address, shipping address and payment card. Orders to the same household as the referrer may need extra checks.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Numbering:</strong> each founding watch receives a number from 01 to 50, given in the order we confirm founding orders, with a numbered certificate and warranty card. You cannot choose your number.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>One offer per order:</strong> the founding price cannot be combined with a referral code.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Returns:</strong> founding watches can be returned like any other watch. A returned founding number is not reissued.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Sharing:</strong> share your code with people you know or on your own social media. When sharing publicly, say that you get a reward if someone buys with your code. Do not use paid ads, coupon websites or spam to share it.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Shipping carriers</strong> receive your name, address and phone number to deliver your watch.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>Shopify</strong> runs our checkout and payments, and stores your order details so that we can fulfil your order.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>Store credit:</strong> can be used on a future Vaurel order, can be combined with other credit codes, and is valid for 12 months from the date we send it. It has no cash value, cannot be exchanged for money, and cannot be transferred. If an order paid partly with credit is returned, the credit is restored rather than refunded as money.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Temperature:</strong> avoid extreme heat or cold, such as leaving it in a hot car or on a sunny windowsill.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "<strong>When you ask for a referral code:</strong> your name, email address and your watch&rsquo;s serial number. When a friend uses your code, we note the code on their order so that we can send you your store credit.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>When you contact us:</strong> your name, email address and your message.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>When you place a pre-order:</strong> your name, email address, phone number, shipping address, any notes or gift note you add, and the watches in your order.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>When you register your watch:</strong> your watch&rsquo;s serial number, your name, email address and country, and, if you add them, your date of purchase and order number.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>When you sign up for launch news:</strong> your email address.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>When you write a review:</strong> your rating and review, your name, email address and, if you add them, your country and your watch&rsquo;s serial number.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "<strong>Who can refer:</strong> owners of a Vaurel watch. Each watch has one referral code, requested with the serial number and registration code from its warranty card.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Your friend&rsquo;s reward:</strong> $75 off their first Vaurel order, when they use a valid referral code. It applies once per customer, only to a new customer&rsquo;s first order, and cannot be combined with another referral code or with the Founding Edition price.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Your reward:</strong> a $75 store credit code for each friend who buys a watch with your code, sent once their watch has been delivered and the 14-day return window has passed without a return. If an order is cancelled or returned, no credit is due.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>{left} of {total}</strong> left in the collection",
+  "where": [
+   "js/founding.js",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "@vaurelofficial on Instagram (opens in a new tab)",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "A Vaurel to mark the moments that matter, wrapped and ready, with a handwritten note at no extra cost.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "A Wishlist for You",
+  "where": [
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "A beautiful all-rounder from the collection.",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "A birthday gift that lasts far beyond the day, wrapped and ready, at no extra cost.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "A black dial in a rose gold-tone case on black genuine leather: the most classic pairing in the collection.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A bright silver dial in polished stainless steel on black genuine leather, crisp and understated.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A deep green dial framed in a warm rose gold-tone case, with Vaurel's signature V opening onto the automatic movement beneath. Finished on a green genuine leather strap.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A deep green dial framed in a warm rose gold-tone case, with a matching green genuine leather strap.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A family of jewelers.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "A few trusted services help run this website and our business. They only receive what they need to do their job:",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "A first fine watch.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "A full service every 4&ndash;5 years keeps the movement at its best.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "A gift for her",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "A gift for him",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "A gift for the couple, or from the bride or groom on the day. Our His &amp; Hers pairs were made for this.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "A handwritten note",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "A mechanical watch keeps time with a balance wheel beating several times a second, so it may gain or lose a few seconds a day. This is normal, and part of its character. Accuracy can shift slightly with temperature, position and how much you wear it. If your watch gains or loses more than a minute a day, please <a href=\"#service\">contact us</a>.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "A mechanical watch may gain or lose a few seconds a day. This is normal, and part of its character. If yours gains or loses more than a minute a day, please <a href=\"contact.html\">contact us</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "A midnight blue dial in polished stainless steel, finished with a matching blue genuine leather strap.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A name with a signature.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "A rectangular case inspired by classic dress watches, in polished stainless steel or a warm rose gold tone, on genuine leather.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "A rich brown dial in a rose gold-tone case, paired with a brown genuine leather strap.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A rose pink dial set in a warm rose gold-tone case, on a blush genuine leather strap.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A second-generation story, from our family&rsquo;s jewelry stores serving Cape Cod and the Islands, in Massachusetts, to a watch of our own.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "A soft ivory dial in polished stainless steel, paired with a blush genuine leather strap.",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "A window cut into every dial reveals the movement turning inside, the signature of every Vaurel.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "About",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "About These Terms",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "About Vaurel",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "About | Vaurel",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Accidental damage or misuse",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Accuracy",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Add complimentary gift wrapping",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Add the serial number and registration code from your warranty card to earn the Verified Owner badge. Verified reviews are shown first.",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Add to Wishlist",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Add your message at checkout, and we&rsquo;ll write it by hand.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "After the warranty, or not covered",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "All {total} numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.",
+  "where": [
+   "js/founding.js",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Almost done",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Also consider",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Amounts in {currency} ({code}) are approximate. Secure checkout shows the exact amount in your currency.",
+  "where": [
+   "js/currency.js"
+  ]
+ },
+ {
+  "text": "Anniversary",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Another year, beautifully kept.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Answer four quick questions and find the right Vaurel watch, for you or as a gift.",
+  "where": [
+   "finder.html"
+  ]
+ },
+ {
+  "text": "Answer four quick questions in our Watch Finder, or tell us a little about who you&rsquo;re gifting and we&rsquo;ll suggest the right Vaurel. Gifting for a special date? Mention it in your order notes, and we&rsquo;ll let you know if your watch can arrive in time.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Answers to common questions about Vaurel watches: pre-orders, the Founding Edition, shipping, returns, the 2-year warranty, sizes, the automatic movement and care.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Anyone may write a review of a Vaurel watch. Reviews must be your own honest experience. If you received your watch free from Vaurel, or you are connected to Vaurel (for example as a relative or employee), please say so in your review.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Anyone who checks a serial number on our website can see only whether the watch is genuine and the date it was registered. They never see your name or any other details.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Arrived Damaged or Incorrect?",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Automatic",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Automatic Movement",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Automatic timepieces with Vaurel&rsquo;s signature open V dial, in polished stainless steel and warm rose gold tones, on genuine leather straps.",
+  "where": [
+   "men.html"
+  ]
+ },
+ {
+  "text": "Automatic watches need no battery and, with care, can be worn for generations, just like the ones I grew up with.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Automatic watches with a signature open V that reveals the movement at work. Classic on the outside, quietly remarkable within.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Automatic watches with a signature open V. Time, in a higher form.",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Avoid",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Based on 1 review",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Based on your answers, these are the watches we think you&rsquo;ll love.",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Based on {n} reviews",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Be the First to Know",
+  "where": [
+   "index.html",
+   "js/welcome.js"
+  ]
+ },
+ {
+  "text": "Be the first to share your experience with the {name}.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Be the first to write a review",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Best match",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Birthday",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Black",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Black, espresso",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Blue",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Blush Ivory on the wrist",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Both are printed on the warranty card that came with your watch.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Both are rectangular, measured without the crown:",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Breadcrumb",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Brown",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "By sending a review, you allow Vaurel to show it, with your name as first name and last initial and your country, on this website and in Vaurel&rsquo;s marketing. You can ask us to remove your review at any time.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "CREDIT-7Q2K",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Can I see prices in my currency?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Can I send a Vaurel as a gift?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Can I use a referral code with the Founding Edition price?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Card and payment details are handled by Shopify and its payment providers. We never see or store your full card number.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Care &amp; Servicing",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Caring for the Leather Strap",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Case",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Case height",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Case size",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Case width",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Changed your mind? You can return or exchange an unworn watch within 14 days of delivery.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Changes to These Terms",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Changes to This Policy",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Check",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Check Authenticity",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Check your Vaurel watch is genuine and register it with the serial number on your NFC warranty card.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Checking your warranty card…",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "Checking {serial}…",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Checkout",
+  "where": [
+   "checkout.html",
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Checkout | Vaurel",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Children",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Choose a photo",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Choose a view",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Choose to keep the price out of the parcel.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "City",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Cleaning the Case and Crystal",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Clear descriptions and straightforward pricing. What you see is what you get.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Click or scroll to zoom",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Close",
+  "where": [
+   "js/referral.js",
+   "js/welcome.js",
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Close bag",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Collection",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Collection | Vaurel",
+  "where": [
+   "collection.html"
+  ]
+ },
+ {
+  "text": "Coming soon.",
+  "where": [
+   "collection.html",
+   "men.html"
+  ]
+ },
+ {
+  "text": "Complete Your <span class=\"nowrap\">Pre-order</span>",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Complete your Vaurel pre-order.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Complimentary",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Complimentary Gift Wrapping",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Complimentary gift wrapping",
+  "where": [
+   "gift-guide.html",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Contact",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Contact Us",
+  "where": [
+   "collection.html",
+   "gift-guide.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Contact us about availability, sizing or your pre-order. We reply to every message personally.",
+  "where": [
+   "collection.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Contact | Vaurel",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Continue Exploring",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Continue shopping",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Continue to Secure Checkout",
+  "where": [
+   "checkout.html",
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Cookies and Tracking",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Cool silver steel",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Copied",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "Copy Link",
+  "where": [
+   "js/refer.js",
+   "js/wishlist-page.js",
+   "refer.html",
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Copy Link to Results",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Country",
+  "where": [
+   "checkout.html",
+   "register.html"
+  ]
+ },
+ {
+  "text": "Country <span class=\"optional\">(optional)</span>",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Crafted with precision.",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Crisp and polished",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Currency",
+  "where": [
+   "js/currency.js"
+  ]
+ },
+ {
+  "text": "Customer Care",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Customer Reviews",
+  "where": [
+   "product.html",
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Cut into every Vaurel dial, the V opens a window onto the automatic movement, so the heart of the watch is always in view. Around it, everything stays restrained: a clean rectangular case, slim baton markers, and the V returning on the crown and the clasp.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Damage to the glass, case or crystal from knocks or drops",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Dark and bold",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Date of purchase <span class=\"optional\">(optional)</span>",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Decrease quantity of {name}",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Deep, rich tones for the colder months: espresso brown, midnight blue and emerald green, on genuine leather straps.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Describe the problem and include photos or a short video if you can.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Describe the problem, and include photos or a short video if you can.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Designed with intention. Made to be worn.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Detail",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Dial",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Dinners, celebrations, nights out",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Discover",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Discover More",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Discover the Collection",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Don&rsquo;t use polishing pastes, solvents or ultrasonic cleaners, which can damage the finish, especially on rose gold-tone cases.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Drop a Hint",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Due today: $0. Payment is arranged once we confirm your pre-order.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Each Vaurel watch is designed to be worn for a lifetime and passed on for generations.",
+  "where": [
+   "collection.html"
+  ]
+ },
+ {
+  "text": "Each design comes in men&rsquo;s and women&rsquo;s collections, in polished stainless steel or a warm rose gold tone, on genuine leather straps chosen to match every dial: emerald, midnight blue, obsidian, espresso, blush and rose.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Each watch can be registered once, so your registration also protects you from copies.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Earned by referring a friend. Separate several codes with commas.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Email",
+  "where": [
+   "checkout.html",
+   "contact.html",
+   "refer.html",
+   "register.html"
+  ]
+ },
+ {
+  "text": "Email <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> or use our <a href=\"contact.html\">contact page</a>. A real person replies within 3 business days.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Email <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> with your name, order details and your watch&rsquo;s serial number from the warranty card.",
+  "where": [
+   "care.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Email <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> within 14 days of delivery, with your name, order details and whether you would like a refund or an exchange.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Email <span class=\"optional\">(never shown)</span>",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Email It",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Email a Friend",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Email address",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "js/welcome.js",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Emerald Green with a tailored suit",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Emerald, midnight blue, rose",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "English text",
+  "where": [
+   "js/i18n.js"
+  ]
+ },
+ {
+  "text": "Enquiries",
+  "where": [
+   "collection.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Enter them on our Refer a Friend page to get your personal code and link.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Espresso Brown with a white shirt cuff",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Est. 2026",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Estimated total",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Evenings and occasions",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Every Vaurel has its own serial number, printed on the warranty card that comes with it.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel includes a 2-year warranty, 5 ATM water resistance and free worldwide shipping.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel is covered for 2 years from the day it is delivered. The warranty covers the automatic movement and manufacturing defects in materials or workmanship. It doesn&rsquo;t cover the strap, normal wear such as scratches, knocks and drops, water damage beyond 5 ATM, loss or theft, or a watch opened by anyone other than Vaurel. See the <a href=\"warranty.html#warranty\">full warranty</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel is water resistant to 5 ATM (50 metres), and every watch is pressure tested before it leaves us. It&rsquo;s fine in the rain and when washing your hands, but please take it off for swimming, showers, baths and saunas: hot water and steam can damage the seals, and water weakens the leather strap. See <a href=\"care.html#water\">water resistance</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel is water resistant to 5 ATM (50 metres). Despite the name, that is a pressure test, not a diving depth.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel is water resistant to 5 ATM (50 metres). That makes it suitable for everyday wear, rain and splashes, such as washing your hands. It is not designed for diving or snorkelling.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel runs on a Japanese Miyota automatic movement: the <strong>Miyota 8N24</strong> in our men&rsquo;s watches and the <strong>Miyota 6T28</strong> in our women&rsquo;s watches. You can see it at work through the open V on the dial.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel runs on an automatic movement, wound by the motion of your wrist or by hand at the crown. Turn the watch over and a clear case back shows the movement from the other side, while the V returns on the crown and on the clasp.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel runs on an automatic movement: no battery, just springs and gears you can see at work through the open V and the clear case back. As you wear it, the natural motion of your wrist winds it. It can also be wound by hand at the crown.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel watch includes a 2-year warranty on the movement and manufacturing defects, and free worldwide shipping.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Every Vaurel watch is covered by a 2-year warranty from the date it is delivered to you.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Every day",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Every gift arrives beautifully wrapped, at no extra cost.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Every marker, hand and edge is considered, down to the V on the crown and clasp.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Everything you need to know about ordering, delivery, your watch and its care.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Explore",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Explore the Collection",
+  "where": [
+   "checkout.html",
+   "js/cart.js",
+   "js/founding.js",
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Explore the Vaurel collection of fine timepieces.",
+  "where": [
+   "collection.html"
+  ]
+ },
+ {
+  "text": "Explore the collection.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "FAQ",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "FAQ topics",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "FAQ | Vaurel",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Faults in the movement and manufacturing defects are repaired free for 2 years from the date your watch was delivered, or the watch is replaced if a repair is not possible. Shipping to us and back is paid by the customer. <a href=\"warranty.html#warranty\">See the warranty</a>.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Featured",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Find Your Vaurel",
+  "where": [
+   "finder.html"
+  ]
+ },
+ {
+  "text": "Find the Vaurel that suits you.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Find your Vaurel.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Fine",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Fine for rain and washing your hands. Not for swimming, showers or saunas.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Follow <a href=\"https://www.instagram.com/vaurelofficial/\" target=\"_blank\" rel=\"noopener\" data-instagram-profile data-instagram-handle>@vaurelofficial</a>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Follow Us on Instagram",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "For Every Moment",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "For Her",
+  "where": [
+   "collection.html",
+   "gift-guide.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "For Him",
+  "where": [
+   "collection.html",
+   "gift-guide.html",
+   "men.html"
+  ]
+ },
+ {
+  "text": "For a new chapter: a graduation, a first job, a promotion. Something to wear for years and remember the moment by.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "For example: water, size, warranty",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "For marks, use a cloth very lightly dampened with water, with the crown pushed in, then dry at once. Keep water away from the strap.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "For me",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "For over 30 years, my family has run jewelry stores serving Cape Cod and the Islands, in Massachusetts. I&rsquo;m the second generation.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "For the Verified Owner badge, please enter both the serial number and the registration code, or leave both empty.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "For the first {total} watches: your watch&rsquo;s number, 01&ndash;{total}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "For the start of forever.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "For winding, water resistance, strap care and servicing after the warranty, see <a href=\"care.html\">Watch Care &amp; Service</a>.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Founding Edition",
+  "where": [
+   "js/shop.js",
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Founding Edition: Sold Out",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Founding Edition: {discount} off the first {total} watches sold across the collection ({prices}), numbered 01–{total}. {left} of {total} left.",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "Founding price",
+  "where": [
+   "js/cart.js",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Founding price &middot; {left} of {total} left in the collection",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Founding price <span class=\"founding-watches\" data-founding-watches></span>",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Four quick questions, and we&rsquo;ll match you with the right watch, for you or as a gift.",
+  "where": [
+   "finder.html"
+  ]
+ },
+ {
+  "text": "Free Worldwide Shipping",
+  "where": [
+   "index.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Free worldwide",
+  "where": [
+   "checkout.html",
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Free worldwide shipping",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Free worldwide shipping, directly to the person you&rsquo;re gifting.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Frequently Asked Questions",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "From a friend who owns a Vaurel: $75 off your first watch. Not combinable with the Founding Edition price. <a href=\"refer.html\">How it works</a>",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Full Collection",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Full name",
+  "where": [
+   "checkout.html",
+   "refer.html",
+   "register.html"
+  ]
+ },
+ {
+  "text": "Full rules in our <a href=\"terms.html#referrals\">Terms &amp; Conditions</a>.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "General Enquiry",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Genuine Leather Straps",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Genuine Vaurel",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Genuine leather softens and shapes itself to your wrist over the first weeks of wear.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Genuine leather, black",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Genuine leather, blue",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Genuine leather, blush",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Genuine leather, brown",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Genuine leather, green",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Get $75",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Get My Code",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Get Your Code",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Get in Touch",
+  "where": [
+   "contact.html",
+   "index.html"
+  ]
+ },
+ {
+  "text": "Get in touch with Vaurel.",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Get your code",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Gift Guide",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Gift Guide sections",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Gift Guide | Vaurel",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Gift Options",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Gift Them Together",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Gift note (optional, handwritten by us)",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Gift wrapping",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Gifting",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Gifting &amp; Refer a Friend",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Gifting with Vaurel",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Give $75, Get $75",
+  "where": [
+   "checkout.html",
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Governing Law",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Graduation &amp; Milestones",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Green",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Happy anniversary, with all my love…",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Have store credit? Enter your gift card code at secure checkout.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Headline",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "His &amp; Hers",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Hold your warranty card against the back of your phone. The registration page opens with your details filled in.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Home",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Honesty",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Hoping for a Vaurel?",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "How It Works",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "How Long We Keep It",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "How Vaurel collects, uses and protects your personal information.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "How We Use It",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "How can I contact you?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "How do I check my watch is genuine?",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "How do I look after the leather strap?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "How do pre-orders work?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "How does Refer a Friend work?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "How does it look and feel? How do you wear it?",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "How it works",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "How long will delivery take?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "How often should my watch be serviced?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "How to arrange a repair or service",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "How to make a claim",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "How to return or exchange",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "How to wind",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "How to wind, set and look after your Vaurel, and what to do if it ever needs attention.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "How to wind, set, clean and store your Vaurel automatic watch, care for its leather strap, and arrange a service or repair.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "How we collect, use and protect your information.<br>Last updated 16 December 2026.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "I",
+  "where": [
+   "about.html",
+   "index.html"
+  ]
+ },
+ {
+  "text": "I have sent it",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "I love my Vaurel watch. Here’s $75 off your first one: {link} (I get store credit if you buy one.)",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "I wanted a name that sounded as elegant as the watches I imagined, unique and refined. <strong>Vaurel</strong> was it. And at its heart is the letter that became our signature: the V.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "II",
+  "where": [
+   "about.html",
+   "index.html"
+  ]
+ },
+ {
+  "text": "III",
+  "where": [
+   "about.html",
+   "index.html"
+  ]
+ },
+ {
+  "text": "If we change this policy, we will update it on this page and change the date at the top.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "If you arrive through a friend&rsquo;s referral link, the referral code is remembered in your browser for 60 days so that it can be filled in at checkout. To send the referrer their store credit, we tell them only that a friend&rsquo;s order with their code qualified, never your order details. Your friend&rsquo;s code is checked by us, and only their first name may be shown to you.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "If you own a Vaurel, share your personal code. Your friend gets <span data-usd=\"75\">$75</span> off their first watch, and once their watch is delivered and their 14-day return window has passed, we send you a <span data-usd=\"75\">$75</span> store credit. See <a href=\"refer.html\">Refer a Friend</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "If you sign up for launch news, we use your email address only to send you news about Vaurel, such as new watches and launch dates. You can unsubscribe at any time by using the link in any of our emails or by emailing us.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "If you write a review, we show your rating, review, first name and last initial, and country with it. We never show your email address: we use it only to contact you about your review. The serial number and registration code you may add are used only to confirm you own the watch, and are never shown.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "If your Vaurel is not quite right, you can return it for a refund or exchange it for another watch within 14 days of the day it is delivered to you.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "If your watch arrives damaged, faulty or is not the watch you ordered, email us within 14 days of delivery with photos. We will put it right at no cost to you. Faults that appear later are covered by our <a href=\"warranty.html#warranty\">2-year warranty</a>.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "If your watch has a covered fault, we will repair it or, if a repair is not possible, replace it. Shipping costs for sending a watch to us for repair, and for returning it to you, are paid by the customer. This warranty does not affect your statutory rights.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "In its original condition, with any protective film still in place",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Increase quantity of {name}",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Instagram",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Interested in a piece?",
+  "where": [
+   "collection.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Is it water resistant? Can I swim or shower with it?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Is shipping free?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "It depends on where your watch is going. When we confirm your order, we email you your estimated delivery date for your country, and we keep you updated until it arrives.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "It has most likely run out of stored energy after a day or two off the wrist. Wind it 20&ndash;30 turns at the crown and set the time. If it stops again while you are wearing it every day, <a href=\"#service\">contact us</a>.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "It may have been near a strong magnet. Keep it away from magnets for a day. If it still runs fast, contact us: removing magnetism is quick and simple for a watchmaker.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "It&rsquo;s suddenly running fast",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Ivory",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Ivory, silver, blush",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "K7Q2-XM9A",
+  "where": [
+   "product.html",
+   "refer.html",
+   "register.html"
+  ]
+ },
+ {
+  "text": "Keep it away from speakers, magnetic phone cases and bag clasps.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Keep it dry, wipe it with a soft cloth, and let it dry naturally if it gets wet. Put perfume and hand cream on before your watch. See <a href=\"care.html#leather\">strap care</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Keep it out of strong sunlight for long periods, which can fade the colour.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Keep your Vaurel in its box, somewhere dry and away from magnets, electronics and direct sunlight. If you have several watches, store them so they don&rsquo;t touch, to avoid scratches. A watch winder is optional: it keeps an automatic watch running while you&rsquo;re not wearing it, but your Vaurel is just as happy to be wound when you pick it up again.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Language",
+  "where": [
+   "js/i18n.js"
+  ]
+ },
+ {
+  "text": "Launch News",
+  "where": [
+   "index.html",
+   "js/welcome.js"
+  ]
+ },
+ {
+  "text": "Launch Offer",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Launch news",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Leather and water don&rsquo;t mix: water marks and weakens a leather strap over time. If your watch gets wet, dry it with a soft cloth. If you ever see condensation inside the crystal, stop wearing it and <a href=\"#service\">contact us</a> straight away.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Leather wears with time. When your strap is ready to be replaced, <a href=\"contact.html\">contact us</a>.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Leave the price out of the parcel",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Light and classic",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Like any fine mechanical watch, your Vaurel benefits from a full service every 4 to 5 years, and you can send it back to Vaurel for it at any time. A watchmaker cleans and lubricates the movement, checks its accuracy and replaces the seals, which keeps it running smoothly and water resistant for years to come.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Link Copied",
+  "where": [
+   "js/finder.js",
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "Longevity",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Look closely at most dress watches and the beauty of the movement is hidden away. Watches with an open heart exist, but you won&rsquo;t find many that frame it like this.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Loss or theft",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Love your Vaurel? Share it. Your friends get <strong>$75 off</strong> their first watch, and you get <strong>$75 in store credit</strong> for every friend who keeps theirs. There&rsquo;s no limit.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Lug to lug",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Lug to lug is the length from the top of the case to the bottom, and is the best guide to how a watch sits on your wrist. Not sure which suits you? Try our <a href=\"finder.html\">Watch Finder</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Magnets",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Magnets, Knocks and Temperature",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Main",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Manufacturing defects in materials or workmanship",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Mark the years together with a watch made to be worn every day. Add a handwritten note to say the rest.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Men&rsquo;s",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Men&rsquo;s Collection",
+  "where": [
+   "collection.html",
+   "men.html"
+  ]
+ },
+ {
+  "text": "Men’s",
+  "where": [
+   "js/shop.js",
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Men’s Collection | Vaurel",
+  "where": [
+   "men.html"
+  ]
+ },
+ {
+  "text": "Men’s collection",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Message",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Midnight Blue dial close-up",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Miyota 6T28",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Miyota 6T28 automatic, Japan",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Miyota 8N24",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Miyota 8N24 automatic, Japan",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Moisture has got inside. Stop wearing the watch, don&rsquo;t use the crown, and <a href=\"#service\">contact us</a> straight away.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Most automatic watches are round, and most rectangular watches run on a battery. Vaurel brings the two together: a rectangular case with an automatic movement you can see beating through the open V. It&rsquo;s a combination you rarely find.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Movement",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "My Vaurel wishlist",
+  "where": [
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "My Wishlist",
+  "where": [
+   "gift-guide.html",
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "My Wishlist | Vaurel",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "My watch has stopped",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "NFC warranty card",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Name",
+  "where": [
+   "contact.html",
+   "product.html"
+  ]
+ },
+ {
+  "text": "Need Help Choosing?",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Never force the crown, and never pull it out or turn it while the watch is wet.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "New genuine leather is firm and softens over the first weeks of wear. Fasten it comfortably rather than tightly while it settles.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "New watches, Founding Edition updates and launch dates, straight to your inbox. Nothing else.",
+  "where": [
+   "js/welcome.js"
+  ]
+ },
+ {
+  "text": "New watches, launch dates and pre-order news, straight to your inbox. No spam, and you can unsubscribe at any time.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Next photo",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Next, you&amp;rsquo;ll enter your shipping address and pay on Shopify&amp;rsquo;s secure checkout. By placing a pre-order you agree to our &lt;a href=&quot;terms.html&quot;&gt;Terms &amp;amp; Conditions&lt;/a&gt;. See how we use your details in our &lt;a href=&quot;privacy.html&quot;&gt;Privacy Policy&lt;/a&gt;.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "No NFC? Type the serial number and registration code printed on the card.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "No battery. An automatic watch is powered by a spring that winds itself from the natural motion of your wrist as you wear it. You can also wind it by hand at the crown. See <a href=\"care.html#winding\">how to wind and set it</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "No payment is taken on this website. We may decline a pre-order, for example if a watch is no longer available; if so, we will let you know.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "No payment is taken today. Free worldwide shipping and a 2-year warranty are included. We will confirm availability and payment with you by email.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "No preference",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "No questions match “{q}”. Try another word, or contact us.",
+  "where": [
+   "js/faq.js"
+  ]
+ },
+ {
+  "text": "No ratings yet",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "No reviews yet",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "No thanks",
+  "where": [
+   "js/welcome.js"
+  ]
+ },
+ {
+  "text": "No. A referral code and the Founding Edition price can&rsquo;t be combined. While the Founding Edition is open, the founding price is applied, as it is the bigger saving. See <a href=\"refer.html\">Refer a Friend</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Not combinable",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Not sure which one? <a href=\"finder.html\">Try the Watch Finder</a>",
+  "where": [
+   "collection.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Not sure yet",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Notes (optional)",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Nothing opened? <a data-resend href=\"mailto:vaurelwatches@gmail.com\">Try again</a>, or email your order to <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a>.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Notify Me",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "js/welcome.js",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Numbered Founding Edition certificate",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Obsidian Black crown with the V",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Occasions",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Of course. At checkout, enter the recipient&rsquo;s name and address as the shipping address, and tick &ldquo;Leave the price out of the parcel&rdquo;. For ideas, see our <a href=\"gift-guide.html\">Gift Guide</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Off the wrist, it keeps running on its stored energy for a while. If you don&rsquo;t wear it for a day or two, it will stop. That&rsquo;s normal: wind it 20&ndash;30 turns at the crown and set the time again.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Office and formal",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "On confirmation",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "On its original strap, unadjusted and unmarked",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "On the Wrist",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Once their watch is delivered and their 14-day return window has passed, we email you a $75 store credit code.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Once your watch arrives and we have checked that it is unworn and in its original condition, we will either send your exchange or refund the price of the watch to your original payment method. We will email you when this is done. If an exchange watch is a different price, we will confirm the difference with you first.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Online Boutique",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Online authenticity checks are coming soon. Register your watch below and we’ll confirm it by email.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Open menu",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Opening secure checkout…",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Order Summary",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Order Support",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Order number <span class=\"optional\">(optional)</span>",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Ordering &amp; Pre-orders",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Orders shipped outside the United States may be charged import duties and taxes by the destination country. These are not included in our prices and are paid by the customer, usually to the carrier on delivery.",
+  "where": [
+   "terms.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Orders shipped outside the United States may be charged import duties and taxes by the destination country. These are not included in our prices and are usually paid to the carrier on delivery. The amount depends on your country, so you may wish to check with your local customs office.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Our &ldquo;Give $75, Get $75&rdquo; programme works as follows:",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Our <a href=\"gift-guide.html\">Gift Guide</a> suggests watches for every occasion, including His &amp; Hers pairs, and the <a href=\"finder.html\">Watch Finder</a> helps you choose in a few questions.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Our Craft",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Our Responsibility to You",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Our Story",
+  "where": [
+   "about.html",
+   "index.html"
+  ]
+ },
+ {
+  "text": "Our Values",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Our Website and Brand",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Our picks for her, with complimentary gift wrapping and a handwritten note at checkout.",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Our picks for him, with complimentary gift wrapping and a handwritten note at checkout.",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Our watches are sold to adults. We do not knowingly collect information from children.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Own a Vaurel? Enter the details from your warranty card below to get your personal code and link.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Pack the watch securely in its original box and send it with a tracked, insured service. Return shipping is paid by the customer.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Pack your watch securely, ideally in its box, and send it with tracking and insurance.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Pay securely at checkout to reserve your watch. Free worldwide shipping and a 2-year warranty are included, and you can cancel any time before it ships for a full refund.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Personal Service",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Phone",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Photo {n}",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Picking Up Where You Left Off",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Pinch or double-tap to zoom",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Place Pre-order",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Please add a headline.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Please check it against your warranty card. If it’s correct, email {email} and we’ll look into it.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please check the serial number",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please choose a star rating.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Please confirm that this review is your honest experience.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Please don&rsquo;t open the case or have it repaired by anyone other than Vaurel during the warranty. It can damage the movement and the seals, and voids your <a href=\"warranty.html#warranty\">2-year warranty</a>.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Please enter a valid email address.",
+  "where": [
+   "js/product-reviews.js",
+   "js/refer.js",
+   "js/register.js",
+   "js/signup.js"
+  ]
+ },
+ {
+  "text": "Please enter the 8-character registration code from your warranty card.",
+  "where": [
+   "js/refer.js",
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please enter the serial number from your warranty card, e.g. VRL-MEG-00123.",
+  "where": [
+   "js/refer.js",
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please enter your country.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please enter your name.",
+  "where": [
+   "js/product-reviews.js",
+   "js/refer.js",
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please try again in a moment, or email {email}.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Please turn on JavaScript to see the collection.",
+  "where": [
+   "collection.html",
+   "index.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Please turn on JavaScript to see your wishlist.",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Please turn on JavaScript to use the Watch Finder, or browse the <a href=\"collection.html\">full collection</a>.",
+  "where": [
+   "finder.html"
+  ]
+ },
+ {
+  "text": "Please turn on JavaScript to use the bag, or email us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> to pre-order.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Please turn on JavaScript to view this watch.",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Please write a little more about your watch (at least 20 characters).",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Polish the case, the clasp and the sapphire crystal with a soft microfibre cloth.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Polished stainless steel",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Powered by the natural motion of your wrist, or wound by hand at the crown. No battery to replace, just mechanics you can see.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Pre-order",
+  "where": [
+   "contact.html",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Pre-order the Pair",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Pre-order {name}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Pre-order: no payment is taken today. Every watch includes a 2-year warranty. We will confirm availability and payment with you by email.",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Pre-order: no payment is taken today. We will confirm availability and payment with you by email.",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Pre-order: pay securely at checkout to reserve your watch. Every watch includes a 2-year warranty, and you can cancel any time before it ships for a full refund.",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Pre-order: pay securely at checkout to reserve your watch. We&rsquo;ll email your estimated ship date, and you can cancel any time before it ships for a full refund.",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Pre-orders",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Pre-orders Now Open",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Pre-orders and messages are sent to us by email from your own email app, so we also receive your email address and anything else you include in that email.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Pre-orders are now open. Reserve your piece and we will confirm the details with you by email.",
+  "where": [
+   "collection.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Pre-orders are now open. Reserve your piece at our secure checkout.",
+  "where": [
+   "collection.html",
+   "men.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Pre-orders are placed through Shopify&amp;rsquo;s secure checkout, which collects your name, email address, shipping address and payment. Messages you send us by email reach us from your own email app.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Press send in your email app",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Previous photo",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Prices",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Prices are charged in US dollars. Amounts in {currency} ({code}) are approximate, at today’s exchange rate.",
+  "where": [
+   "js/currency.js"
+  ]
+ },
+ {
+  "text": "Prices are shown in US dollars. We may change prices on the website at any time, but the price in our confirmation email is the price you pay. If we make an obvious pricing error, we will contact you before confirming your order.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Privacy Policy",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Privacy Policy | Vaurel",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Product Information",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Product Question",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Pull the crown out to its last position. The second hand stops.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Push the crown back in fully. This keeps water and dust out.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Quantity",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Question {n} of {total}",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Questions about a watch, sizing or your <span class=\"nowrap\">pre-order</span>? We would be delighted to hear from you.",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Questions about a watch, sizing or your pre-order? Write to us and we will reply personally.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Questions about sizing, water resistance or delivery? <a href=\"faq.html\">Read our FAQ</a>",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Questions?",
+  "where": [
+   "care.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Quick Answers",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Quick answers",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Rain and splashes",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Rare by design.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Rated {average} out of 5",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Rated {average} out of 5, 1 review",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Rated {average} out of 5, {count} reviews",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Ratings breakdown",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Read Our Story",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Recently Viewed",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Recently viewed",
+  "where": [
+   "js/recent.js"
+  ]
+ },
+ {
+  "text": "Refer a Friend",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Refer a Friend: Give $75, Get $75 | Vaurel",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Refer a friend to Vaurel: they get $75 off their first watch, and you get $75 in store credit.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Referral &amp; Store Credit",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Referral <span data-referral-code></span>",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Referral code <span class=\"optional\">(optional)</span>",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Referral codes are for Vaurel owners, one code per watch.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Referral codes can&rsquo;t be combined with the Founding Edition price, which already saves you more.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Refined automatic timepieces with Vaurel&rsquo;s signature open V dial, in polished stainless steel and warm rose gold tones, on genuine leather straps.",
+  "where": [
+   "women.html"
+  ]
+ },
+ {
+  "text": "Refunds and exchanges",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Register",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Register My Watch",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Register Your Watch",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Register Your Watch | Vaurel",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Register your watch",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Registering is optional. Your <a href=\"warranty.html\">2-year warranty</a> applies from the date your watch is delivered either way. See how we use your details in our <a href=\"privacy.html#registration\">Privacy Policy</a>.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Registration code",
+  "where": [
+   "refer.html",
+   "register.html"
+  ]
+ },
+ {
+  "text": "Registration code <span class=\"optional\">(optional)</span>",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Remove",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Remove the {name} from your wishlist",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Remove {name} from bag",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Replies",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Reply from Vaurel",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Reserve Yours",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "Responsibility for your watch passes to you once it has been delivered.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Return or exchange an unworn Vaurel watch within 14 days of delivery.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Returned with its original box, papers and warranty card",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Returns",
+  "where": [
+   "checkout.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Returns &amp; Exchanges",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Returns &amp; Exchanges | Vaurel",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Returns &amp; Warranty",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Returns and Warranty",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Returns requested more than 14 days after delivery",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Reviews",
+  "where": [
+   "privacy.html",
+   "product.html"
+  ]
+ },
+ {
+  "text": "Rich colour",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Rose Pink on the wrist",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Rose gold-tone stainless steel",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Rose pink",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Save the {name} to your wishlist",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Save to My Wishlist",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Saved Watches",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Saved to My Wishlist",
+  "where": [
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "Saved to Wishlist",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Search the questions",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Seasonal",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "See the Full Collection",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Send Message",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Sending it straight to the recipient? Enter their name and address at secure checkout.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Sending it straight to the recipient? Enter their name and address in Shipping Address above.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Sent straight to them",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Serial number",
+  "where": [
+   "refer.html",
+   "register.html"
+  ]
+ },
+ {
+  "text": "Serial number <span class=\"optional\">(optional)</span>",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Service",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Services We Use",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Servicing &amp; repairs",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Servicing and Repairs",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Share",
+  "where": [
+   "refer.html",
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Share Vaurel with someone special. Your friend gets $75 off their first watch, and you get $75 in store credit when they keep it.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Share it",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Share it, and earn $75 for each friend.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Share your wishlist",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Sharing your code online? Please mention that you get a reward, for example &ldquo;I get store credit if you buy one.&rdquo;",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Shipping",
+  "where": [
+   "checkout.html",
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Shipping &amp; Delivery",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Shipping Address",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Shipping is free on every order, to every country we deliver to.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Shipping is free worldwide. We will email you an estimated delivery date when we confirm your order.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Shipping, Duties and Taxes",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Shipping, sizes, water resistance and more: see our <a href=\"faq.html\">FAQ</a>.",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Shop Men",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Shop Women",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Shop by Occasion",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Shop by Recipient",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Shop the Vaurel men’s collection of automatic watches.",
+  "where": [
+   "men.html"
+  ]
+ },
+ {
+  "text": "Shop the Vaurel women’s collection of automatic watches.",
+  "where": [
+   "women.html"
+  ]
+ },
+ {
+  "text": "Shopping bag",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Shopping bag, 1 item",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Shopping bag, {n} items",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Show all {n} reviews",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Show me both collections",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Show {view}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Showers, baths, hot tubs and saunas",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Signature Pieces",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Signing you up…",
+  "where": [
+   "js/signup.js"
+  ]
+ },
+ {
+  "text": "Silver",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Silver Ivory dial and the open V",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Sizing &amp; Fit",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Soft and glowing",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Someone shared the Vaurel watches they love. Planning a gift? Add complimentary gift wrapping and a handwritten note at checkout.",
+  "where": [
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "Something went wrong. Please try again.",
+  "where": [
+   "js/product-reviews.js",
+   "js/refer.js",
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Sorry, that didn’t work. Please try again, or email {email}.",
+  "where": [
+   "js/signup.js"
+  ]
+ },
+ {
+  "text": "Start Again",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Still have a question?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Store credit",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Store credit code <span class=\"optional\">(optional)</span>",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Storing Your Watch",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Strap",
+  "where": [
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Strap size, delivery instructions…",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Strap width",
+  "where": [
+   "faq.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "Straps and normal wear, such as scratches or fading",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Street address",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Subject",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Submit Review",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Subtotal",
+  "where": [
+   "checkout.html",
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Suits, meetings, black tie",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Sum it up in a few words",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Surprise me",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Swimming, diving and water sports",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Take it off and it keeps running for a while on its stored energy. If you don&rsquo;t wear it for a day or two, it will stop. That&rsquo;s normal: simply wind it and set the time again.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Take the watch off your wrist, so you don&rsquo;t strain the crown.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Tap it with your phone to check your watch is genuine and <a href=\"register.html\">register it</a>",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Tap the heart on the watches you love, then share your wishlist with someone who might be shopping for you.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Tap your NFC warranty card against your phone, or enter its serial number on our <a href=\"register.html\">Register Your Watch</a> page.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Tap your warranty card on your phone, or enter its details below, to confirm your Vaurel is genuine and register it to you.",
+  "where": [
+   "register.html"
+  ]
+ },
+ {
+  "text": "Terms &amp; Conditions",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Terms &amp; Conditions | Vaurel",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Thank You",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Thank you, {name}. ",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Thank you, {name}. We’ll read your review and publish it within 3 business days.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Thank you, {name}. Your {model} ({serial}) is registered. Keep your warranty card somewhere safe.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Thank you. You’re on the list for Vaurel launch news.",
+  "where": [
+   "js/signup.js"
+  ]
+ },
+ {
+  "text": "That gave me a clear idea of the watch I wanted to make: a clean rectangular case with an open V cut into the dial, framing the automatic movement beneath. You won&rsquo;t find many watches like it, and that&rsquo;s the point.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "The Collection",
+  "where": [
+   "collection.html"
+  ]
+ },
+ {
+  "text": "The Details",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "The Founder of Vaurel",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The Founding Edition",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "The Founding Edition is sold out. Thank you to our first {total} owners.",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "The Gift Guide",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "The Name",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The Open V",
+  "where": [
+   "about.html",
+   "index.html"
+  ]
+ },
+ {
+  "text": "The Perfect Gift",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "The Vaurel Gift Guide: watches for him, for her and His &amp; Hers pairs, for anniversaries, weddings, graduations and birthdays, with complimentary gift wrapping and a handwritten note.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "The Vaurel name, logo, designs, photographs and text on this website belong to us. Please do not copy or use them without our permission.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "The Vaurel watches I love:",
+  "where": [
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "The Watch",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "The Winter Edit",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "The automatic movement",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "The first 50 Vaurel watches sold on our website are the Founding Edition. They are <span data-usd=\"150\">$150</span> off the regular price, and each one is numbered 01&ndash;50 with its own certificate and warranty card. The 50 are shared across the whole collection, men&rsquo;s and women&rsquo;s together, and you can order up to 2 per order. The number left is shown on our <a href=\"index.html\">home page</a> and on every watch page.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "The first 50 Vaurel watches sold on our website form the Founding Edition:",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card, at a founding price of <strong>{discount} off</strong>: {prices}.",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card. Every watch counts as one of the {total}. Founding price {price}, up to {perOrder} per order.",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "The open V dial of the Vaurel Silver Ivory",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The open V framing the automatic movement of the Vaurel Espresso Brown",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The price left out",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "The same colour in our men&rsquo;s and women&rsquo;s collections. Made for couples, weddings and anniversaries.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "The second hand starts moving. Wearing it keeps it wound from then on.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "The story of Vaurel: a second-generation watch brand from a family of jewelers serving Cape Cod and the Islands, in Massachusetts, and its signature open V dial.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The strap feels stiff",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "The terms that apply when you pre-order a Vaurel watch.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "The terms that apply when you use this website or pre-order a Vaurel watch.<br>Last updated 11 December 2026.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "The watches you add to your bag are saved only in your own browser, on your device, so they are still there when you come back. They are not sent to us until you place a pre-order. The same goes for the watches you save to your wishlist, the watches you have recently viewed, your chosen currency, and whether you have closed our launch news invitation: they are saved only in your browser. If you share your wishlist, the link contains only the names of the watches. You can clear them at any time by emptying your bag or clearing your browser&rsquo;s site data.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "The watches you&rsquo;ve saved. Share your wishlist with someone who might be planning a gift.",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "The women&rsquo;s collection is coming soon.",
+  "where": [
+   "collection.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "The {name} is saved to your wishlist.",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "There&rsquo;s mist inside the crystal",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "There&rsquo;s no limit: refer five friends, earn $375. Credit codes can be combined and are valid for 12 months.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "These services may store information in the United States or other countries.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "These terms are governed by the laws of the Commonwealth of Massachusetts, United States. If you live outside the United States, you also keep any protections given to you by the consumer laws of your own country.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "This is a gift",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "This is the code already linked to your watch.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "This policy does not affect your statutory rights. If you live in a country whose consumer law gives you longer to return items bought online, those rights still apply.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "This review is my honest experience. If I received this watch free from Vaurel or I am connected to Vaurel, I have said so in my review.",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "This shared wishlist is empty or out of date. Explore the collection instead.",
+  "where": [
+   "js/wishlist-page.js"
+  ]
+ },
+ {
+  "text": "This watch hasn’t been registered yet. Register it below.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "This watch may have moved. Please browse the full collection.",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "This watch was registered on {date}. If it is yours and you didn’t register it, please email {email}.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "This website and Vaurel watches are offered by Vaurel (&ldquo;we&rdquo;, &ldquo;us&rdquo;). By using this website or placing a pre-order, you agree to these terms. If you have a question about them, email <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a>.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "This website does not use advertising or tracking cookies, and does not use analytics to follow you around the web.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "This website is run by Vaurel (&ldquo;we&rdquo;, &ldquo;us&rdquo;). If you have any question about your information, email us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a>.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Thoughtful, Down to the Details",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Time, <em>refined.</em>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Time, shared.",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Timeless Design",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Timepieces of Distinction",
+  "where": [
+   "collection.html"
+  ]
+ },
+ {
+  "text": "To answer your questions and handle returns, exchanges and warranty claims",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "To confirm and fulfil your pre-order, arrange payment and deliver your watch",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "To keep the records we are required to keep, for example for tax purposes",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "To keep your watch at its best, make sure the crown is pushed fully in, and keep the genuine leather strap away from water, which can mark and weaken leather over time.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "To set the time",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "To the extent the law allows, we are not responsible for indirect or unforeseeable losses, and our total responsibility for any order is limited to the price you paid for it. Nothing in these terms limits any responsibility that cannot be limited by law, or takes away rights you have as a consumer.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "To wind",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Together {price}",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Total",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Try the Watch Finder",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Turn the crown 20&ndash;30 times to start it, then your wrist keeps it running.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Turn the crown to move the hands, finishing forwards for the most accurate setting.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Under warranty",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Unsubscribe at any time. See our <a href=\"privacy.html\">Privacy Policy</a>.",
+  "where": [
+   "js/welcome.js"
+  ]
+ },
+ {
+  "text": "Unworn watches can be returned or exchanged within 14 days of delivery, as set out in our <a href=\"returns.html\">Returns &amp; Exchanges policy</a>. Every watch is covered by a 2-year warranty on the movement and manufacturing defects, as set out on our <a href=\"warranty.html\">Warranty &amp; Shipping page</a>.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Unworn watches can be returned or exchanged within 14 days of delivery. See our <a href=\"returns.html\">Returns &amp; Exchanges policy</a>.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Unworn watches can be returned or exchanged. <a href=\"returns.html\">Details</a>",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Unworn, with no scratches, marks or signs of wear",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Using the crown when the watch is wet",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Vaurel Blush Ivory worn on the wrist",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Vaurel Espresso Brown and Blush Ivory watches on black and gold marble",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Vaurel Midnight Blue worn with a navy suit",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Vaurel Obsidian Black watch worn on the wrist",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Vaurel automatic watches.",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Vaurel automatic watches: rectangular cases with a signature open V dial that reveals the movement inside.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Vaurel began behind the counter of our family&rsquo;s jewelry stores. For over 30 years, we&rsquo;ve served Cape Cod and the Islands, in Massachusetts, and as the second generation, I grew up working on watches every day.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Vaurel comes from a family that has run jewelry stores serving Cape Cod and the Islands, in Massachusetts, for over 30 years. Read <a href=\"about.html\">our story</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Vaurel highlights",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Vaurel highlights, moving. Press to pause.",
+  "where": [
+   "js/marquee.js"
+  ]
+ },
+ {
+  "text": "Vaurel highlights, paused. Press to play.",
+  "where": [
+   "js/marquee.js"
+  ]
+ },
+ {
+  "text": "Vaurel is sold online and ships free worldwide. Every watch comes with a 2-year warranty. <a href=\"warranty.html\">Warranty &amp; Shipping details</a> &middot; <a href=\"returns.html\">Returns &amp; Exchanges</a>",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "Vaurel on Instagram, @vaurelofficial (opens in a new tab)",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Vaurel serial numbers look like VRL-MEG-00123. You’ll find yours on your warranty card.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Vaurel watches are currently sold by pre-order. Placing a pre-order sends us a request to buy; it is not yet a binding sale.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Vaurel watches are currently sold by pre-order: you pay now to reserve your watch, and it ships when ready.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Vaurel watches are sold by pre-order. No payment is taken when you place your pre-order. We will email you to confirm availability, payment and your estimated delivery date, and you can cancel any time before your watch ships for a full refund.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Vaurel watches are sold by pre-order. No payment is taken when you place your pre-order. We will email you to confirm availability, payment and your estimated delivery date.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Vaurel watches are sold by pre-order. You pay when you place your pre-order, which reserves your watch. We will email you your estimated delivery date and keep you updated, and you can cancel any time before it ships for a full refund.",
+  "where": [
+   "faq.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Vaurel {name}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Vaurel | Fine Timepieces",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Verified Owner",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "View Collection",
+  "where": [
+   "about.html",
+   "product.html"
+  ]
+ },
+ {
+  "text": "View Full Collection",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "View photos full screen",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "View wishlist",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "View {name} full screen",
+  "where": [
+   "js/zoom.js"
+  ]
+ },
+ {
+  "text": "Warm rose gold-tone",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Warranty",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Warranty &amp; Shipping",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Warranty &amp; Shipping | Vaurel",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Washing your hands",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Watch Care &amp; Service",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Watch Care &amp; Service | Vaurel",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Watch Finder",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Watch Finder | Vaurel",
+  "where": [
+   "finder.html"
+  ]
+ },
+ {
+  "text": "Watch Registration",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Watch not found",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Watch | Vaurel",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Watches opened, repaired or altered by anyone other than Vaurel",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Watches returned without their box and papers",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Watches run in the <em>family.</em>",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Watches run in the family.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Watches that are:",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Watches that have been worn, resized or altered",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Watches were never something I admired from a distance. I worked on them every day, and up close, I learned what separates a watch you wear once from one you keep for a lifetime.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Water",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Water Resistance",
+  "where": [
+   "care.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Water damage from use beyond the 5 ATM water resistance rating",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Water resistance",
+  "where": [
+   "care.html",
+   "js/products.js"
+  ]
+ },
+ {
+  "text": "We aim to answer every message within 3 business days.",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "We are happy to service or repair your watch at any time. We will send you a quote first, and nothing is done until you approve it.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "We cannot accept",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "We can’t find this serial number",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "We couldn’t check right now",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "We couldn’t open the secure checkout. Please try again in a moment, or email us at {email}.",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "We couldn’t reach our server. Please try again, or email {email}.",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "We couldn’t reach the registration service. Please try again, or email {email}.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "We couldn’t send your review. Please try again, or email it to {email}.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "We describe and photograph our watches as accurately as we can. Colours can look slightly different on different screens. Our rose gold watches have a rose gold-tone stainless steel case, and our straps are genuine leather.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "We do not sell your information, and we will not send you marketing emails unless you ask to receive them.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "We do not take card or payment details on this website.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "We keep your order details for as long as we need them to deliver your watch, honour your 2-year warranty and returns, and meet our legal and tax obligations. After that, we delete them.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "We may update these terms from time to time. The version on this page when you place your pre-order is the one that applies to your order.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "We only collect information you choose to send us:",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "We read every review before it appears and publish all genuine reviews, positive or negative. We do not publish reviews that are spam, offensive, contain personal details, or are not about the watch. We do not edit reviews, but we may reply to them. Reviews marked <strong>Verified Owner</strong> were written by someone who entered the serial number and registration code from the watch&rsquo;s warranty card.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "We read every review before it appears, usually within 3 business days, and publish all genuine reviews, positive or negative. Your name (shown as first name and last initial) and country appear with your review. See our <a href=\"privacy.html#reviews\">Privacy Policy</a>.",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "We recommend a full service every 4 to 5 years. A watchmaker cleans and lubricates the movement, checks its accuracy and replaces the seals, keeping it running smoothly and water resistant. You can send it back to Vaurel for its service at any time: email us and we will explain the next steps. See <a href=\"care.html#service\">servicing &amp; repairs</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "We typically respond within 3 business days. See our <a href=\"privacy.html\">Privacy Policy</a>.",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "We will email your estimated ship date and keep you updated. If your watch cannot ship within 30 days of that date, we will tell you, and you can choose to keep waiting or cancel for a full refund. You can cancel any time before your watch ships for a full refund. We may decline or cancel a pre-order, for example if a watch is no longer available; if so, we will refund you in full.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "We will reply within 3 business days and explain the next steps, including where to send your watch.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "We will reply within 3 business days and explain the next steps.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "We will reply within 3 business days with the return address and instructions. Please wait for our reply before sending your watch.",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "We&rsquo;re Happy to Help",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Wear it comfortably, not too tight, so your skin and the leather can breathe.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Wedding &amp; Engagement",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "We’re here to help.",
+  "where": [
+   "contact.html"
+  ]
+ },
+ {
+  "text": "What We Collect",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "What We Stand For",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "What does &ldquo;automatic&rdquo; mean? Does it need a battery?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What does the 2-year warranty cover?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What happens if I don&rsquo;t wear it for a few days?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What is covered",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "What is not covered",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "What is the Founding Edition?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What is the NFC warranty card for?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What is your return policy?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What movement is inside?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What size are the watches?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "What we accept",
+  "where": [
+   "returns.html"
+  ]
+ },
+ {
+  "text": "What&rsquo;s in the Box",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "What&rsquo;s in the box?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "When you register your watch, we use your details to confirm your ownership, handle warranty claims and contact you about your watch, for example about a safety notice or a repair. Registration details are stored securely on Cloudflare, which runs our registration service.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "When your watch arrives, find the serial number and registration code on your warranty card.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Where It Began",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Where will it be worn most?",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Which Vaurel makes the best gift?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Which case colour?",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Which dial speaks to you?",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Who We Are",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Who is behind Vaurel?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Who is it for?",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Why a rectangular watch with an open heart?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Why it matters",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Will I pay import duties or taxes?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Will it keep perfect time?",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Wind it",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Winding and Setting the Time",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Winter Edit",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "Wipe it with a soft, dry cloth. If it gets wet, let it dry naturally, away from heaters and hairdryers.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Wishlist, 1 watch",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Wishlist, {n} watches",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "With an NFC warranty card to register their watch.",
+  "where": [
+   "gift-guide.html"
+  ]
+ },
+ {
+  "text": "With the crown pushed in, turn it gently clockwise (away from you) about 20&ndash;30 times.",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Women&rsquo;s",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Women&rsquo;s Collection",
+  "where": [
+   "collection.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Women's Espresso Brown on the wrist",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "Women’s",
+  "where": [
+   "js/shop.js",
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "Women’s Collection | Vaurel",
+  "where": [
+   "women.html"
+  ]
+ },
+ {
+  "text": "Women’s collection",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Work, weekends, everything in between",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Write a Review",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Write to us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> or visit our <a href=\"contact.html\">contact page</a>.",
+  "where": [
+   "returns.html",
+   "terms.html",
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Write to us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> or visit our <a href=\"contact.html\">contact page</a>. We reply within 3 business days.",
+  "where": [
+   "care.html",
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Years of caring for other people&rsquo;s watches made me want to create my own: a watch with its own character, made with the care I learned in my family&rsquo;s stores.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Yes. Prices are shown in your local currency automatically, and you can change it at the bottom of any page. These are close estimates: your order is confirmed in US dollars, and your bank converts the payment at its own rate.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Yes. Prices are shown in your local currency automatically, and you can change it at the bottom of any page. These are close estimates; the exact amount in your currency is shown at Shopify&rsquo;s secure checkout.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Yes. Shipping is free on every order, to every country we deliver to. See <a href=\"warranty.html#shipping\">Warranty &amp; Shipping</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "You May Also Like",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "You can ask us at any time to see the information we hold about you, to correct it, or to delete it, unless we are required by law to keep it. Email <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> and we will reply within 3 business days. Depending on where you live, you may have further rights under your local privacy law.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "You can return or exchange an unworn watch, in its original condition and box, within 14 days of delivery. Return shipping is paid by the customer. If your watch arrives damaged, faulty or is not the watch you ordered, email us within 14 days with photos. See <a href=\"returns.html\">Returns &amp; Exchanges</a>.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "You can&rsquo;t refer yourself: your friend needs their own name, email, shipping address and payment card.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "You pay at Shopify’s secure checkout, where the final amount is shown in your currency.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "You pay the full price at checkout. Your watch is reserved once your payment is complete, and you will receive an email receipt.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Your $75 credit is sent once your friend&rsquo;s watch is delivered and not returned within 14 days.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Your Automatic Watch",
+  "where": [
+   "care.html"
+  ]
+ },
+ {
+  "text": "Your Bag",
+  "where": [
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Your Details",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Your Pre-order Is On Its Way to Us",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Your Rights",
+  "where": [
+   "privacy.html",
+   "returns.html"
+  ]
+ },
+ {
+  "text": "Your Shopping Bag and Wishlist",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
+  "text": "Your Vaurel",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Your Vaurel watch, ready to wear, in its presentation box, with an NFC warranty card to check it&rsquo;s genuine and register it.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Your Verified Owner badge is confirmed.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Your automatic watch, ready to wear",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Your bag is empty.",
+  "where": [
+   "checkout.html",
+   "js/cart.js"
+  ]
+ },
+ {
+  "text": "Your email address",
+  "where": [
+   "about.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "js/welcome.js",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Your email app has opened with your sign-up. Press Send to join the list.",
+  "where": [
+   "js/signup.js"
+  ]
+ },
+ {
+  "text": "Your email app should now be open with your pre-order filled in. Press <strong>Send</strong> to place it, and we will reply to confirm.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Your email app should open with your registration. Just press send, and we’ll confirm within 3 business days.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "Your email app should open with your request. Just press send, and we’ll email your code within 3 business days.",
+  "where": [
+   "js/refer.js"
+  ]
+ },
+ {
+  "text": "Your email app should open with your review. Just press send. Thank you for sharing your experience.",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "Your email app will open with your order ready to send. By placing a pre-order you agree to our <a href=\"terms.html\">Terms &amp; Conditions</a>. We use your details only to handle your order: see our <a href=\"privacy.html\">Privacy Policy</a>.",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "Your friend must be a new Vaurel customer, and the $75 applies to their first order. It can&rsquo;t be combined with the Founding Edition price.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Your friend uses your link, or enters your code at checkout, and gets $75 off their first Vaurel.",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Your link",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Your matches",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "Your order is confirmed only when we reply by email to confirm availability, the final price and how to pay.",
+  "where": [
+   "terms.html"
+  ]
+ },
+ {
+  "text": "Your rating",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Your referral code",
+  "where": [
+   "refer.html"
+  ]
+ },
+ {
+  "text": "Your review",
+  "where": [
+   "product.html"
+  ]
+ },
+ {
+  "text": "Your saved Vaurel watches. Share your wishlist with someone planning a gift.",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "Your warranty card has a built-in NFC chip. Hold it against your phone to check your watch is genuine and register it to you, or enter its serial number on our <a href=\"register.html\">Register Your Watch</a> page. Registering is optional, as your warranty applies from the delivery date either way, but it helps us confirm a claim quickly.",
+  "where": [
+   "faq.html"
+  ]
+ },
+ {
+  "text": "Your warranty card has a built-in NFC chip. Hold it against your phone, or visit our <a href=\"register.html\">registration page</a>, to confirm your watch is genuine and register it to you. Registering is optional: your warranty applies from the delivery date either way, but it helps us confirm your claim quickly.",
+  "where": [
+   "warranty.html"
+  ]
+ },
+ {
+  "text": "Your wishlist is empty. Tap the heart on any watch to save it here.",
+  "where": [
+   "wishlist.html"
+  ]
+ },
+ {
+  "text": "You’ve been referred!",
+  "where": [
+   "js/referral.js"
+  ]
+ },
+ {
+  "text": "a black dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a blue dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a brown dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a green dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a polished silver steel case",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a rose pink dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a silver dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a warm rose gold-tone case",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "a {dial} dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "an ivory dial",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "case back",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "dial close-up",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "easy to wear every day",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "for a friend",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "for you",
+  "where": [
+   "checkout.html"
+  ]
+ },
+ {
+  "text": "front",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "made for evenings out",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "made for the office and formal dress",
+  "where": [
+   "js/finder.js"
+  ]
+ },
+ {
+  "text": "on the wrist",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "regular price",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "side and crown",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "watch",
+  "where": [
+   "js/wishlist.js"
+  ]
+ },
+ {
+  "text": "{collection} {name} watch",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "{collection} {name}, {view}",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "{left} of {total} founding watches left",
+  "where": [
+   "js/founding.js",
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "{men} for men’s",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "{men} for men’s and {women} for women’s",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "{model} · Serial {serial}. ",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "{model} · Serial {serial}. Registered to you today.",
+  "where": [
+   "js/register.js"
+  ]
+ },
+ {
+  "text": "{name} for Him &amp; Her",
+  "where": [
+   "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "{name} has sent you $75 off.",
+  "where": [
+   "js/referral.js"
+  ]
+ },
+ {
+  "text": "{name} photos",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "{name}, on Instagram (opens in a new tab)",
+  "where": [
+   "js/instagram.js"
+  ]
+ },
+ {
+  "text": "{name}, {collection} | Vaurel",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "{n} from verified owners",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "{n} questions match “{q}”.",
+  "where": [
+   "js/faq.js"
+  ]
+ },
+ {
+  "text": "{n} star",
+  "where": [
+   "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "{price} (charged in US dollars)",
+  "where": [
+   "js/currency.js"
+  ]
+ },
+ {
+  "text": "{rating} out of 5 stars",
+  "where": [
+   "js/product-reviews.js",
+   "js/reviews.js"
+  ]
+ },
+ {
+  "text": "{women} for women’s",
+  "where": [
+   "js/founding.js"
+  ]
+ },
+ {
+  "text": "“Time, in a higher form.” <cite>The Vaurel Philosophy</cite>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "This page is a translation for your convenience. If there is any difference, the <a href=\"../{page}\" hreflang=\"en\">English version</a> applies.",
+  "where": [
+   "privacy.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html"
+  ]
+ }
+]

@@ -8,6 +8,16 @@
   var products = window.VAUREL_PRODUCTS || [];
   var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
 
+  // The model's own details, then the specifications shared by its collection (js/products.js)
+  function specs(product) {
+    var out = {};
+    var shared = (window.VAUREL_SPECS || {})[product.collection] || {};
+    [product.details || {}, shared].forEach(function (group) {
+      Object.keys(group).forEach(function (key) { out[key] = group[key]; });
+    });
+    return out;
+  }
+
   function escapeHtml(text) {
     return String(text).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -19,28 +29,28 @@
   var IN_THE_BOX = [
     {
       icon: '<circle cx="12" cy="12" r="5.5"/><path d="M9 6.8 9.8 2.5h4.4l.8 4.3M9 17.2l.8 4.3h4.4l.8-4.3M12 9.5V12l1.6 1.2"/>',
-      title: "Vaurel {name}",
-      text: "Your automatic watch, ready to wear",
+      title: T("Vaurel {name}"),
+      text: T("Your automatic watch, ready to wear"),
     },
     {
       icon: '<rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M14.5 10a3 3 0 0 1 0 4M16.8 8.5a5.5 5.5 0 0 1 0 7"/><path d="M6 10h5M6 13h3"/>',
-      title: "NFC warranty card",
-      text: "Tap it with your phone to check your watch is genuine and <a href=\"register.html\">register it</a>",
+      title: T("NFC warranty card"),
+      text: T("Tap it with your phone to check your watch is genuine and <a href=\"register.html\">register it</a>"),
     },
   ];
 
-  var ANGLE_LABELS = { front: "front", dial: "dial close-up", side: "side and crown", back: "case back", wrist: "on the wrist" };
+  var ANGLE_LABELS = { front: T("front"), dial: T("dial close-up"), side: T("side and crown"), back: T("case back"), wrist: T("on the wrist") };
 
   function angleLabel(angle) {
     return ANGLE_LABELS[angle] || angle;
   }
 
   function photo(product, angle, small) {
-    return "images/watches/" + product.id + "/" + angle + (small ? "-sm" : "") + ".jpg?v=" + (window.VAUREL_PHOTO_VERSION || 1);
+    return window.VAUREL_ASSET("images/watches/" + product.id + "/" + angle + (small ? "-sm" : "") + ".jpg?v=" + (window.VAUREL_PHOTO_VERSION || 1));
   }
 
   function collectionLabel(product) {
-    return product.collection === "women" ? "Women\u2019s" : "Men\u2019s";
+    return product.collection === "women" ? T("Women\u2019s") : T("Men\u2019s");
   }
 
   function pageUrl(product) {
@@ -56,7 +66,7 @@
       ' data-variant="' + escapeHtml(collectionLabel(product)) + '"' +
       ' data-price="' + product.price + '"' +
       ' data-image="' + escapeHtml(photo(product, product.angles[0], true)) + '"' +
-      ' aria-label="Pre-order ' + escapeHtml(collectionLabel(product) + " " + product.name) + '">Pre-order</button>'
+      ' aria-label="' + escapeHtml(T("Pre-order {name}", { name: collectionLabel(product) + " " + product.name })) + '">' + T("Pre-order") + "</button>"
     );
   }
 
@@ -73,8 +83,8 @@
     var now = founding.price(product.price);
     return (
       '<p class="' + className + ' price--founding">' +
-        '<span class="visually-hidden">Founding price </span>' + price(now) +
-        ' <s class="price-regular"><span class="visually-hidden">regular price </span>' + price(product.price, { approx: false }) + "</s>" +
+        '<span class="visually-hidden">' + T("Founding price") + " </span>" + price(now) +
+        ' <s class="price-regular"><span class="visually-hidden">' + T("regular price") + " </span>" + price(product.price, { approx: false }) + "</s>" +
       "</p>"
     );
   }
@@ -82,7 +92,7 @@
   function foundingTag() {
     if (!founding.open()) return "";
     var f = founding.settings;
-    return '<p class="founding-tag">Founding price &middot; ' + founding.remaining() + " of " + f.total + " left in the collection</p>";
+    return '<p class="founding-tag">' + T("Founding price &middot; {left} of {total} left in the collection", { left: founding.remaining(), total: f.total }) + "</p>";
   }
 
   function foundingBox(product) {
@@ -91,20 +101,18 @@
     if (!founding.open()) {
       return (
         '<div class="founding-box is-sold-out">' +
-          '<p class="founding-title">Founding Edition: Sold Out</p>' +
-          "<p>All " + f.total + " numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.</p>" +
+          '<p class="founding-title">' + T("Founding Edition: Sold Out") + "</p>" +
+          "<p>" + T("All {total} numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.", { total: f.total }) + "</p>" +
         "</div>"
       );
     }
     var pct = Math.round(((f.total - founding.remaining()) / f.total) * 100);
     return (
       '<div class="founding-box">' +
-        '<p class="founding-title">Founding Edition</p>' +
-        "<p>The first " + f.total + " Vaurel watches sold, across the whole collection, are numbered 01&ndash;" + f.total +
-          ", each with a numbered certificate and warranty card. Every watch counts as one of the " + f.total + ". Founding price " + price(founding.price(product.price)) +
-          ", up to " + f.perOrder + " per order.</p>" +
-        '<div class="founding-meter" role="img" aria-label="' + founding.remaining() + " of " + f.total + ' founding watches left"><span style="width:' + pct + '%"></span></div>' +
-        '<p class="founding-count"><strong>' + founding.remaining() + " of " + f.total + "</strong> left in the collection</p>" +
+        '<p class="founding-title">' + T("Founding Edition") + "</p>" +
+        "<p>" + T("The first {total} Vaurel watches sold, across the whole collection, are numbered 01&ndash;{total}, each with a numbered certificate and warranty card. Every watch counts as one of the {total}. Founding price {price}, up to {perOrder} per order.", { total: f.total, price: price(founding.price(product.price)), perOrder: f.perOrder }) + "</p>" +
+        '<div class="founding-meter" role="img" aria-label="' + escapeHtml(T("{left} of {total} founding watches left", { left: founding.remaining(), total: f.total })) + '"><span style="width:' + pct + '%"></span></div>' +
+        '<p class="founding-count">' + T("<strong>{left} of {total}</strong> left in the collection", { left: founding.remaining(), total: f.total }) + "</p>" +
       "</div>"
     );
   }
@@ -114,9 +122,9 @@
     var tools = window.VAUREL_REVIEW_TOOLS;
     var s = tools ? tools.summary(product.id) : { count: 0 };
     if (!s.count) {
-      return linked ? '<a href="#reviews" class="rating-line rating-line--empty">Be the first to write a review</a>' : "";
+      return linked ? '<a href="#reviews" class="rating-line rating-line--empty">' + T("Be the first to write a review") + "</a>" : "";
     }
-    var label = "Rated " + s.average + " out of 5, " + s.count + (s.count === 1 ? " review" : " reviews");
+    var label = s.count === 1 ? T("Rated {average} out of 5, 1 review", { average: s.average }) : T("Rated {average} out of 5, {count} reviews", { average: s.average, count: s.count });
     var inner = tools.stars(s.average, linked ? 16 : 13, label) +
       '<span class="rating-count" aria-hidden="true">' + s.average.toFixed(1) + " (" + s.count + ")</span>";
     return linked ? '<a href="#reviews" class="rating-line">' + inner + "</a>" : '<p class="rating-line">' + inner + "</p>";
@@ -138,11 +146,11 @@
             '<img src="' + photo(product, product.angles[0], true) + '"' +
             ' srcset="' + photo(product, product.angles[0], true) + " 560w, " + photo(product, product.angles[0], false) + ' 1122w"' +
             ' sizes="(max-width: 600px) 92vw, (max-width: 960px) 46vw, 380px"' +
-            ' alt="' + escapeHtml(collectionLabel(product)) + " " + name + ' watch" width="560" height="700" loading="lazy">' +
+            ' alt="' + escapeHtml(T("{collection} {name} watch", { collection: collectionLabel(product), name: product.name })) + '" width="560" height="700" loading="lazy">' +
           "</div>" +
         "</a>" +
         '<div class="product-info">' +
-          '<span class="product-tag">' + escapeHtml(collectionLabel(product)) + " &middot; " + escapeHtml(product.type) + "</span>" +
+          '<span class="product-tag">' + escapeHtml(collectionLabel(product)) + " &middot; " + escapeHtml(T(product.type)) + "</span>" +
           "<" + headingTag + ' class="product-name"><a href="' + url + '">' + name + "</a></" + headingTag + ">" +
           ratingLine(product, false) +
           priceHtml(product, "product-price") +
@@ -201,45 +209,46 @@
 
     var name = escapeHtml(product.name);
     var label = collectionLabel(product);
-    document.title = product.name + ", " + label + " | Vaurel";
+    document.title = T("{name}, {collection} | Vaurel", { name: product.name, collection: label });
 
     var slides = product.angles.map(function (angle, i) {
       return (
         '<div class="gallery-slide">' +
-          '<img src="' + photo(product, angle, false) + '" alt="' + escapeHtml(label) + " " + name + ", " + escapeHtml(angleLabel(angle)) + '"' +
+          '<img src="' + photo(product, angle, false) + '" alt="' + escapeHtml(T("{collection} {name}, {view}", { collection: label, name: product.name, view: angleLabel(angle) })) + '"' +
           ' width="1122" height="1402"' + (i === 0 ? ' fetchpriority="high"' : ' loading="lazy"') + ">" +
         "</div>"
       );
     }).join("");
 
     var thumbs = product.angles.length < 2 ? "" :
-      '<div class="gallery-thumbs" role="group" aria-label="Choose a view">' +
+      '<div class="gallery-thumbs" role="group" aria-label="' + escapeHtml(T("Choose a view")) + '">' +
         product.angles.map(function (angle, i) {
           return (
             '<button type="button" class="gallery-thumb' + (i === 0 ? " is-active" : "") + '" data-slide="' + i + '"' +
-            ' aria-label="Show ' + escapeHtml(angleLabel(angle)) + '"' + (i === 0 ? ' aria-current="true"' : "") + ">" +
+            ' aria-label="' + escapeHtml(T("Show {view}", { view: angleLabel(angle) })) + '"' + (i === 0 ? ' aria-current="true"' : "") + ">" +
               '<img src="' + photo(product, angle, true) + '" alt="" width="112" height="140" loading="lazy">' +
             "</button>"
           );
         }).join("") +
       "</div>";
 
-    var details = Object.keys(product.details || {}).map(function (key) {
-      return "<div><dt>" + escapeHtml(key) + "</dt><dd>" + escapeHtml(product.details[key]) + "</dd></div>";
+    var allSpecs = specs(product);
+    var details = Object.keys(allSpecs).map(function (key) {
+      return "<div><dt>" + escapeHtml(T(key)) + "</dt><dd>" + escapeHtml(T(allSpecs[key])) + "</dd></div>";
     }).join("");
 
     var boxItems = IN_THE_BOX.slice();
     if (founding.open()) {
       boxItems.push({
         icon: '<path d="M5 3.5h14v13H5z"/><path d="M8 7.5h8M8 10.5h8M8 13.5h4"/><circle cx="16.5" cy="17.5" r="2.5"/><path d="m15 19.5-.8 2.5 2.3-1 2.3 1-.8-2.5"/>',
-        title: "Numbered Founding Edition certificate",
-        text: "For the first " + founding.settings.total + " watches: your watch&rsquo;s number, 01&ndash;" + founding.settings.total,
+        title: T("Numbered Founding Edition certificate"),
+        text: T("For the first {total} watches: your watch&rsquo;s number, 01&ndash;{total}", { total: founding.settings.total }),
       });
     }
 
     var inTheBox =
       '<section class="in-the-box" aria-labelledby="in-the-box-title">' +
-        '<h2 id="in-the-box-title">What&rsquo;s in the Box</h2>' +
+        '<h2 id="in-the-box-title">' + T("What&rsquo;s in the Box") + "</h2>" +
         "<ul>" +
           boxItems.map(function (item) {
             return (
@@ -251,34 +260,34 @@
       "</section>";
 
     root.innerHTML =
-      '<nav class="breadcrumb" aria-label="Breadcrumb">' +
-        '<a href="collection.html">Collection</a><span aria-hidden="true">/</span>' +
+      '<nav class="breadcrumb" aria-label="' + escapeHtml(T("Breadcrumb")) + '">' +
+        '<a href="collection.html">' + T("Collection") + '</a><span aria-hidden="true">/</span>' +
         '<a href="' + product.collection + '.html">' + label + '</a><span aria-hidden="true">/</span>' +
         '<span aria-current="page">' + name + "</span>" +
       "</nav>" +
       '<div class="product-detail">' +
         '<div class="gallery">' +
-          '<div class="gallery-track" tabindex="0" aria-label="' + name + ' photos">' + slides + "</div>" +
+          '<div class="gallery-track" tabindex="0" aria-label="' + escapeHtml(T("{name} photos", { name: product.name })) + '">' + slides + "</div>" +
           thumbs +
         "</div>" +
         '<div class="product-summary">' +
-          '<span class="eyebrow">' + label + " &middot; " + escapeHtml(product.type) + "</span>" +
+          '<span class="eyebrow">' + label + " &middot; " + escapeHtml(T(product.type)) + "</span>" +
           "<h1>" + name + "</h1>" +
           ratingLine(product, true) +
           priceHtml(product, "product-detail-price") +
           '<p class="currency-note" data-currency-note hidden></p>' +
           foundingBox(product) +
-          '<p class="product-description">' + escapeHtml(product.description || "") + "</p>" +
+          '<p class="product-description">' + escapeHtml(T(product.description || "")) + "</p>" +
           preorderButton(product, "product-detail-btn") +
           wishButton(product.id, "wish-btn--wide btn", true) +
           '<ul class="product-perks">' +
-            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><a href="warranty.html#shipping">Free worldwide shipping</a></li>' +
-            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3.2 5 6v5.5c0 4.3 2.9 7.9 7 9.3 4.1-1.4 7-5 7-9.3V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg><a href="warranty.html#warranty">2-year warranty</a></li>' +
-            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5 4 9l4 4"/></svg><a href="returns.html">14-day returns</a></li>' +
-            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zm0 0c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg><span>Complimentary gift wrapping</span></li>' +
+            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><a href="warranty.html#shipping">' + T("Free worldwide shipping") + "</a></li>" +
+            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3.2 5 6v5.5c0 4.3 2.9 7.9 7 9.3 4.1-1.4 7-5 7-9.3V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg><a href="warranty.html#warranty">' + T("2-year warranty") + "</a></li>" +
+            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M4 9h11a5 5 0 0 1 0 10H9"/><path d="M8 5 4 9l4 4"/></svg><a href="returns.html">' + T("14-day returns") + "</a></li>" +
+            '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zm0 0c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg><span>' + T("Complimentary gift wrapping") + "</span></li>" +
           '</ul>' +
-          '<p class="bag-note" data-shopify-html="Pre-order: pay securely at checkout to reserve your watch. We&amp;rsquo;ll email your estimated ship date, and you can cancel any time before it ships for a full refund.">Pre-order: no payment is taken today. We will confirm availability and payment with you by email.</p>' +
-          '<p class="product-faq-link">Questions about sizing, water resistance or delivery? <a href="faq.html">Read our FAQ</a></p>' +
+          '<p class="bag-note" data-shopify-html="' + escapeHtml(T("Pre-order: pay securely at checkout to reserve your watch. We&rsquo;ll email your estimated ship date, and you can cancel any time before it ships for a full refund.")) + '">' + T("Pre-order: no payment is taken today. We will confirm availability and payment with you by email.") + "</p>" +
+          '<p class="product-faq-link">' + T("Questions about sizing, water resistance or delivery? <a href=\"faq.html\">Read our FAQ</a>") + "</p>" +
           (details ? '<dl class="spec-list">' + details + "</dl>" : "") +
           inTheBox +
         "</div>" +
@@ -362,6 +371,7 @@
   fillGrids(current);
   setUpStickyBar(current);
   window.VAUREL_SHOP = {
+    specs: specs,
     refresh: function () { fillGrids(current); },
     wishlistWatches: wishlistWatches,
     sharedIds: sharedIds,

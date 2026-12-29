@@ -1573,9 +1573,9 @@ a.rating-line:hover { color: var(--gold); }
 .referral-note { margin: -0.25rem 0 0.75rem; }
 
 /* ---------- Currency menu (js/currency.js), in the footer ---------- */
-.currency-select { display: inline-flex; align-items: center; gap: 0.6rem; cursor: pointer; }
+.currency-select, .language-select { display: inline-flex; align-items: center; gap: 0.6rem; cursor: pointer; }
 .currency-select-label { font-size: 0.7rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--grey); }
-.currency-select select {
+.currency-select select, .language-select select {
   appearance: none;
   -webkit-appearance: none;
   background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23edbea3' stroke-width='1.2'/%3E%3C/svg%3E") no-repeat right 0.5rem center / 9px 6px;
@@ -1589,8 +1589,8 @@ a.rating-line:hover { color: var(--gold); }
   cursor: pointer;
   transition: border-color 0.3s ease, color 0.3s ease;
 }
-.currency-select select:hover, .currency-select select:focus-visible { border-color: var(--gold); color: var(--gold); outline: none; }
-.currency-select option { background: var(--black-soft); color: var(--white); }
+.currency-select select:hover, .currency-select select:focus-visible, .language-select select:hover, .language-select select:focus-visible { border-color: var(--gold); color: var(--gold); outline: none; }
+.currency-select option, .language-select option { background: var(--black-soft); color: var(--white); }
 .footer-bottom { align-items: center; }
 .currency-note { font-size: 0.75rem; line-height: 1.6; color: var(--grey); margin: 0 0 1rem; }
 .product-summary .currency-note { margin: -0.75rem 0 1.25rem; }
@@ -2322,3 +2322,33 @@ body.welcome-open { overflow: hidden; }
 .faq > h2:last-of-type { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--black-line); }
 .product-faq-link { font-size: 0.85rem; color: var(--grey); margin: 0.75rem 0 1.5rem; }
 .product-faq-link a { color: var(--gold); }
+
+/* ---------- Arabic (right to left): ar/ pages, built by tools/i18n.py ----------
+   The layout mirrors automatically with dir="rtl". These rules fix the parts that
+   don't: fonts, letter spacing (it breaks joined Arabic letters), italics, and a few
+   positioned pieces. Latin text (VAUREL, model names, prices) keeps the Latin fonts. */
+html[lang="ar"] {
+  --font-display: "Cormorant Garamond", "Noto Naskh Arabic", Georgia, serif;
+  --font-body: "Montserrat", "Tajawal", "Helvetica Neue", Arial, sans-serif;
+}
+html[lang="ar"] body :not(.logo):not(.logo *) { letter-spacing: 0 !important; }
+html[lang="ar"] em, html[lang="ar"] i, html[lang="ar"] cite { font-style: normal; }
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { line-height: 1.35; }
+html[lang="ar"] .eyebrow, html[lang="ar"] .nav-list a { font-size: 0.85rem; }
+[dir="rtl"] .faq-table th, [dir="rtl"] .faq-table td { text-align: right; }
+[dir="rtl"] .currency-select select, [dir="rtl"] .language-select select {
+  background-position: left 0.5rem center; padding: 0.5rem 0.7rem 0.5rem 1.6rem;
+}
+[dir="rtl"] .lb-close { right: auto; left: 1rem; }
+/* Home hero on computers: the photo stays on the right (its warm glow comes from its left edge),
+   so the Arabic wording sits in the dark space on the left, aligned right like the rest of the page */
+@media (min-width: 821px) and (hover: hover), (min-width: 821px) and (orientation: landscape) {
+  [dir="rtl"] .hero-grid { direction: ltr; }
+  [dir="rtl"] .hero-content { direction: rtl; }
+}
+/* The moving banner keeps scrolling the same way in every language */
+[dir="rtl"] .marquee-track { direction: ltr; }
+[dir="rtl"] .marquee-track > * { direction: rtl; }
+[dir="rtl"] .money, [dir="rtl"] [data-usd] { direction: ltr; unicode-bidi: isolate; }
+/* Photo galleries swipe left to right in every language (their scrolling code counts from the left) */
+[dir="rtl"] .gallery-track, [dir="rtl"] .gallery-thumbs, [dir="rtl"] .lb-thumbs { direction: ltr; }

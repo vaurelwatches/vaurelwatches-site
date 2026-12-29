@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!-- Built by tools/i18n.py from ../wishlist.html and i18n/fr.json. Don't edit this file: edit the English page or the translation, then run  python3 tools/i18n.py build  -->
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ma liste d’envies | Vaurel</title>
+  <meta name="description" content="Vos montres Vaurel enregistrées. Partagez votre liste d’envies avec une personne qui prépare un cadeau.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=57">
+  <script src="../js/lang/fr.js?v=57"></script>
+  <script src="../js/i18n.js?v=57"></script>
+  <!-- languages (tools/i18n.py) -->
+  <link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/wishlist.html">
+  <link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/wishlist.html">
+  <link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/wishlist.html">
+  <link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/wishlist.html">
+  <link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/wishlist.html">
+  <!-- /languages -->
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">VAUREL</a>
+      <div class="header-actions">
+        <nav aria-label="Principal">
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+          <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+          <ul class="nav-list">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="men.html">Homme</a></li>
+            <li><a href="women.html">Femme</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="checkout.html" class="cart-toggle" aria-label="Panier">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Montres enregistrées</span>
+        <h1 id="wishlist-title">Ma liste d’envies</h1>
+        <p id="wishlist-intro">Les montres que vous avez enregistrées. Partagez votre liste d’envies avec une personne qui prépare peut-être un cadeau.</p>
+      </div>
+    </section>
+
+    <section class="section" data-collection-section>
+      <div class="container">
+        <div class="wishlist-actions" id="wishlist-mine" hidden>
+          <p>Partager votre liste d’envies</p>
+          <div class="refer-actions">
+            <button type="button" class="btn btn--solid" data-copy-wishlist>Copier le lien</button>
+            <button type="button" class="btn" data-share-wishlist hidden>Partager</button>
+            <a class="btn" data-email-wishlist href="#">L’envoyer par e-mail</a>
+          </div>
+        </div>
+        <div class="wishlist-actions" id="wishlist-shared" hidden>
+          <button type="button" class="btn" data-save-all>Enregistrer dans ma liste d’envies</button>
+        </div>
+        <noscript><p class="center">Veuillez activer JavaScript pour voir votre liste d’envies.</p></noscript>
+        <div class="grid" data-product-grid="wishlist" data-heading="h2"></div>
+        <div class="wishlist-empty center" data-collection-empty hidden>
+          <p>Votre liste d’envies est vide. Touchez le cœur sur une montre pour l’enregistrer ici.</p>
+          <a href="collection.html" class="btn btn--solid">Découvrir la collection</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VAUREL</a>
+          <p>Des montres automatiques au V ouvert signature. Le temps, sous une forme plus noble.</p>
+          <p class="signup-label">Actualités du lancement</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Adresse e-mail</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Votre adresse e-mail" required>
+            <button type="submit" class="btn btn--solid">Me prévenir</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h4>Explorer</h4>
+          <ul>
+            <li><a href="men.html">Homme</a></li>
+            <li><a href="women.html">Femme</a></li>
+            <li><a href="collection.html">Toute la collection</a></li>
+            <li><a href="gift-guide.html">Guide des cadeaux</a></li>
+            <li><a href="finder.html">Trouver ma montre</a></li>
+            <li><a href="refer.html">Parrainer un proche</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Service client</h4>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="warranty.html">Garantie et livraison</a></li>
+            <li><a href="care.html">Entretien et service</a></li>
+            <li><a href="returns.html">Retours et échanges</a></li>
+            <li><a href="register.html">Enregistrer votre montre</a></li>
+            <li><a href="privacy.html">Politique de confidentialité</a></li>
+            <li><a href="terms.html">Conditions générales</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:vaurelwatches@gmail.com" class="icon-link"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg><span>vaurelwatches@gmail.com</span></a></li>
+            <li><a href="https://www.instagram.com/vaurelofficial/" target="_blank" rel="noopener" class="icon-link" aria-label="Vaurel sur Instagram, @vaurelofficial (s’ouvre dans un nouvel onglet)"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" class="icon-fill"/></svg><span>@vaurelofficial</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Vaurel. Tous droits réservés.</span>
+        <span>Façonnée avec précision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/products.js?v=57" defer></script>
+  <script src="../js/currency.js?v=57" defer></script>
+  <script src="../js/founding.js?v=57" defer></script>
+  <script src="../js/reviews.js?v=57" defer></script>
+  <script src="../js/wishlist.js?v=57" defer></script>
+  <script src="../js/shop.js?v=57" defer></script>
+  <script src="../js/shopify.js?v=57" defer></script>
+  <script src="../js/referral.js?v=57" defer></script>
+  <script src="../js/cart.js?v=57" defer></script>
+  <script src="../js/recent.js?v=57" defer></script>
+  <script src="../js/welcome.js?v=57" defer></script>
+  <script src="../js/signup.js?v=57" defer></script>
+  <script src="../js/wishlist-page.js?v=57" defer></script>
+</body>
+</html>

@@ -37,21 +37,21 @@
   box.innerHTML =
     '<div class="welcome-backdrop" data-welcome-close></div>' +
     '<div class="welcome-panel">' +
-      '<button type="button" class="welcome-close" data-welcome-close aria-label="Close">' +
+      '<button type="button" class="welcome-close" data-welcome-close aria-label="' + T("Close") + '">' +
         '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>' +
-      '<div class="welcome-media" aria-hidden="true"><img src="images/watches/womens-blush-ivory/wrist-sm.jpg" alt="" width="560" height="700" loading="lazy"></div>' +
+      '<div class="welcome-media" aria-hidden="true"><img src="' + window.VAUREL_ASSET("images/watches/womens-blush-ivory/wrist-sm.jpg") + '" alt="" width="560" height="700" loading="lazy"></div>' +
       '<div class="welcome-text">' +
-        '<span class="eyebrow">Launch News</span>' +
-        '<h2 id="welcome-title">Be the First to Know</h2>' +
-        "<p>New watches, Founding Edition updates and launch dates, straight to your inbox. Nothing else.</p>" +
+        '<span class="eyebrow">' + T("Launch News") + "</span>" +
+        '<h2 id="welcome-title">' + T("Be the First to Know") + "</h2>" +
+        "<p>" + T("New watches, Founding Edition updates and launch dates, straight to your inbox. Nothing else.") + "</p>" +
         '<form class="signup-form welcome-form" data-signup novalidate>' +
-          '<label class="visually-hidden" for="signup-welcome">Email address</label>' +
-          '<input type="email" id="signup-welcome" name="email" autocomplete="email" placeholder="Your email address" required>' +
-          '<button type="submit" class="btn btn--solid">Notify Me</button>' +
+          '<label class="visually-hidden" for="signup-welcome">' + T("Email address") + "</label>" +
+          '<input type="email" id="signup-welcome" name="email" autocomplete="email" placeholder="' + T("Your email address") + '" required>' +
+          '<button type="submit" class="btn btn--solid">' + T("Notify Me") + "</button>" +
           '<p class="signup-message" role="status" aria-live="polite"></p>' +
         "</form>" +
-        '<p class="welcome-note">Unsubscribe at any time. See our <a href="privacy.html">Privacy Policy</a>.</p>' +
-        '<button type="button" class="welcome-later" data-welcome-close>No thanks</button>' +
+        '<p class="welcome-note">' + T("Unsubscribe at any time. See our <a href=\"privacy.html\">Privacy Policy</a>.") + "</p>" +
+        '<button type="button" class="welcome-later" data-welcome-close>' + T("No thanks") + "</button>" +
       "</div>" +
     "</div>";
   document.body.appendChild(box);

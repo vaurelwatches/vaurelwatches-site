@@ -50,7 +50,7 @@
     var bar = document.createElement("div");
     bar.className = "referral-banner";
     bar.setAttribute("role", "status");
-    bar.innerHTML = '<p></p><button type="button" aria-label="Close">&times;</button>';
+    bar.innerHTML = '<p></p><button type="button" aria-label="' + T("Close") + '">&times;</button>';
     // "$75" follows the visitor's currency
     var p = bar.querySelector("p");
     text.split("$75").forEach(function (part, i) {
@@ -66,16 +66,16 @@
     document.body.appendChild(bar);
   }
 
-  var text = " $75 off your first Vaurel watch is saved, and will be applied at checkout with code " + code + ".";
+  var text = " " + T("$75 off your first Vaurel watch is saved, and will be applied at checkout with code {code}.", { code: code });
   if (!endpoint) {
-    banner("You’ve been referred!" + text);
+    banner(T("You’ve been referred!") + text);
     return;
   }
   fetch(endpoint + "/referral?code=" + encodeURIComponent(code))
     .then(function (r) { return r.json(); })
     .then(function (d) {
-      if (d.valid) banner(d.firstName + " has sent you $75 off." + text);
+      if (d.valid) banner(T("{name} has sent you $75 off.", { name: d.firstName }) + text);
       else forget();
     })
-    .catch(function () { banner("You’ve been referred!" + text); });
+    .catch(function () { banner(T("You’ve been referred!") + text); });
 })();

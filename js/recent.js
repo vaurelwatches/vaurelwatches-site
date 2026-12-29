@@ -55,7 +55,7 @@
     var ids = read().filter(function (id) { return inBag.indexOf(id) === -1; }).slice(0, 4);
     strip.hidden = !ids.length;
     strip.innerHTML = ids.length
-      ? '<p class="bag-recent-title">Recently viewed</p><ul>' + ids.map(function (id) {
+      ? '<p class="bag-recent-title">' + T("Recently viewed") + "</p><ul>" + ids.map(function (id) {
           var p = shop.find(id);
           return (
             '<li><a href="' + shop.url(p) + '">' +
