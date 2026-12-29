@@ -262,13 +262,13 @@
       var credit = creditInput && creditInput.value.trim();
       var fb = foundingOff();
       document.querySelectorAll("[data-referral-line]").forEach(function (el) { el.hidden = !ref; el.classList.toggle("is-not-applied", !!fb.off); });
-      document.querySelectorAll("[data-referral-value]").forEach(function (el) { if (fb.off) el.textContent = "Not combinable"; else setPrice(el, 100, true); });
+      document.querySelectorAll("[data-referral-value]").forEach(function (el) { if (fb.off) el.textContent = "Not combinable"; else setPrice(el, 75, true); });
       document.querySelectorAll("[data-referral-note]").forEach(function (el) { el.hidden = !(ref && fb.off); });
       document.querySelectorAll("[data-referral-code]").forEach(function (el) { el.textContent = ref || ""; });
       document.querySelectorAll("[data-credit-line]").forEach(function (el) { el.hidden = !credit; });
       document.querySelectorAll("[data-estimate-line]").forEach(function (el) { el.hidden = !ref && !fb.off; });
       document.querySelectorAll("[data-estimate]").forEach(function (el) {
-        setPrice(el, Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0))));
+        setPrice(el, Math.max(0, subtotal() - (fb.off || (ref ? 75 : 0))));
       });
     }
     if (referralInput) {
@@ -351,12 +351,12 @@
       var fb = foundingOff();
       var extra = [];
       if (fb.off) extra.push("FOUNDING EDITION: " + fb.watches + (fb.watches === 1 ? " watch" : " watches") + " at the founding price (\u2212" + money.format(fb.off) + "). Assign founding number(s) and update js/founding.js.");
-      if (ref) extra.push("Referral code: " + ref + (fb.off ? " (not applied: not combinable with the founding price)" : " ($100 off the first watch, if confirmed)"));
+      if (ref) extra.push("Referral code: " + ref + (fb.off ? " (not applied: not combinable with the founding price)" : " ($75 off the first watch, if confirmed)"));
       if (credit) extra.push("Store credit code(s): " + credit);
-      if (fb.off || ref) extra.push("Estimated total: " + money.format(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0)))));
+      if (fb.off || ref) extra.push("Estimated total: " + money.format(Math.max(0, subtotal() - (fb.off || (ref ? 75 : 0)))));
       var shownIn = window.VAUREL_PRICE && window.VAUREL_PRICE.currency();
       if (shownIn && shownIn !== "USD") {
-        extra.push("Customer saw prices in " + shownIn + " (about " + window.VAUREL_PRICE.local(Math.max(0, subtotal() - (fb.off || (ref ? 100 : 0)))) + "). Charge in US dollars.");
+        extra.push("Customer saw prices in " + shownIn + " (about " + window.VAUREL_PRICE.local(Math.max(0, subtotal() - (fb.off || (ref ? 75 : 0)))) + "). Charge in US dollars.");
       }
       if (extra.length) {
         var afterSubtotal = body.findIndex(function (line) { return line.indexOf("Subtotal:") === 0; }) + 1;

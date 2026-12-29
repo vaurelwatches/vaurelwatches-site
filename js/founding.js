@@ -1,7 +1,7 @@
 /* ==========================================================================
    Vaurel — Founding Edition launch offer
    The first 50 Vaurel watches sold on the website, across the whole collection:
-   $200 off every watch (men's $1,295, women's $1,195), numbered 01–50. It is ONE shared count for all
+   $150 off every watch (men's $845, women's $795), numbered 01–50. It is ONE shared count for all
    models: every single watch sold counts as 1 (an order of 2 watches uses 2).
 
    AFTER EACH CONFIRMED FOUNDING ORDER: raise `sold` by the number of founding
@@ -14,7 +14,7 @@ window.VAUREL_FOUNDING = {
   active: true,     // false hides the offer everywhere
   total: 50,        // founding watches in total, all models together
   sold: 0,          // founding watches sold so far, all models: UPDATE THIS
-  discount: 200,    // dollars off the regular price
+  discount: 150,    // dollars off the regular price
   perOrder: 2,      // most founding watches in one order
 };
 
@@ -43,7 +43,7 @@ window.VAUREL_FOUNDING_TOOLS = (function () {
   var money = { format: function (usd) {
     return window.VAUREL_PRICE ? window.VAUREL_PRICE.html(usd) : "$" + Number(usd).toLocaleString("en-US");
   } };
-  // Founding prices for each collection, e.g. "$1,295 for men's and $1,195 for women's"
+  // Founding prices for each collection, e.g. "$845 for men's and $795 for women's"
   function priceFor(collection) {
     var p = (window.VAUREL_PRODUCTS || []).filter(function (x) { return x.collection === collection; })[0];
     return p ? p.price : null;

@@ -71,7 +71,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=54` and `js/...js?v=54`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=55`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=55` and `js/...js?v=55`. After changing the CSS or JavaScript files, raise that number in every `.html` file (e.g. to `?v=56`). Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -100,8 +100,8 @@ This website keeps its own pages, bag and checkout page. Shopify is used only fo
 2. Add each watch as a product. The product **handle** (the end of its address) must match the watch's id in `js/products.js`, such as `mens-emerald-green`. Set its price in US dollars.
 3. Install the **Headless** channel (Settings → Apps and sales channels). Create a storefront and copy its **public Storefront API access token**. This token is meant for websites and is safe to publish.
 4. Discounts (Discounts → Create discount → Amount off products):
-   - **Founding Edition:** code `FOUNDING`, $200 off each eligible watch. The site adds it automatically while the Founding Edition is open (`js/founding.js`). Shopify can't limit the founding price to 2 watches per order or count 50 watches. Keep the 2-per-order rule in mind when checking orders, keep updating `sold`, and turn the code off at 50.
-   - **Referral codes:** create each friend's code, e.g. `MAYA-7Q2K`, as a discount code for $100 off, eligible to customers with no previous orders, one use per customer.
+   - **Founding Edition:** code `FOUNDING`, $150 off each eligible watch. The site adds it automatically while the Founding Edition is open (`js/founding.js`). Shopify can't limit the founding price to 2 watches per order or count 50 watches. Keep the 2-per-order rule in mind when checking orders, keep updating `sold`, and turn the code off at 50.
+   - **Referral codes:** create each friend's code, e.g. `MAYA-7Q2K`, as a discount code for $75 off, eligible to customers with no previous orders, one use per customer.
    - **Store credit:** issue it as Shopify **gift cards**. Customers enter them on Shopify's checkout.
 5. Settings → Markets: turn on local currencies, so customers can pay in their own currency while you are paid in US dollars.
 6. Settings → Checkout: add the Vaurel logo and set black and rose gold colours.
@@ -130,7 +130,7 @@ Because orders are charged in US dollars, other currencies show as approximate (
 
 ## Founding Edition (first 50 watches)
 
-The first 50 watches sold on the website, counted together across all models (every single watch counts as 1), are $200 off: men's $1,295 instead of $1,495, women's $1,195 instead of $1,395 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
+The first 50 watches sold on the website, counted together across all models (every single watch counts as 1), are $150 off: men's $845 instead of $995, women's $795 instead of $945 (up to 2 per order), numbered 01–50 with a numbered certificate and warranty card. The settings are at the top of `js/founding.js`. The founding price shows on the watch cards, watch pages, bag and checkout, with a "38 of 50 left" count on the Home page and shop pages.
 
 **After each founding order you confirm:**
 1. Give each founding watch the next number (01, 02, …) and note it in your order sheet, with the watch's serial number.
@@ -139,7 +139,7 @@ The first 50 watches sold on the website, counted together across all models (ev
 
 When `sold` reaches 50, the site switches to "Founding Edition: Sold Out" by itself. Set `active: false` to remove the offer completely. Pre-order emails for founding watches start with **FOUNDING EDITION**. A referral code on the same order is marked "not applied", because the offers can't be combined.
 
-## Refer a Friend (Give $100, Get $100)
+## Refer a Friend (Give $75, Get $75)
 
 **How it works.** Owners get a personal code such as `MAYA-7Q2K` on `refer.html`, using the serial number and registration code from their warranty card. Their link (`collection.html?ref=MAYA-7Q2K`) is remembered in the friend's browser for 60 days and fills in the **Referral code** at checkout. The pre-order email then shows the referral code and any **store credit code**.
 
@@ -150,24 +150,24 @@ When `sold` reaches 50, the site switches to "Founding Edition: Sold Out" by its
 
 Once the server is connected, this all happens automatically, and the codes are stored in Cloudflare (`ref:` entries).
 
-**When an order arrives with a referral code**, before taking $100 off the friend's first watch, check:
+**When an order arrives with a referral code**, before taking $75 off the friend's first watch, check:
 - the code is real (it's in your sheet, or in Cloudflare);
 - the customer has never ordered before;
 - the customer is not the code's owner: their name, email, shipping address and payment card are all different.
 
-**After checkout.** Pressing "I have sent it" on the checkout page shows a Thank You screen with a "Give $100, Get $100" card linking to `refer.html`. When you reply to confirm a pre-order, add the referral offer to your email, for example:
+**After checkout.** Pressing "I have sent it" on the checkout page shows a Thank You screen with a "Give $75, Get $75" card linking to `refer.html`. When you reply to confirm a pre-order, add the referral offer to your email, for example:
 
 > Thank you for your Vaurel pre-order. Your [watch] is confirmed, and we'll email your estimated delivery date soon.
-> Love your Vaurel? Give $100, get $100: when it arrives, use the serial number and registration code on your warranty card at https://vaurelwatches.github.io/vaurelwatches-site/refer.html to get your personal code. Your friends get $100 off their first watch, and you get $100 in store credit for each friend who keeps theirs.
+> Love your Vaurel? Give $75, get $75: when it arrives, use the serial number and registration code on your warranty card at https://vaurelwatches.github.io/vaurelwatches-site/refer.html to get your personal code. Your friends get $75 off their first watch, and you get $75 in store credit for each friend who keeps theirs.
 
 Once Shopify is on, customers finish on Shopify's own thank-you page. Add the offer to Shopify's order confirmation email by pasting `shopify/order-confirmation-referral.html` into Settings → Notifications → Order confirmation (the instructions are at the top of that file).
 
-**Sending the referrer their $100**, once the friend's watch is delivered and **14 days have passed with no return**:
+**Sending the referrer their $75**, once the friend's watch is delivered and **14 days have passed with no return**:
 1. Make a credit code: `node registration-server/tools/referral-code.mjs CREDIT` gives one like `CREDIT-7Q2K`.
-2. Note it in your sheet: credit code, amount ($100), referrer, friend's order, date sent, expiry (12 months), used on (order).
+2. Note it in your sheet: credit code, amount ($75), referrer, friend's order, date sent, expiry (12 months), used on (order).
 3. Email it to the referrer. When a customer enters a credit code at checkout, check it in your sheet, take it off their payment, and mark it used.
 
-Once Stripe is connected, the $100 discounts and credit codes can be set up as Stripe promotion codes.
+Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
 
 ## Contact form
 
