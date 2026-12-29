@@ -72,6 +72,12 @@
   ]
  },
  {
+  "text": "1 review",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "1 star",
   "where": [
    "js/product-reviews.js",
@@ -836,12 +842,6 @@
   "text": "Be the first to share your experience with the {name}.",
   "where": [
    "js/product-reviews.js"
-  ]
- },
- {
-  "text": "Be the first to write a review",
-  "where": [
-   "js/shop.js"
   ]
  },
  {
@@ -3970,6 +3970,7 @@
  {
   "text": "Reviews",
   "where": [
+   "js/shop.js",
    "privacy.html",
    "product.html"
   ]
@@ -5833,6 +5834,12 @@
   ]
  },
  {
+  "text": "Write a review",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "Write to us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> or visit our <a href=\"contact.html\">contact page</a>.",
   "where": [
    "returns.html",
@@ -6353,6 +6360,12 @@
   "text": "{n} questions match “{q}”.",
   "where": [
    "js/faq.js"
+  ]
+ },
+ {
+  "text": "{n} reviews",
+  "where": [
+   "js/shop.js"
   ]
  },
  {

@@ -121,13 +121,20 @@
   function ratingLine(product, linked) {
     var tools = window.VAUREL_REVIEW_TOOLS;
     var s = tools ? tools.summary(product.id) : { count: 0 };
-    if (!s.count) {
-      return linked ? '<a href="#reviews" class="rating-line rating-line--empty">' + T("Be the first to write a review") + "</a>" : "";
+    // On the watch page: the rating (once there are reviews) and "Write a review", which opens the form below
+    if (linked) {
+      var pen = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M4 20h4l10-10-4-4L4 16z M13.5 6.5l4 4" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>';
+      var summary = s.count
+        ? '<a href="#reviews" class="rating-count">' + tools.stars(s.average, 14, s.count === 1 ? T("Rated {average} out of 5, 1 review", { average: s.average }) : T("Rated {average} out of 5, {count} reviews", { average: s.average, count: s.count })) +
+          ' <span aria-hidden="true">' + (s.count === 1 ? T("1 review") : T("{n} reviews", { n: s.count })) + "</span></a>"
+        : '<a href="#reviews" class="rating-count">' + T("Reviews") + "</a>";
+      return '<p class="rating-line rating-line--write">' + summary + '<a href="#reviews" class="rating-write" data-write-review>' + pen + T("Write a review") + "</a></p>";
     }
+    // On watch cards: the stars, only once a watch has reviews
+    if (!s.count) return "";
     var label = s.count === 1 ? T("Rated {average} out of 5, 1 review", { average: s.average }) : T("Rated {average} out of 5, {count} reviews", { average: s.average, count: s.count });
-    var inner = tools.stars(s.average, linked ? 16 : 13, label) +
-      '<span class="rating-count" aria-hidden="true">' + s.average.toFixed(1) + " (" + s.count + ")</span>";
-    return linked ? '<a href="#reviews" class="rating-line">' + inner + "</a>" : '<p class="rating-line">' + inner + "</p>";
+    return '<p class="rating-line">' + tools.stars(s.average, 13, label) +
+      '<span class="rating-count" aria-hidden="true">' + s.average.toFixed(1) + " (" + s.count + ")</span></p>";
   }
 
   /* ---------- Colour swatches and His & Hers (watch page) ---------- */
