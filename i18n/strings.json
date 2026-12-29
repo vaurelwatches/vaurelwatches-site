@@ -31,9 +31,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -42,6 +44,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -317,6 +320,12 @@
   ]
  },
  {
+  "text": "<strong>If the last numbers go</strong> before your order is confirmed, we&rsquo;ll tell you before you pay, and you can buy at the regular price or cancel.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "<strong>Keyboard:</strong> everything can be used with a keyboard alone, with a visible outline on the item in focus, and a &ldquo;Skip to content&rdquo; link at the top of every page.",
   "where": [
    "accessibility.html"
@@ -359,9 +368,33 @@
   ]
  },
  {
+  "text": "<strong>Numbers are given in order,</strong> as founding orders are confirmed. You can&rsquo;t choose your number.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
+  "text": "<strong>One offer per order:</strong> the founding price can&rsquo;t be combined with a referral code.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "<strong>One offer per order:</strong> the founding price cannot be combined with a referral code.",
   "where": [
    "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>One shared fifty:</strong> men&rsquo;s and women&rsquo;s watches together. Every watch counts as one of the fifty, so an order of two watches receives two numbers.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
+  "text": "<strong>Returns work as usual.</strong> A returned founding number is never given out again.",
+  "where": [
+   "founding.html"
   ]
  },
  {
@@ -404,6 +437,12 @@
   "text": "<strong>Temperature:</strong> avoid extreme heat or cold, such as leaving it in a hot car or on a sunny windowsill.",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "<strong>Up to two per order,</strong> so more people can be part of the beginning.",
+  "where": [
+   "founding.html"
   ]
  },
  {
@@ -469,6 +508,7 @@
  {
   "text": "<strong>{left}</strong> founding numbers remaining",
   "where": [
+   "js/founding-page.js",
    "js/founding.js",
    "js/shop.js"
   ]
@@ -510,9 +550,27 @@
   ]
  },
  {
+  "text": "A bold fit: the case reaches the edges of your wrist.",
+  "where": [
+   "js/size-guide.js"
+  ]
+ },
+ {
   "text": "A bright silver dial in polished stainless steel on black genuine leather, crisp and understated.",
   "where": [
    "js/products.js"
+  ]
+ },
+ {
+  "text": "A certificate with your watch&rsquo;s number, recording it as one of the first fifty Vaurel watches.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
+  "text": "A comfortable fit, sitting neatly on top of the wrist.",
+  "where": [
+   "js/size-guide.js"
   ]
  },
  {
@@ -600,9 +658,27 @@
   ]
  },
  {
+  "text": "A numbered certificate",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
+  "text": "A numbered warranty card",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "A rectangular case inspired by classic dress watches, in polished stainless steel or a warm rose gold tone, on genuine leather.",
   "where": [
    "index.html"
+  ]
+ },
+ {
+  "text": "A refined, classic fit, with room to spare.",
+  "where": [
+   "js/size-guide.js"
   ]
  },
  {
@@ -630,6 +706,12 @@
   ]
  },
  {
+  "text": "A special price, reserved for the first fifty.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "A window cut into every dial reveals the movement turning inside, the signature of every Vaurel.",
   "where": [
    "index.html"
@@ -649,9 +731,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -660,6 +744,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -679,6 +764,13 @@
   ]
  },
  {
+  "text": "About the Founding 50",
+  "where": [
+   "js/founding.js",
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "About | Vaurel",
   "where": [
    "about.html"
@@ -692,9 +784,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -703,6 +797,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -758,6 +853,12 @@
   ]
  },
  {
+  "text": "All Fifty Have Found Their Owners",
+  "where": [
+   "js/founding-page.js"
+  ]
+ },
+ {
   "text": "All {total} numbered Founding Edition watches have found their owners. Thank you for being part of the beginning.",
   "where": [
    "js/founding.js",
@@ -780,6 +881,13 @@
   "text": "Amounts in {currency} ({code}) are approximate. Secure checkout shows the exact amount in your currency.",
   "where": [
    "js/currency.js"
+  ]
+ },
+ {
+  "text": "Anatomy of a Vaurel",
+  "where": [
+   "about.html",
+   "js/shop.js"
   ]
  },
  {
@@ -868,9 +976,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -879,6 +989,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -889,6 +1000,12 @@
   "text": "Avoid",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "Bank card",
+  "where": [
+   "js/size-guide.js"
   ]
  },
  {
@@ -989,6 +1106,12 @@
   ]
  },
  {
+  "text": "Both watches at true size on a wrist of your size, seen from above.",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "Breadcrumb",
   "where": [
    "js/shop.js"
@@ -1037,6 +1160,12 @@
   ]
  },
  {
+  "text": "Card outline size",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "Care &amp; Servicing",
   "where": [
    "faq.html"
@@ -1057,7 +1186,8 @@
  {
   "text": "Case height",
   "where": [
-   "faq.html"
+   "faq.html",
+   "js/size-guide.js"
   ]
  },
  {
@@ -1069,7 +1199,8 @@
  {
   "text": "Case width",
   "where": [
-   "faq.html"
+   "faq.html",
+   "js/size-guide.js"
   ]
  },
  {
@@ -1158,9 +1289,27 @@
   ]
  },
  {
+  "text": "Choose a watch",
+  "where": [
+   "js/compare.js"
+  ]
+ },
+ {
+  "text": "Choose a watch above to start comparing.",
+  "where": [
+   "js/compare.js"
+  ]
+ },
+ {
   "text": "Choose to keep the price out of the parcel.",
   "where": [
    "gift-guide.html"
+  ]
+ },
+ {
+  "text": "Choose up to three Vaurel watches and see them side by side.",
+  "where": [
+   "compare.html"
   ]
  },
  {
@@ -1210,6 +1359,7 @@
  {
   "text": "Collection",
   "where": [
+   "js/compare.js",
    "js/shop.js"
   ]
  },
@@ -1230,6 +1380,64 @@
   "where": [
    "collection.html",
    "men.html"
+  ]
+ },
+ {
+  "text": "Compare",
+  "where": [
+   "compare.html"
+  ]
+ },
+ {
+  "text": "Compare Vaurel watches side by side: case, dial, strap, size, movement and price.",
+  "where": [
+   "compare.html"
+  ]
+ },
+ {
+  "text": "Compare Watches",
+  "where": [
+   "about.html",
+   "accessibility.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "compare.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "founding.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "size-guide.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Compare Watches | Vaurel",
+  "where": [
+   "compare.html"
+  ]
+ },
+ {
+  "text": "Compare watches",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
+  "text": "Comparison table",
+  "where": [
+   "compare.html"
   ]
  },
  {
@@ -1271,9 +1479,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -1282,6 +1492,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -1384,9 +1595,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -1395,6 +1608,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -1421,9 +1635,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -1432,6 +1648,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -1447,6 +1664,12 @@
  },
  {
   "text": "Cut into every Vaurel dial, the V opens a window onto the automatic movement, so the heart of the watch is always in view. Around it, everything stays restrained: a clean rectangular case, slim baton markers, and the V returning on the crown and the clasp.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Cut into the dial, it frames the automatic movement, so you can watch the balance wheel beating.",
   "where": [
    "about.html"
   ]
@@ -1579,6 +1802,12 @@
   ]
  },
  {
+  "text": "Each founding watch is numbered from 01 to 50, in the order founding orders are confirmed.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "Each watch can be registered once, so your registration also protects you from copies.",
   "where": [
    "register.html"
@@ -1644,9 +1873,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "js/welcome.js",
@@ -1656,6 +1887,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -1822,9 +2054,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -1833,6 +2067,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -1868,9 +2103,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -1879,6 +2116,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -1907,6 +2145,12 @@
   "text": "Featured",
   "where": [
    "index.html"
+  ]
+ },
+ {
+  "text": "Fifty Numbers",
+  "where": [
+   "founding.html"
   ]
  },
  {
@@ -2040,6 +2284,12 @@
   ]
  },
  {
+  "text": "Founding numbers 01 to 50",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "Founding price",
   "where": [
    "js/cart.js",
@@ -2105,9 +2355,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -2116,10 +2368,17 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
+  ]
+ },
+ {
+  "text": "Full details are in our <a href=\"terms.html#founding-edition\">Terms &amp; Conditions</a>. With their permission, we&rsquo;ll celebrate our founding owners here once the fifty are complete.",
+  "where": [
+   "founding.html"
   ]
  },
  {
@@ -2191,6 +2450,12 @@
   ]
  },
  {
+  "text": "Genuine leather, matched to each dial, with the V returning on the clasp.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "Get $75",
   "where": [
    "refer.html"
@@ -2235,9 +2500,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -2246,6 +2513,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -2370,9 +2638,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -2381,6 +2651,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -2408,7 +2679,8 @@
  {
   "text": "How It Works",
   "where": [
-   "checkout.html"
+   "checkout.html",
+   "founding.html"
   ]
  },
  {
@@ -2463,6 +2735,12 @@
   "text": "How does it look and feel? How do you wear it?",
   "where": [
    "product.html"
+  ]
+ },
+ {
+  "text": "How it sits",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -2731,6 +3009,12 @@
   ]
  },
  {
+  "text": "Larger than the top of your wrist: the smaller size may suit you better.",
+  "where": [
+   "js/size-guide.js"
+  ]
+ },
+ {
   "text": "Launch News",
   "where": [
    "index.html",
@@ -2745,9 +3029,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -2756,6 +3042,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -2827,11 +3114,12 @@
   "text": "Lug to lug",
   "where": [
    "faq.html",
-   "js/products.js"
+   "js/products.js",
+   "js/size-guide.js"
   ]
  },
  {
-  "text": "Lug to lug is the length from the top of the case to the bottom, and is the best guide to how a watch sits on your wrist. Not sure which suits you? Try our <a href=\"finder.html\">Watch Finder</a>.",
+  "text": "Lug to lug is the length from the top of the case to the bottom, and is the best guide to how a watch sits on your wrist. See them at true size on your wrist with our <a href=\"size-guide.html\">Size Guide</a>, or try our <a href=\"finder.html\">Watch Finder</a>.",
   "where": [
    "faq.html"
   ]
@@ -2856,9 +3144,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -2867,6 +3157,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -2886,6 +3177,12 @@
   ]
  },
  {
+  "text": "Marked with the V. Turn it to wind the watch by hand and set the time.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "Men&rsquo;s",
   "where": [
    "faq.html"
@@ -2901,7 +3198,9 @@
  {
   "text": "Men’s",
   "where": [
+   "js/compare.js",
    "js/shop.js",
+   "js/size-guide.js",
    "js/wishlist.js"
   ]
  },
@@ -2915,6 +3214,12 @@
   "text": "Men’s collection",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "Men’s · {n} mm",
+  "where": [
+   "js/size-guide.js"
   ]
  },
  {
@@ -3083,6 +3388,12 @@
   ]
  },
  {
+  "text": "No card to hand? Skip this step: the sizes below are close, but may be slightly larger or smaller than real life.",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "No payment is taken on this website. We may decline a pre-order, for example if a watch is no longer available; if so, we will let you know.",
   "where": [
    "terms.html"
@@ -3170,9 +3481,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "js/welcome.js",
@@ -3182,6 +3495,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -3275,6 +3589,7 @@
  {
   "text": "Only <strong>1</strong> founding number remaining",
   "where": [
+   "js/founding-page.js",
    "js/founding.js",
    "js/shop.js"
   ]
@@ -3287,9 +3602,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -3298,6 +3615,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -3572,6 +3890,12 @@
   ]
  },
  {
+  "text": "Please turn on JavaScript to compare watches, or browse the <a href=\"collection.html\">full collection</a>.",
+  "where": [
+   "compare.html"
+  ]
+ },
+ {
   "text": "Please turn on JavaScript to see the collection.",
   "where": [
    "collection.html",
@@ -3596,6 +3920,12 @@
   "text": "Please turn on JavaScript to use the bag, or email us at <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> to pre-order.",
   "where": [
    "checkout.html"
+  ]
+ },
+ {
+  "text": "Please turn on JavaScript to use the size guide, or see the sizes in our <a href=\"faq.html#q-size\">FAQ</a>.",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -3632,6 +3962,7 @@
   "text": "Pre-order",
   "where": [
    "contact.html",
+   "js/compare.js",
    "js/shop.js"
   ]
  },
@@ -3645,6 +3976,7 @@
  {
   "text": "Pre-order {name}",
   "where": [
+   "js/compare.js",
    "js/shop.js"
   ]
  },
@@ -3725,6 +4057,12 @@
   ]
  },
  {
+  "text": "Price",
+  "where": [
+   "js/compare.js"
+  ]
+ },
+ {
   "text": "Prices",
   "where": [
    "terms.html"
@@ -3743,6 +4081,18 @@
   ]
  },
  {
+  "text": "Print at True Size",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
+  "text": "Printing? Choose 100% or &ldquo;actual size&rdquo; (no scaling), and the outlines on paper match the real watches. Lug to lug is the length from the top of the case to the bottom: when it&rsquo;s shorter than the width of your wrist, the watch sits neatly on top.",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "Privacy Policy",
   "where": [
    "about.html",
@@ -3750,9 +4100,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -3761,6 +4113,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -3915,6 +4268,12 @@
   ]
  },
  {
+  "text": "Rectangular, in polished stainless steel or a warm rose gold tone: 34 &times; 40.7 mm for men, 26 &times; 31.2 mm for women.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "Refer a Friend",
   "where": [
    "about.html",
@@ -3922,9 +4281,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -3933,6 +4294,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4013,9 +4375,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4024,6 +4388,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4098,6 +4463,12 @@
   ]
  },
  {
+  "text": "Reset",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "Responsibility for your watch passes to you once it has been delivered.",
   "where": [
    "terms.html"
@@ -4130,9 +4501,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4141,6 +4514,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4234,6 +4608,12 @@
   ]
  },
  {
+  "text": "Screens show sizes differently. Hold any bank card against the screen, inside the outline, and move the slider until the outline matches your card exactly. Your setting is remembered on this device.",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "Search the questions",
   "where": [
    "faq.html"
@@ -4246,9 +4626,27 @@
   ]
  },
  {
+  "text": "See both Vaurel sizes at their true size, and how each one sits on your wrist.",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
+  "text": "See it on your wrist",
+  "where": [
+   "js/shop.js"
+  ]
+ },
+ {
   "text": "See the Full Collection",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "See the men&rsquo;s and women&rsquo;s Vaurel at their true size, and how each one sits on your wrist.",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -4310,6 +4708,12 @@
   "text": "Servicing and Repairs",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "Set your screen to true size",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -4400,9 +4804,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4411,6 +4817,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4425,9 +4832,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4436,6 +4845,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4474,9 +4884,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4485,6 +4897,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4513,6 +4926,12 @@
   "text": "Show me both collections",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "Show only the differences",
+  "where": [
+   "compare.html"
   ]
  },
  {
@@ -4552,6 +4971,45 @@
   ]
  },
  {
+  "text": "Size Guide",
+  "where": [
+   "about.html",
+   "accessibility.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "founding.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "size-guide.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Size Guide | Vaurel",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
+  "text": "Size on the Wrist",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
   "text": "Sizing &amp; Fit",
   "where": [
    "contact.html"
@@ -4565,9 +5023,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4576,10 +5036,23 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
+  ]
+ },
+ {
+  "text": "Slim baton markers: clean, classic and easy to read.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "Slim, polished hands, sweeping over a finely lined dial.",
+  "where": [
+   "about.html"
   ]
  },
  {
@@ -4660,7 +5133,8 @@
   "text": "Strap width",
   "where": [
    "faq.html",
-   "js/products.js"
+   "js/products.js",
+   "js/size-guide.js"
   ]
  },
  {
@@ -4731,6 +5205,12 @@
   ]
  },
  {
+  "text": "Tap a number to discover each detail of the Espresso Brown.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "Tap it with your phone to check your watch is genuine and <a href=\"register.html\">register it</a>",
   "where": [
    "js/shop.js"
@@ -4762,9 +5242,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -4773,6 +5255,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -4789,6 +5272,12 @@
   "text": "Thank You",
   "where": [
    "checkout.html"
+  ]
+ },
+ {
+  "text": "Thank you to our first {total} owners.",
+  "where": [
+   "js/founding-page.js"
   ]
  },
  {
@@ -4830,6 +5319,7 @@
  {
   "text": "The Details",
   "where": [
+   "about.html",
    "refer.html"
   ]
  },
@@ -4840,8 +5330,42 @@
   ]
  },
  {
+  "text": "The Founding 50",
+  "where": [
+   "about.html",
+   "accessibility.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "founding.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "size-guide.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "The Founding 50 | Vaurel",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "The Founding Edition",
   "where": [
+   "founding.html",
    "index.html"
   ]
  },
@@ -4874,6 +5398,24 @@
   "text": "The Perfect Gift",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "The V at twelve",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The Vaurel Espresso Brown, seen from the front",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The Vaurel Founding Edition: the first fifty watches, numbered 01 to 50, with a numbered certificate and warranty card, at the founding price.",
+  "where": [
+   "founding.html"
   ]
  },
  {
@@ -4925,6 +5467,18 @@
   ]
  },
  {
+  "text": "The case",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The crown",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "The first 50 Vaurel watches sold on our website are the Founding Edition. They are <span data-usd=\"150\">$150</span> off the regular price, and each one is numbered 01&ndash;50 with its own certificate and warranty card. The 50 are shared across the whole collection, men&rsquo;s and women&rsquo;s together, and you can order up to 2 per order. The number left is shown on our <a href=\"index.html\">home page</a> and on every watch page.",
   "where": [
    "faq.html"
@@ -4934,6 +5488,24 @@
   "text": "The first 50 Vaurel watches sold on our website form the Founding Edition:",
   "where": [
    "terms.html"
+  ]
+ },
+ {
+  "text": "The founding price",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
+  "text": "The hands",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The hour markers",
+  "where": [
+   "about.html"
   ]
  },
  {
@@ -4955,8 +5527,15 @@
   ]
  },
  {
+  "text": "The next founding owner receives Nº {n}.",
+  "where": [
+   "js/founding-page.js"
+  ]
+ },
+ {
   "text": "The open V",
   "where": [
+   "about.html",
    "index.html"
   ]
  },
@@ -5010,6 +5589,12 @@
  },
  {
   "text": "The story of Vaurel: a second-generation watch brand from a family of jewelers serving Cape Cod and the Islands, in Massachusetts, and its signature open V dial.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
+  "text": "The strap",
   "where": [
    "about.html"
   ]
@@ -5245,6 +5830,12 @@
   ]
  },
  {
+  "text": "Turn it over: a clear case back shows the movement from the other side.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "Turn the crown 20&ndash;30 times to start it, then your wrist keeps it running.",
   "where": [
    "care.html"
@@ -5347,6 +5938,12 @@
   ]
  },
  {
+  "text": "Vaurel begins with fifty owners: fifty numbered watches, shared across the whole collection, and a place at the very beginning.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at <strong>{discount} off</strong>: {prices}.",
   "where": [
    "js/founding.js"
@@ -5384,9 +5981,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -5395,6 +5994,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -5405,6 +6005,12 @@
   "text": "Vaurel serial numbers look like VRL-MEG-00123. You’ll find yours on your warranty card.",
   "where": [
    "js/register.js"
+  ]
+ },
+ {
+  "text": "Vaurel sizes, measured without the crown",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -5457,6 +6063,12 @@
   ]
  },
  {
+  "text": "Vaurel&rsquo;s signature, set at twelve o&rsquo;clock above the name.",
+  "where": [
+   "about.html"
+  ]
+ },
+ {
   "text": "Verified Owner",
   "where": [
    "js/product-reviews.js"
@@ -5494,6 +6106,12 @@
   ]
  },
  {
+  "text": "Want to see the sizes on your wrist? Try our <a href=\"size-guide.html\">Size Guide</a>.",
+  "where": [
+   "compare.html"
+  ]
+ },
+ {
   "text": "Warm rose gold-tone",
   "where": [
    "js/finder.js"
@@ -5513,9 +6131,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -5524,6 +6144,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -5550,9 +6171,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -5561,6 +6184,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -5581,9 +6205,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "men.html",
@@ -5592,6 +6218,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -5611,9 +6238,21 @@
   ]
  },
  {
+  "text": "Watch comparison",
+  "where": [
+   "js/compare.js"
+  ]
+ },
+ {
   "text": "Watch not found",
   "where": [
    "product.html"
+  ]
+ },
+ {
+  "text": "Watch {n}",
+  "where": [
+   "js/compare.js"
   ]
  },
  {
@@ -5865,6 +6504,12 @@
   ]
  },
  {
+  "text": "What Founding Owners Receive",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "What We Are Still Improving",
   "where": [
    "accessibility.html"
@@ -5997,6 +6642,12 @@
   ]
  },
  {
+  "text": "Which Number Will Be Yours?",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "Which Vaurel makes the best gift?",
   "where": [
    "faq.html"
@@ -6126,7 +6777,9 @@
  {
   "text": "Women’s",
   "where": [
+   "js/compare.js",
    "js/shop.js",
+   "js/size-guide.js",
    "js/wishlist.js"
   ]
  },
@@ -6143,9 +6796,27 @@
   ]
  },
  {
+  "text": "Women’s · {n} mm",
+  "where": [
+   "js/size-guide.js"
+  ]
+ },
+ {
   "text": "Work, weekends, everything in between",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "Wrap a strip of paper or a soft tape measure around your wrist, where you wear a watch. Mark where it meets, then measure it.",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
+  "text": "Wrist size: <strong data-wrist-out></strong>",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -6260,6 +6931,12 @@
   ]
  },
  {
+  "text": "Your NFC warranty card carries the same number, and checks your watch is genuine with a tap.",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "Your Pre-order Is On Its Way to Us",
   "where": [
    "checkout.html"
@@ -6317,9 +6994,11 @@
    "care.html",
    "checkout.html",
    "collection.html",
+   "compare.html",
    "contact.html",
    "faq.html",
    "finder.html",
+   "founding.html",
    "gift-guide.html",
    "index.html",
    "js/welcome.js",
@@ -6329,6 +7008,7 @@
    "refer.html",
    "register.html",
    "returns.html",
+   "size-guide.html",
    "terms.html",
    "warranty.html",
    "wishlist.html",
@@ -6396,6 +7076,12 @@
   ]
  },
  {
+  "text": "Your number",
+  "where": [
+   "founding.html"
+  ]
+ },
+ {
   "text": "Your order is confirmed only when we reply by email to confirm availability, the final price and how to pay.",
   "where": [
    "terms.html"
@@ -6441,6 +7127,12 @@
   "text": "Your wishlist is empty. Tap the heart on any watch to save it here.",
   "where": [
    "wishlist.html"
+  ]
+ },
+ {
+  "text": "Your wrist size",
+  "where": [
+   "size-guide.html"
   ]
  },
  {
@@ -6510,6 +7202,12 @@
   ]
  },
  {
+  "text": "available",
+  "where": [
+   "js/founding-page.js"
+  ]
+ },
+ {
   "text": "case back",
   "where": [
    "js/shop.js"
@@ -6570,6 +7268,12 @@
   ]
  },
  {
+  "text": "reserved",
+  "where": [
+   "js/founding-page.js"
+  ]
+ },
+ {
   "text": "rose gold-tone",
   "where": [
    "js/shop.js"
@@ -6594,6 +7298,12 @@
   ]
  },
  {
+  "text": "{cm} cm ({inches} in)",
+  "where": [
+   "js/size-guide.js"
+  ]
+ },
+ {
   "text": "{collection} {name} watch",
   "where": [
    "js/shop.js"
@@ -6603,6 +7313,12 @@
   "text": "{collection} {name}, {view}",
   "where": [
    "js/shop.js"
+  ]
+ },
+ {
+  "text": "{discount} off: {men} for men’s and {women} for women’s, reserved for the first fifty.",
+  "where": [
+   "js/founding-page.js"
   ]
  },
  {
@@ -6676,6 +7392,12 @@
   "text": "{n} from verified owners",
   "where": [
    "js/product-reviews.js"
+  ]
+ },
+ {
+  "text": "{n} mm",
+  "where": [
+   "js/size-guide.js"
   ]
  },
  {

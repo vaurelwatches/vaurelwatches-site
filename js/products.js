@@ -158,6 +158,13 @@ window.VAUREL_SPECS = {
   },
 };
 
+/* Sizes in millimetres, without the crown, for the Size Guide and Compare pages.
+   Keep them the same as VAUREL_SPECS above. Add thickness when you have it. */
+window.VAUREL_SIZES = {
+  men: { width: 34, height: 40.7, lugToLug: 49, strap: 22, dial: 34 },
+  women: { width: 26, height: 31.2, lugToLug: 37.7, strap: 16, dial: 26 },
+};
+
 // Photo version: raise this number whenever you replace watch photos (keeping the same
 // file names), so visitors' browsers load the new photos instead of saved old copies.
 window.VAUREL_PHOTO_VERSION = 2;

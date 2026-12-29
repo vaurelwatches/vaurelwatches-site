@@ -118,6 +118,7 @@
         "<p>" + T("Vaurel begins with {total} owners. The first {total} watches, men&rsquo;s and women&rsquo;s together, are each numbered 01&ndash;{total} with a matching certificate and warranty card, at the founding price of {price}. Up to {perOrder} per order.", { total: f.total, price: price(founding.price(product.price)), perOrder: f.perOrder }) + "</p>" +
         '<div class="founding-meter" role="img" aria-label="' + escapeHtml(T("{left} of {total} founding watches left", { left: founding.remaining(), total: f.total })) + '"><span style="width:' + pct + '%"></span></div>' +
         '<p class="founding-count">' + foundingCount(founding.remaining()) + "</p>" +
+        '<a href="founding.html" class="founding-more">' + T("About the Founding 50") + "</a>" +
       "</div>"
     );
   }
@@ -358,6 +359,11 @@
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="4" y="9" width="16" height="11" rx="1"/><path d="M3 9h18M12 9v11M12 9c-1.5-3-5-4-5-1.5S10 9 12 9zm0 0c1.5-3 5-4 5-1.5S14 9 12 9z"/></svg><span>' + T("Complimentary gift wrapping") + "</span></li>" +
           '</ul>' +
           '<p class="bag-note" data-shopify-html="' + escapeHtml(T("Pre-order: pay securely at checkout to reserve your watch. We&rsquo;ll email your estimated ship date, and you can cancel any time before it ships for a full refund.")) + '">' + T("Pre-order: no payment is taken today. We will confirm availability and payment with you by email.") + "</p>" +
+          '<p class="product-tools">' +
+            '<a href="size-guide.html">' + T("See it on your wrist") + "</a>" +
+            '<a href="compare.html?ids=' + encodeURIComponent(product.id) + '">' + T("Compare watches") + "</a>" +
+            '<a href="about.html#anatomy">' + T("Anatomy of a Vaurel") + "</a>" +
+          "</p>" +
           '<p class="product-faq-link">' + T("Questions about sizing, water resistance or delivery? <a href=\"faq.html\">Read our FAQ</a>") + "</p>" +
           (details ? '<dl class="spec-list">' + details + "</dl>" : "") +
           inTheBox +

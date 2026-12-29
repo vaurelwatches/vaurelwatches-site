@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Founding 50 | Vaurel</title>
+  <meta name="description" content="The Vaurel Founding Edition: the first fifty watches, numbered 01 to 50, with a numbered certificate and warranty card, at the founding price.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=60">
+  <script src="js/i18n.js?v=60"></script>
+  <!-- languages (tools/i18n.py) -->
+  <link rel="alternate" hreflang="en" href="https://vaurelwatches.github.io/vaurelwatches-site/founding.html">
+  <link rel="alternate" hreflang="fr" href="https://vaurelwatches.github.io/vaurelwatches-site/fr/founding.html">
+  <link rel="alternate" hreflang="es" href="https://vaurelwatches.github.io/vaurelwatches-site/es/founding.html">
+  <link rel="alternate" hreflang="ar" href="https://vaurelwatches.github.io/vaurelwatches-site/ar/founding.html">
+  <link rel="alternate" hreflang="x-default" href="https://vaurelwatches.github.io/vaurelwatches-site/founding.html">
+  <!-- /languages -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">VAUREL</a>
+      <div class="header-actions">
+        <nav aria-label="Main">
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+          <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="men.html">Shop Men</a></li>
+            <li><a href="women.html">Shop Women</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a href="checkout.html" class="cart-toggle" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <span class="cart-count" data-cart-count hidden>0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">The Founding Edition</span>
+        <h1>The Founding 50</h1>
+        <p>Vaurel begins with fifty owners: fifty numbered watches, shared across the whole collection, and a place at the very beginning.</p>
+      </div>
+    </section>
+
+    <section class="section" data-founding-page>
+      <div class="container">
+        <div class="center">
+          <h2 class="section-title">What Founding Owners Receive</h2>
+          <hr class="divider">
+        </div>
+        <ul class="promise-grid founding-perks">
+          <li><svg class="icon" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 12h6M9 15h3"/></svg><h3>Your number</h3><p>Each founding watch is numbered from 01 to 50, in the order founding orders are confirmed.</p></li>
+          <li><svg class="icon" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M5 3.5h14v13H5z"/><path d="M8 7.5h8M8 10.5h8"/><circle cx="16.5" cy="17.5" r="2.5"/><path d="m15 19.5-.8 2.5 2.3-1 2.3 1-.8-2.5"/></svg><h3>A numbered certificate</h3><p>A certificate with your watch&rsquo;s number, recording it as one of the first fifty Vaurel watches.</p></li>
+          <li><svg class="icon" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="12" rx="1.5"/><path d="M14.5 10a3 3 0 0 1 0 4M16.8 8.5a5.5 5.5 0 0 1 0 7"/><path d="M6 10h5M6 13h3"/></svg><h3>A numbered warranty card</h3><p>Your NFC warranty card carries the same number, and checks your watch is genuine with a tap.</p></li>
+          <li><svg class="icon" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path d="M4 7h16v11H4z"/><path d="M4 11h16"/><path d="M8 15h3"/></svg><h3>The founding price</h3><p data-founding-price>A special price, reserved for the first fifty.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container center">
+        <span class="eyebrow">Fifty Numbers</span>
+        <h2 class="section-title" data-founding-heading>Which Number Will Be Yours?</h2>
+        <hr class="divider">
+        <p class="founding-page-count" data-founding-count></p>
+        <ol class="founding-tiles" data-founding-tiles aria-label="Founding numbers 01 to 50"></ol>
+        <p class="founding-page-note" data-founding-next></p>
+        <div class="founding-page-actions">
+          <a href="men.html" class="btn btn--solid">Shop Men</a>
+          <a href="women.html" class="btn btn--solid">Shop Women</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container policy">
+        <h2 id="how">How It Works</h2>
+        <ul>
+          <li><strong>One shared fifty:</strong> men&rsquo;s and women&rsquo;s watches together. Every watch counts as one of the fifty, so an order of two watches receives two numbers.</li>
+          <li><strong>Up to two per order,</strong> so more people can be part of the beginning.</li>
+          <li><strong>Numbers are given in order,</strong> as founding orders are confirmed. You can&rsquo;t choose your number.</li>
+          <li><strong>One offer per order:</strong> the founding price can&rsquo;t be combined with a referral code.</li>
+          <li><strong>If the last numbers go</strong> before your order is confirmed, we&rsquo;ll tell you before you pay, and you can buy at the regular price or cancel.</li>
+          <li><strong>Returns work as usual.</strong> A returned founding number is never given out again.</li>
+        </ul>
+        <p>Full details are in our <a href="terms.html#founding-edition">Terms &amp; Conditions</a>. With their permission, we&rsquo;ll celebrate our founding owners here once the fifty are complete.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">VAUREL</a>
+          <p>Automatic watches with a signature open V. Time, in a higher form.</p>
+          <p class="signup-label">Launch news</p>
+          <form class="signup-form signup-form--footer" data-signup novalidate>
+            <label class="visually-hidden" for="signup-footer">Email address</label>
+            <input type="email" id="signup-footer" name="email" autocomplete="email" placeholder="Your email address" required>
+            <button type="submit" class="btn btn--solid">Notify Me</button>
+            <p class="signup-message" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h2 class="footer-title">Explore</h2>
+          <ul>
+            <li><a href="men.html">Shop Men</a></li>
+            <li><a href="women.html">Shop Women</a></li>
+            <li><a href="collection.html">Full Collection</a></li>
+            <li><a href="gift-guide.html">Gift Guide</a></li>
+            <li><a href="finder.html">Watch Finder</a></li>
+            <li><a href="size-guide.html">Size Guide</a></li>
+            <li><a href="compare.html">Compare Watches</a></li>
+            <li><a href="founding.html">The Founding 50</a></li>
+            <li><a href="refer.html">Refer a Friend</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Customer Care</h2>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="warranty.html">Warranty &amp; Shipping</a></li>
+            <li><a href="care.html">Watch Care &amp; Service</a></li>
+            <li><a href="returns.html">Returns &amp; Exchanges</a></li>
+            <li><a href="register.html">Register Your Watch</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Contact</h2>
+          <ul>
+            <li><a href="mailto:vaurelwatches@gmail.com" class="icon-link"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.6 6.6 12 13l8.4-6.4"/></svg><span>vaurelwatches@gmail.com</span></a></li>
+            <li><a href="https://www.instagram.com/vaurelofficial/" target="_blank" rel="noopener" class="icon-link" aria-label="Vaurel on Instagram, @vaurelofficial (opens in a new tab)"><svg class="icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.9" class="icon-fill"/></svg><span>@vaurelofficial</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Vaurel. All rights reserved.</span>
+        <span>Crafted with precision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js?v=60" defer></script>
+  <script src="js/currency.js?v=60" defer></script>
+  <script src="js/founding.js?v=60" defer></script>
+  <script src="js/reviews.js?v=60" defer></script>
+  <script src="js/wishlist.js?v=60" defer></script>
+  <script src="js/shop.js?v=60" defer></script>
+  <script src="js/shopify.js?v=60" defer></script>
+  <script src="js/referral.js?v=60" defer></script>
+  <script src="js/cart.js?v=60" defer></script>
+  <script src="js/recent.js?v=60" defer></script>
+  <script src="js/welcome.js?v=60" defer></script>
+  <script src="js/signup.js?v=60" defer></script>
+  <script src="js/founding-page.js?v=60" defer></script>
+</body>
+</html>
