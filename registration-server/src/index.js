@@ -3,7 +3,7 @@
    GET  /verify?serial=VRL-MEG-00123     Is this a genuine Vaurel serial? Registered yet?
    POST /register                        Register a watch for its 2-year warranty.
    POST /review                          Send a customer review for Vaurel to approve.
-   POST /referral-code                   An owner gets their "Give $100, Get $100" code.
+   POST /referral-code                   An owner gets their "Give $75, Get $75" code.
    GET  /referral?code=MAYA-7Q2K         Is this a real referral code? (first name only)
 
    Data lives in the KV namespace bound as REGISTRY:

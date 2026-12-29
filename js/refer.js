@@ -29,7 +29,7 @@
     result.querySelector("[data-code]").textContent = code;
     result.querySelector("[data-link]").textContent = link;
     result.querySelector("[data-existing]").hidden = !existing;
-    var shareText = "I love my Vaurel watch. Here’s $100 off your first one: " + link + " (I get store credit if you buy one.)";
+    var shareText = "I love my Vaurel watch. Here’s $75 off your first one: " + link + " (I get store credit if you buy one.)";
     result.querySelector("[data-copy]").addEventListener("click", function (e) {
       var btn = e.currentTarget;
       var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy Link"; }, 2000); };
@@ -39,11 +39,11 @@
     if (navigator.share) {
       share.hidden = false;
       share.addEventListener("click", function () {
-        navigator.share({ title: "$100 off your first Vaurel", text: shareText }).catch(function () {});
+        navigator.share({ title: "$75 off your first Vaurel", text: shareText }).catch(function () {});
       });
     }
     result.querySelector("[data-email-share]").href =
-      "mailto:?subject=" + encodeURIComponent("$100 off your first Vaurel watch") + "&body=" + encodeURIComponent(shareText);
+      "mailto:?subject=" + encodeURIComponent("$75 off your first Vaurel watch") + "&body=" + encodeURIComponent(shareText);
     result.focus();
   }
 

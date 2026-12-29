@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Vaurel — "Give $100, Get $100" referral links
+   Vaurel — "Give $75, Get $75" referral links
    A friend's link looks like ...?ref=MAYA-7Q2K on any page. The code is
    remembered in this browser for 60 days and filled in at checkout.
    ========================================================================== */
@@ -51,13 +51,13 @@
     bar.className = "referral-banner";
     bar.setAttribute("role", "status");
     bar.innerHTML = '<p></p><button type="button" aria-label="Close">&times;</button>';
-    // "$100" follows the visitor's currency
+    // "$75" follows the visitor's currency
     var p = bar.querySelector("p");
-    text.split("$100").forEach(function (part, i) {
+    text.split("$75").forEach(function (part, i) {
       if (i) {
         var amount = document.createElement("span");
-        amount.textContent = "$100";
-        if (window.VAUREL_PRICE) window.VAUREL_PRICE.set(amount, 100);
+        amount.textContent = "$75";
+        if (window.VAUREL_PRICE) window.VAUREL_PRICE.set(amount, 75);
         p.appendChild(amount);
       }
       p.appendChild(document.createTextNode(part));
@@ -66,7 +66,7 @@
     document.body.appendChild(bar);
   }
 
-  var text = " $100 off your first Vaurel watch is saved, and will be applied at checkout with code " + code + ".";
+  var text = " $75 off your first Vaurel watch is saved, and will be applied at checkout with code " + code + ".";
   if (!endpoint) {
     banner("You’ve been referred!" + text);
     return;
@@ -74,7 +74,7 @@
   fetch(endpoint + "/referral?code=" + encodeURIComponent(code))
     .then(function (r) { return r.json(); })
     .then(function (d) {
-      if (d.valid) banner(d.firstName + " has sent you $100 off." + text);
+      if (d.valid) banner(d.firstName + " has sent you $75 off." + text);
       else forget();
     })
     .catch(function () { banner("You’ve been referred!" + text); });
