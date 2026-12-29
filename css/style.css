@@ -2558,14 +2558,37 @@ main:focus { outline: none; }
 .founding-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
 
 /* ---------- Watch page on computers and sideways tablets ----------
-   The photo and its thumbnails fit on the screen without scrolling: the gallery's width follows the
-   screen height (photos are 4:5), and it stays in view while the details beside it scroll. */
+   The photo is as large as the screen comfortably allows: its height follows the screen height,
+   so the whole photo is visible without scrolling on any laptop or monitor. The thumbnails sit in
+   a slim column beside it (as on Cartier and Omega), so they don't take height from the photo.
+   The gallery stays in view while the details beside it scroll. Phones and upright tablets keep
+   the full-width swipe gallery with thumbnails underneath. */
 @media (min-width: 821px) and (hover: hover), (min-width: 821px) and (orientation: landscape) {
+  .product-detail { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
   .product-detail .gallery {
+    --photo-h: min(clamp(420px, calc(100svh - var(--header-height) - 9.5rem), 900px), calc((50vw - 8rem) * 1.25));
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 1rem;
+    align-items: start;
     width: 100%;
-    max-width: max(300px, calc((100svh - var(--header-height) - 15.5rem) * 0.8));
+    max-width: calc(var(--photo-h) * 0.8 + 76px + 1rem);
     justify-self: center;
     position: sticky;
     top: calc(var(--header-height) + 1.25rem);
   }
+  .product-detail .gallery-track { grid-column: 2; grid-row: 1; }
+  .product-detail .gallery-slide img { max-height: var(--photo-h); }
+  .product-detail .gallery-thumbs {
+    grid-column: 1; grid-row: 1; flex-direction: column; margin: 0; gap: 0.6rem;
+    max-height: var(--photo-h); overflow-y: auto; scrollbar-width: none;
+  }
+  .product-detail .gallery-thumbs::-webkit-scrollbar { display: none; }
+  /* Up to five thumbnails always fit beside the photo, shrinking a little on shorter screens */
+  .product-detail .gallery-thumb { flex: 0 0 auto; width: min(76px, calc((var(--photo-h) - 2.4rem) / 5 * 0.8)); }
+  .product-detail .gallery-expand { right: 0.85rem; }
+}
+/* Big monitors: the watch page uses more of the width, so the photo can keep growing with the screen */
+@media (min-width: 1700px) and (hover: hover) {
+  .product-main > .container { max-width: min(1760px, 90vw); }
 }
