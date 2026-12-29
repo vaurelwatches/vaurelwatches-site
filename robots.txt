@@ -1,0 +1,5 @@
+# Built by tools/i18n.py
+User-agent: *
+Allow: /
+
+Sitemap: https://vaurelwatches.github.io/vaurelwatches-site/sitemap.xml

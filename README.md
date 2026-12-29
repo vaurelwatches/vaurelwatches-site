@@ -14,6 +14,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `contact.html`    | Contact: form, email, Instagram                |
 | `care.html`       | Watch Care & Service: winding, setting, water, magnets, strap care, cleaning, storage, servicing and repairs |
 | `fr/`, `es/`, `ar/` | The French, Spanish and Arabic pages, built by `tools/i18n.py` (see Languages below) |
+| `accessibility.html` | Accessibility statement: our WCAG 2.1 AA commitment, what we've done, and how to get help. Linked from every footer |
 | `faq.html`        | FAQ: 25 questions in 7 topics, with a search box (`js/faq.js`). Linked from every footer, the contact page and each watch page |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
@@ -51,7 +52,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 
 ## Replacing placeholders
 
-**Watches and photos.** All watches are listed in `js/products.js`, and the Home page, Collection, watch pages and bag all update from it. To add or change a watch, edit its entry there (name, price, men/women, details, and which 3 are featured on the Home page). Each watch's photos live in `images/watches/<id>/`, as a large `<angle>.jpg` and a small `<angle>-sm.jpg`. To add more angles, add the photo files and list the angle names in that watch's `angles`, e.g. `["front", "side", "back"]`. Keep untouched originals in `photos/originals/`.
+**Watches and photos.** All watches are listed in `js/products.js`, and the Home page, Collection, watch pages and bag all update from it. To add or change a watch, edit its entry there (name, price, men/women, details, and which 3 are featured on the Home page). Each watch's photos live in `images/watches/<id>/`, as a large `<angle>.jpg` and a small `<angle>-sm.jpg`. To add more angles, add the photo files and list the angle names in that watch's `angles`, e.g. `["front", "side", "back"]`. Keep untouched originals in `photos/originals/`. **After adding or replacing photos, run `python3 tools/webp.py`**: it makes the lighter `.webp` copies the site shows (about a third smaller). The `.jpg` files stay as a fallback: if a `.webp` copy is missing, the site shows the `.jpg` automatically.
 
 The Home page hero photo is `images/hero.jpg`, with a smaller `images/hero-sm.jpg` for phones.
 
@@ -73,7 +74,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=58` and `js/...js?v=58`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=59`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=59` and `js/...js?v=59`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=60`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -171,6 +172,10 @@ Once Shopify is on, customers finish on Shopify's own thank-you page. Add the of
 
 Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
 
+## Accessibility
+
+The site aims for WCAG 2.1 level AA, and `accessibility.html` says so publicly. Every page has a "Skip to content" link for keyboard users, the footer headings and watch cards follow a correct heading order, links inside text are underlined, and the Home banner has a Pause / Play button for keyboard and screen reader users (it appears when focused; a tap or click on the banner also pauses it). Checked with the axe accessibility tester on all pages, in all four languages, on phone and computer: no issues found. When you add new text or photos, give every photo a short description (`alt`) and keep link text meaningful ("Read our FAQ", not "click here").
+
 ## Colour swatches and His & Hers
 
 Each watch page shows round swatches for every colour in its collection, under the price: the dial colour inside a ring of the case colour (rose gold or steel). The current watch is circled, and tapping another opens it. The swatch colours are set in `DIAL_COLOURS` in `js/shop.js`, matched to each watch's `Dial` in `js/products.js`: add a colour there if you add a new dial.
@@ -200,6 +205,7 @@ The English pages in the main folder are the originals. The French, Spanish and 
 - **Watch names** (Espresso Brown, Blush Ivory…) stay in English in every language, like Cartier's Tank or Santos.
 - **Legal pages** (Terms, Privacy, Returns, Warranty) show a note that the English version applies if there's any difference. Please have the translations checked by a native speaker before launch, and the legal pages by a lawyer.
 - **Order, review and registration emails** sent to you stay in English, and pre-order emails say which language the customer used, so you know to reply in it.
+- `build` also writes **`sitemap.xml`** (every page and watch, in all four languages) and **`robots.txt`**. To help Google find the site, add it to [Google Search Console](https://search.google.com/search-console) and submit `sitemap.xml`. Search engines only read `robots.txt` at the root of a domain, so it starts working once the site has its own domain; until then the sitemap is submitted in Search Console.
 - Google is told about the languages with `hreflang` links in each page's head (the site address is `SITE` at the top of `tools/i18n.py`: change it when the domain changes, then rebuild).
 
 **After changing any English wording, or the `?v=` number, rebuild the translated pages** (Python 3, nothing to install):

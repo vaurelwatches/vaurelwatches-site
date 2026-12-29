@@ -27,6 +27,7 @@
   "text": "&copy; 2026 Vaurel. All rights reserved.",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -100,6 +101,7 @@
   "text": "14-day returns",
   "where": [
    "gift-guide.html",
+   "index.html",
    "js/shop.js"
   ]
  },
@@ -133,6 +135,7 @@
   "text": "2-year warranty",
   "where": [
    "gift-guide.html",
+   "index.html",
    "js/shop.js"
   ]
  },
@@ -266,6 +269,12 @@
   ]
  },
  {
+  "text": "<strong>Colour and contrast:</strong> text is set to stay readable against our dark background, and links in text are underlined, not shown by colour alone.",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "<strong>Fair use:</strong> we may refuse or cancel referral rewards and credit gained through fraud, misuse or breaking these rules. We may change or end the programme at any time; credit already earned will still be honoured.",
   "where": [
    "terms.html"
@@ -308,15 +317,33 @@
   ]
  },
  {
+  "text": "<strong>Keyboard:</strong> everything can be used with a keyboard alone, with a visible outline on the item in focus, and a &ldquo;Skip to content&rdquo; link at the top of every page.",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "<strong>Knocks:</strong> the movement is precise. Take your watch off for sports like tennis and golf, and for heavy work.",
   "where": [
    "care.html"
   ]
  },
  {
+  "text": "<strong>Languages:</strong> the website is available in English, French, Spanish and Arabic, with Arabic shown right to left.",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "<strong>Magnets:</strong> strong magnets can affect the movement and make the watch run fast. Keep it away from speakers, magnetic phone and tablet cases, bag clasps and induction hobs. If your watch suddenly starts running much faster, it may be magnetised. This is quick to fix.",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "<strong>Motion:</strong> the moving banner on the Home page can be paused with a tap, a click or the keyboard. Other animations are switched off if your device is set to reduce motion.",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -341,6 +368,12 @@
   "text": "<strong>Returns:</strong> founding watches can be returned like any other watch. A returned founding number is not reissued.",
   "where": [
    "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Screen readers:</strong> pages use clear headings and landmarks, every photo has a description, and buttons and links say what they do.",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -425,6 +458,12 @@
   "text": "<strong>Your reward:</strong> a $75 store credit code for each friend who buys a watch with your code, sent once their watch has been delivered and the 14-day return window has passed without a return. If an order is cancelled or returned, no credit is due.",
   "where": [
    "terms.html"
+  ]
+ },
+ {
+  "text": "<strong>Zoom and text size:</strong> pages work when zoomed to 200% and on small screens, without scrolling sideways.",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -597,9 +636,16 @@
   ]
  },
  {
+  "text": "A window that frames it, so you can watch it beat.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "About",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -636,6 +682,37 @@
   "text": "About | Vaurel",
   "where": [
    "about.html"
+  ]
+ },
+ {
+  "text": "Accessibility",
+  "where": [
+   "about.html",
+   "accessibility.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Accessibility | Vaurel",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -787,6 +864,7 @@
   "text": "Automatic watches with a signature open V. Time, in a higher form.",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -995,6 +1073,12 @@
   ]
  },
  {
+  "text": "Changed your mind? Return or exchange an unworn watch within 14 days. <a href=\"returns.html\">Returns</a>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Changed your mind? You can return or exchange an unworn watch within 14 days of delivery.",
   "where": [
    "returns.html"
@@ -1098,6 +1182,12 @@
   ]
  },
  {
+  "text": "Clear, straightforward prices, shown in your currency, with free shipping always included.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Click or scroll to zoom",
   "where": [
    "js/zoom.js"
@@ -1177,6 +1267,7 @@
   "text": "Contact",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -1289,6 +1380,7 @@
   "text": "Crafted with precision.",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -1325,6 +1417,7 @@
   "text": "Customer Care",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -1389,6 +1482,12 @@
   ]
  },
  {
+  "text": "Delivered free to every country we ship to. <a href=\"warranty.html#shipping\">Shipping</a>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Describe the problem and include photos or a short video if you can.",
   "where": [
    "warranty.html"
@@ -1439,6 +1538,12 @@
  },
  {
   "text": "Discover the Collection",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "Discover the Open V",
   "where": [
    "index.html"
   ]
@@ -1535,6 +1640,7 @@
   "text": "Email address",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -1697,6 +1803,12 @@
   ]
  },
  {
+  "text": "Every message is answered personally, within 3 business days. <a href=\"contact.html\">Contact</a>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Everything you need to know about ordering, delivery, your watch and its care.",
   "where": [
    "faq.html"
@@ -1706,6 +1818,7 @@
   "text": "Explore",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -1751,6 +1864,7 @@
   "text": "FAQ",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -1961,6 +2075,7 @@
  {
   "text": "Free worldwide shipping",
   "where": [
+   "index.html",
    "js/shop.js"
   ]
  },
@@ -1986,6 +2101,7 @@
   "text": "Full Collection",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -2115,6 +2231,7 @@
   "text": "Gift Guide",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -2249,6 +2366,7 @@
   "text": "Home",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -2267,6 +2385,12 @@
    "warranty.html",
    "wishlist.html",
    "women.html"
+  ]
+ },
+ {
+  "text": "Honest prices",
+  "where": [
+   "index.html"
   ]
  },
  {
@@ -2441,6 +2565,12 @@
   ]
  },
  {
+  "text": "If something on our website is hard to use, or you would like information in another format, please email <a href=\"mailto:vaurelwatches@gmail.com\">vaurelwatches@gmail.com</a> or use our <a href=\"contact.html\">contact page</a>. Tell us the page and what happened, and we will help you place your order directly if needed. We reply within 3 business days.",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "If we change this policy, we will update it on this page and change the date at the top.",
   "where": [
    "privacy.html"
@@ -2611,6 +2741,7 @@
   "text": "Launch news",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -2721,6 +2852,7 @@
   "text": "Main",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -2834,6 +2966,12 @@
   ]
  },
  {
+  "text": "Most automatic watches are round. Most rectangular watches run on a battery. A Vaurel is both, and more.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Movement",
   "where": [
    "faq.html",
@@ -2885,6 +3023,12 @@
   ]
  },
  {
+  "text": "Need Help?",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "Never force the crown, and never pull it out or turn it while the watch is wet.",
   "where": [
    "care.html"
@@ -2924,6 +3068,12 @@
   "text": "No NFC? Type the serial number and registration code printed on the card.",
   "where": [
    "register.html"
+  ]
+ },
+ {
+  "text": "No battery, just a movement powered by the motion of your wrist.",
+  "where": [
+   "index.html"
   ]
  },
  {
@@ -3016,6 +3166,7 @@
   "text": "Notify Me",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -3132,6 +3283,7 @@
   "text": "Open menu",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -3208,9 +3360,21 @@
   ]
  },
  {
+  "text": "Our Commitment",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "Our Craft",
   "where": [
    "about.html"
+  ]
+ },
+ {
+  "text": "Our Promise",
+  "where": [
+   "index.html"
   ]
  },
  {
@@ -3275,6 +3439,12 @@
   ]
  },
  {
+  "text": "Pause the moving banner",
+  "where": [
+   "js/marquee.js"
+  ]
+ },
+ {
   "text": "Pay securely at checkout to reserve your watch. Free worldwide shipping and a 2-year warranty are included, and you can cancel any time before it ships for a full refund.",
   "where": [
    "checkout.html"
@@ -3314,6 +3484,12 @@
   "text": "Place Pre-order",
   "where": [
    "checkout.html"
+  ]
+ },
+ {
+  "text": "Play the moving banner",
+  "where": [
+   "js/marquee.js"
   ]
  },
  {
@@ -3570,6 +3746,7 @@
   "text": "Privacy Policy",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -3678,6 +3855,12 @@
   ]
  },
  {
+  "text": "Rare by Design",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Rare by design.",
   "where": [
    "about.html"
@@ -3714,6 +3897,12 @@
   ]
  },
  {
+  "text": "Real people",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Recently Viewed",
   "where": [
    "product.html"
@@ -3729,6 +3918,7 @@
   "text": "Refer a Friend",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -3819,6 +4009,7 @@
   "text": "Register Your Watch",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -3935,6 +4126,7 @@
   "text": "Returns &amp; Exchanges",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -4204,6 +4396,7 @@
   "text": "Shop Men",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -4228,6 +4421,7 @@
   "text": "Shop Women",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -4276,6 +4470,7 @@
   "text": "Shopping bag",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -4363,9 +4558,40 @@
   ]
  },
  {
+  "text": "Skip to content",
+  "where": [
+   "about.html",
+   "accessibility.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "gift-guide.html",
+   "index.html",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "terms.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
   "text": "Soft and glowing",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "Some watch details are shown mainly through photos. Every photo is described, and the full specifications are written out on each watch page.",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -4532,6 +4758,7 @@
   "text": "Terms &amp; Conditions",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -4656,6 +4883,12 @@
   ]
  },
  {
+  "text": "The Vaurel Promise",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "The Vaurel name, logo, designs, photographs and text on this website belong to us. Please do not copy or use them without our permission.",
   "where": [
    "terms.html"
@@ -4677,6 +4910,12 @@
   "text": "The Winter Edit",
   "where": [
    "js/gift-guide.js"
+  ]
+ },
+ {
+  "text": "The automatic heart",
+  "where": [
+   "index.html"
   ]
  },
  {
@@ -4710,6 +4949,18 @@
   ]
  },
  {
+  "text": "The movement and any manufacturing defect, covered from the day it arrives. <a href=\"warranty.html#warranty\">Warranty</a>",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "The open V",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "The open V dial of the Vaurel Silver Ivory",
   "where": [
    "about.html"
@@ -4728,6 +4979,18 @@
   ]
  },
  {
+  "text": "The rectangle",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
+  "text": "The rectangular case and open V of the Vaurel Silver Ivory",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "The same colour in our men&rsquo;s and women&rsquo;s collections. Made for couples, weddings and anniversaries.",
   "where": [
    "gift-guide.html"
@@ -4737,6 +5000,12 @@
   "text": "The second hand starts moving. Wearing it keeps it wound from then on.",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "The shape of the great dress watches: clean, architectural and timeless.",
+  "where": [
+   "index.html"
   ]
  },
  {
@@ -4958,6 +5227,12 @@
   ]
  },
  {
+  "text": "Together, they make a watch you rarely find. That&rsquo;s the point.",
+  "where": [
+   "index.html"
+  ]
+ },
+ {
   "text": "Total",
   "where": [
    "js/cart.js"
@@ -4979,6 +5254,12 @@
   "text": "Turn the crown to move the hands, finishing forwards for the most accurate setting.",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "Two classics, rarely together.",
+  "where": [
+   "index.html"
   ]
  },
  {
@@ -5090,18 +5371,6 @@
   ]
  },
  {
-  "text": "Vaurel highlights, moving. Press to pause.",
-  "where": [
-   "js/marquee.js"
-  ]
- },
- {
-  "text": "Vaurel highlights, paused. Press to play.",
-  "where": [
-   "js/marquee.js"
-  ]
- },
- {
   "text": "Vaurel is sold online and ships free worldwide. Every watch comes with a 2-year warranty. <a href=\"warranty.html\">Warranty &amp; Shipping details</a> &middot; <a href=\"returns.html\">Returns &amp; Exchanges</a>",
   "where": [
    "contact.html"
@@ -5111,6 +5380,7 @@
   "text": "Vaurel on Instagram, @vaurelofficial (opens in a new tab)",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -5181,6 +5451,12 @@
   ]
  },
  {
+  "text": "Vaurel&rsquo;s commitment to an accessible website: what we have done, what we are still improving, and how to contact us for help.",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "Verified Owner",
   "where": [
    "js/product-reviews.js"
@@ -5233,6 +5509,7 @@
   "text": "Warranty &amp; Shipping",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -5269,6 +5546,7 @@
   "text": "Watch Care &amp; Service",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -5299,6 +5577,7 @@
   "text": "Watch Finder",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",
@@ -5409,6 +5688,12 @@
   "where": [
    "care.html",
    "js/products.js"
+  ]
+ },
+ {
+  "text": "We aim for this website to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at level AA, the standard used around the world. We check every page with automated accessibility tests and by hand, on phones and computers, in English, French, Spanish and Arabic.",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -5526,6 +5811,12 @@
   ]
  },
  {
+  "text": "We want everyone to be able to explore, choose and order a Vaurel.<br>Last updated 29 December 2026.",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "We will email your estimated ship date and keep you updated. If your watch cannot ship within 30 days of that date, we will tell you, and you can choose to keep waiting or cancel for a full refund. You can cancel any time before your watch ships for a full refund. We may decline or cancel a pre-order, for example if a watch is no longer available; if so, we will refund you in full.",
   "where": [
    "terms.html"
@@ -5574,9 +5865,21 @@
   ]
  },
  {
+  "text": "What We Are Still Improving",
+  "where": [
+   "accessibility.html"
+  ]
+ },
+ {
   "text": "What We Collect",
   "where": [
    "privacy.html"
+  ]
+ },
+ {
+  "text": "What We Have Done",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -5661,6 +5964,12 @@
   "text": "What&rsquo;s in the box?",
   "where": [
    "faq.html"
+  ]
+ },
+ {
+  "text": "When our secure checkout is switched on, payment takes place on Shopify&rsquo;s checkout, which has its own accessibility features.",
+  "where": [
+   "accessibility.html"
   ]
  },
  {
@@ -6004,6 +6313,7 @@
   "text": "Your email address",
   "where": [
    "about.html",
+   "accessibility.html",
    "care.html",
    "checkout.html",
    "collection.html",

@@ -39,7 +39,7 @@
     '<div class="welcome-panel">' +
       '<button type="button" class="welcome-close" data-welcome-close aria-label="' + T("Close") + '">' +
         '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>' +
-      '<div class="welcome-media" aria-hidden="true"><img src="' + window.VAUREL_ASSET("images/watches/womens-blush-ivory/wrist-sm.jpg") + '" alt="" width="560" height="700" loading="lazy"></div>' +
+      '<div class="welcome-media" aria-hidden="true"><img src="' + window.VAUREL_ASSET("images/watches/womens-blush-ivory/wrist-sm.webp") + '" alt="" width="560" height="700" loading="lazy"></div>' +
       '<div class="welcome-text">' +
         '<span class="eyebrow">' + T("Launch News") + "</span>" +
         '<h2 id="welcome-title">' + T("Be the First to Know") + "</h2>" +
