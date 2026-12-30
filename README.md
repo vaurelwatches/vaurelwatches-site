@@ -18,6 +18,7 @@ A static website for Vaurel watches, built with plain HTML, CSS and a little Jav
 | `size-guide.html` | Size Guide: both watches drawn at true size (after matching a bank card on screen), on the visitor's wrist size, with fit advice and a print-at-true-size option (`js/size-guide.js`) |
 | `compare.html`    | Compare Watches: up to three watches side by side, with "Show only the differences" (`js/compare.js`). Links can choose the watches: `compare.html?ids=mens-espresso-brown,womens-espresso-brown` |
 | `founding.html`   | The Founding 50: what founding owners receive, the 50 numbered tiles (reserved ones filled in from `sold` in `js/founding.js`), and how numbering works (`js/founding-page.js`) |
+| `tryon.html`      | Try It On: the visitor's camera (or a photo of their wrist) shows a Vaurel on their wrist at true size, with Take a Photo (`js/tryon.js`). Linked from every watch page, the Size Guide and the footer |
 | `faq.html`        | FAQ: 25 questions in 7 topics, with a search box (`js/faq.js`). Linked from every footer, the contact page and each watch page |
 | `warranty.html`   | Warranty & Shipping: 2-year warranty terms, free worldwide shipping |
 | `returns.html`    | Returns & Exchanges: 14-day returns and exchanges for unworn watches |
@@ -77,7 +78,7 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=61` and `js/...js?v=61`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=62`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=62` and `js/...js?v=62`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=63`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
@@ -174,6 +175,15 @@ Once Shopify is on, customers finish on Shopify's own thank-you page. Add the of
 3. Email it to the referrer. When a customer enters a credit code at checkout, check it in your sheet, take it off their payment, and mark it used.
 
 Once Stripe is connected, the $75 discounts and credit codes can be set up as Stripe promotion codes.
+
+## Try It On (camera)
+
+`tryon.html?id=<watch>` opens the visitor's camera, or a photo of their wrist, and places that Vaurel across their wrist at true size. It follows the wrist as they move, and they can switch colours and collections, take a photo (saved or shared on their device) and pre-order.
+
+- **How it works:** Google's MediaPipe hand tracker (open source, Apache 2.0) finds the wrist and the knuckles. The watch's size comes from the width across the knuckles (an adult average of 78 mm) and the case width in `VAUREL_SIZES`. Everything runs in the visitor's browser: no image or video ever leaves their device. The tracker (about 17 MB, in `vendor/mediapipe/`) only downloads when someone opens Try It On.
+- **The watches** are transparent cut-outs of each front photo: `images/watches/<id>/tryon.webp`, with their measurements in `js/tryon-cutouts.js`. After adding a watch or replacing a front photo, run `python3 tools/cutouts.py` (it explains how to install what it needs the first time).
+- **Limits:** it's a photo of the watch, so it looks best from above with the whole hand in view and good light. With a 3D model of each watch from your manufacturer, it can be upgraded to a watch that turns in 3D, plus "View in 3D" / AR on iPhone and Android.
+- The Privacy Policy says how the camera is used.
 
 ## Size Guide, Compare, Anatomy and the Founding 50
 

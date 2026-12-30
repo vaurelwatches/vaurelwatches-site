@@ -20,7 +20,7 @@
 
   var page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
   if (!testing) {
-    if (/^(checkout|register|refer)\.html$/.test(page) || document.querySelector(".notfound-hero")) return;
+    if (/^(checkout|register|refer|tryon)\.html$/.test(page) || document.querySelector(".notfound-hero")) return;
     if (get("vaurel-signed-up")) return;
     var seen = Number(get(SEEN) || 0);
     if (get(SEEN) === "blocked" || (seen && Date.now() - seen < DAYS * 864e5)) return;

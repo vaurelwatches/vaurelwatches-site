@@ -351,6 +351,9 @@
           '<p class="product-description">' + escapeHtml(T(product.description || "")) + "</p>" +
           preorderButton(product, "product-detail-btn") +
           wishButton(product.id, "wish-btn--wide btn", true) +
+          '<a href="tryon.html?id=' + encodeURIComponent(product.id) + '" class="btn tryon-link">' +
+            '<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 8h3l2-2.5h8L18 8h3v11H3z"/><circle cx="12" cy="13" r="4"/></svg>' +
+            "<span>" + T("Try It On") + "</span></a>" +
           pairHtml(product) +
           '<ul class="product-perks">' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><a href="warranty.html#shipping">' + T("Free worldwide shipping") + "</a></li>" +
