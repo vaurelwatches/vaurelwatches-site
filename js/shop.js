@@ -201,6 +201,14 @@
     return window.VAUREL_WISHLIST ? window.VAUREL_WISHLIST.button(id, extraClass, withLabel) : "";
   }
 
+  // "Try It On" with the camera (tryon.html, js/tryon.js)
+  function tryonLink(product, extraClass) {
+    return '<a href="tryon.html?id=' + encodeURIComponent(product.id) + '" class="btn ' + extraClass + '"' +
+      ' aria-label="' + escapeHtml(T("Try It On: {name}", { name: collectionLabel(product) + " " + product.name })) + '">' +
+      '<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 8h3l2-2.5h8L18 8h3v11H3z"/><circle cx="12" cy="13" r="4"/></svg>' +
+      "<span>" + T("Try It On") + "</span></a>";
+  }
+
   function cardHtml(product, headingTag) {
     var name = escapeHtml(product.name);
     var url = pageUrl(product);
@@ -222,6 +230,7 @@
           priceHtml(product, "product-price") +
           foundingTag() +
           preorderButton(product, "product-btn") +
+          tryonLink(product, "tryon-link product-tryon") +
         "</div>" +
       "</article>"
     );
@@ -351,9 +360,7 @@
           '<p class="product-description">' + escapeHtml(T(product.description || "")) + "</p>" +
           preorderButton(product, "product-detail-btn") +
           wishButton(product.id, "wish-btn--wide btn", true) +
-          '<a href="tryon.html?id=' + encodeURIComponent(product.id) + '" class="btn tryon-link">' +
-            '<svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 8h3l2-2.5h8L18 8h3v11H3z"/><circle cx="12" cy="13" r="4"/></svg>' +
-            "<span>" + T("Try It On") + "</span></a>" +
+          tryonLink(product, "tryon-link") +
           pairHtml(product) +
           '<ul class="product-perks">' +
             '<li><svg class="icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M2.5 6.5h11v9h-11z"/><path d="M13.5 9.5h4l3 3v3h-7z"/><circle cx="6.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg><a href="warranty.html#shipping">' + T("Free worldwide shipping") + "</a></li>" +

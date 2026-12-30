@@ -2632,3 +2632,12 @@ main:focus { outline: none; }
 }
 .tryon-link { display: flex; align-items: center; justify-content: center; gap: 0.6rem; width: 100%; margin-top: 0.75rem; }
 .tryon-link .icon { color: currentColor; }
+.product-tryon { margin-top: 0.6rem; padding: 0.75rem 1rem; }
+.tryon-adjust { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem; margin-top: 1rem; }
+.tryon-adjust[hidden], .tryon-hint[hidden] { display: none; }
+.tryon-adjust-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-width: 44px; min-height: 44px; padding: 0 0.9rem; background: none; border: 1px solid var(--black-line); color: var(--white); font: inherit; font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; cursor: pointer; }
+.tryon-adjust-btn > span[aria-hidden] { font-size: 1.3rem; letter-spacing: 0; }
+.tryon-adjust-btn:hover, .tryon-adjust-btn:focus-visible { border-color: var(--gold); color: var(--gold); }
+.tryon-size { min-width: 6.5rem; text-align: center; font-size: 0.8rem; color: rgba(255, 255, 255, 0.75); }
+.tryon-hint { margin: 0.5rem 0 0; text-align: center; font-size: 0.8rem; color: var(--grey); }
+.tryon-canvas { touch-action: none; cursor: grab; }
