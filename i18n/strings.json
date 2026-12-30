@@ -4743,7 +4743,7 @@
   ]
  },
  {
-  "text": "See a Vaurel on your own wrist, at true size, with your phone or computer camera.",
+  "text": "See a Vaurel on your own wrist with your phone or computer camera.",
   "where": [
    "tryon.html"
   ]
@@ -5074,12 +5074,6 @@
   ]
  },
  {
-  "text": "Shown at true size, estimated from the size of your hand. For exact measurements, see our <a href=\"size-guide.html\">Size Guide</a>.",
-  "where": [
-   "tryon.html"
-  ]
- },
- {
   "text": "Signature Pieces",
   "where": [
    "index.html"
@@ -5159,6 +5153,12 @@
   "text": "Sizing &amp; Fit",
   "where": [
    "contact.html"
+  ]
+ },
+ {
+  "text": "Sizing is approximate, estimated from your hand. For exact measurements, see our <a href=\"size-guide.html\">Size Guide</a>.",
+  "where": [
+   "tryon.html"
   ]
  },
  {
