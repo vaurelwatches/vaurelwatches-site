@@ -856,6 +856,12 @@
   ]
  },
  {
+  "text": "Adjust the watch",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "After the warranty, or not covered",
   "where": [
    "care.html"
@@ -1796,6 +1802,12 @@
   "text": "Don&rsquo;t use polishing pastes, solvents or ultrasonic cleaners, which can damage the finish, especially on rose gold-tone cases.",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "Drag the watch to move it.",
+  "where": [
+   "tryon.html"
   ]
  },
  {
@@ -3212,6 +3224,18 @@
   ]
  },
  {
+  "text": "Make the watch larger",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
+  "text": "Make the watch smaller",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "Manufacturing defects in materials or workmanship",
   "where": [
    "warranty.html"
@@ -4538,7 +4562,14 @@
  {
   "text": "Reset",
   "where": [
-   "size-guide.html"
+   "size-guide.html",
+   "tryon.html"
+  ]
+ },
+ {
+  "text": "Reset the watch's size, angle and position",
+  "where": [
+   "tryon.html"
   ]
  },
  {
@@ -4649,6 +4680,18 @@
   "text": "Rose pink",
   "where": [
    "js/products.js"
+  ]
+ },
+ {
+  "text": "Rotate",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
+  "text": "Rotate the watch",
+  "where": [
+   "tryon.html"
   ]
  },
  {
@@ -5061,6 +5104,12 @@
   ]
  },
  {
+  "text": "Size 100%",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "Size Guide",
   "where": [
    "about.html",
@@ -5098,6 +5147,12 @@
   "text": "Size on the Wrist",
   "where": [
    "size-guide.html"
+  ]
+ },
+ {
+  "text": "Size {n}%",
+  "where": [
+   "js/tryon.js"
   ]
  },
  {
@@ -5944,30 +5999,8 @@
  {
   "text": "Try It On",
   "where": [
-   "about.html",
-   "accessibility.html",
-   "care.html",
-   "checkout.html",
-   "collection.html",
-   "contact.html",
-   "faq.html",
-   "finder.html",
-   "founding.html",
-   "gift-guide.html",
-   "index.html",
    "js/shop.js",
-   "men.html",
-   "privacy.html",
-   "product.html",
-   "refer.html",
-   "register.html",
-   "returns.html",
-   "size-guide.html",
-   "terms.html",
-   "tryon.html",
-   "warranty.html",
-   "wishlist.html",
-   "women.html"
+   "tryon.html"
   ]
  },
  {
@@ -5980,6 +6013,12 @@
   "text": "Try It On | Vaurel",
   "where": [
    "tryon.html"
+  ]
+ },
+ {
+  "text": "Try It On: {name}",
+  "where": [
+   "js/shop.js"
   ]
  },
  {
