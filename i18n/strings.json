@@ -46,6 +46,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -440,6 +441,12 @@
   ]
  },
  {
+  "text": "<strong>Try It On</strong> uses your camera, or a photo you choose, only on your own device: the hand tracking runs in your browser, and no image or video is recorded, stored or sent to us or anyone else. Photos you take with it are saved only on your device.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
   "text": "<strong>Up to two per order,</strong> so more people can be part of the beginning.",
   "where": [
    "founding.html"
@@ -746,6 +753,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -799,6 +807,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -991,6 +1000,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -1133,6 +1143,12 @@
   "text": "CREDIT-7Q2K",
   "where": [
    "checkout.html"
+  ]
+ },
+ {
+  "text": "Camera access was not allowed. You can allow it in your browser settings, or use a photo of your wrist instead.",
+  "where": [
+   "js/tryon.js"
   ]
  },
  {
@@ -1360,7 +1376,8 @@
   "text": "Collection",
   "where": [
    "js/compare.js",
-   "js/shop.js"
+   "js/shop.js",
+   "tryon.html"
   ]
  },
  {
@@ -1417,6 +1434,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -1494,6 +1512,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -1610,6 +1629,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -1650,6 +1670,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -1889,6 +1910,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -2069,6 +2091,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -2118,6 +2141,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -2370,6 +2394,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -2493,6 +2518,12 @@
   ]
  },
  {
+  "text": "Getting ready…",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
   "text": "Gift Guide",
   "where": [
    "about.html",
@@ -2515,6 +2546,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -2631,6 +2663,18 @@
   ]
  },
  {
+  "text": "Hold your wrist up to the camera, with the back of your hand facing it.",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
+  "text": "Hold your wrist up to the camera, with your whole hand in view.",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
   "text": "Home",
   "where": [
    "about.html",
@@ -2653,6 +2697,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -2798,7 +2843,7 @@
   ]
  },
  {
-  "text": "How we collect, use and protect your information.<br>Last updated 16 December 2026.",
+  "text": "How we collect, use and protect your information.<br>Last updated 30 December 2026.",
   "where": [
    "privacy.html"
   ]
@@ -3044,6 +3089,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -3159,6 +3205,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -3185,7 +3232,8 @@
  {
   "text": "Men&rsquo;s",
   "where": [
-   "faq.html"
+   "faq.html",
+   "tryon.html"
   ]
  },
  {
@@ -3388,6 +3436,18 @@
   ]
  },
  {
+  "text": "No camera was found. Use a photo of your wrist instead.",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
+  "text": "No camera? Use a photo of your wrist instead.",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "No card to hand? Skip this step: the sizes below are close, but may be slightly larger or smaller than real life.",
   "where": [
    "size-guide.html"
@@ -3497,6 +3557,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -3617,6 +3678,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -3626,6 +3688,12 @@
   "text": "Opening secure checkout…",
   "where": [
    "js/cart.js"
+  ]
+ },
+ {
+  "text": "Opening your camera…",
+  "where": [
+   "js/tryon.js"
   ]
  },
  {
@@ -3963,7 +4031,8 @@
   "where": [
    "contact.html",
    "js/compare.js",
-   "js/shop.js"
+   "js/shop.js",
+   "js/tryon.js"
   ]
  },
  {
@@ -3977,7 +4046,8 @@
   "text": "Pre-order {name}",
   "where": [
    "js/compare.js",
-   "js/shop.js"
+   "js/shop.js",
+   "js/tryon.js"
   ]
  },
  {
@@ -4115,6 +4185,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4296,6 +4367,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4390,6 +4462,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4516,6 +4589,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4626,6 +4700,12 @@
   ]
  },
  {
+  "text": "See a Vaurel on your own wrist, at true size, with your phone or computer camera.",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "See both Vaurel sizes at their true size, and how each one sits on your wrist.",
   "where": [
    "size-guide.html"
@@ -4634,7 +4714,8 @@
  {
   "text": "See it on your wrist",
   "where": [
-   "js/shop.js"
+   "js/shop.js",
+   "tryon.html"
   ]
  },
  {
@@ -4819,6 +4900,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4847,6 +4929,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4899,6 +4982,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -4947,6 +5031,12 @@
   ]
  },
  {
+  "text": "Shown at true size, estimated from the size of your hand. For exact measurements, see our <a href=\"size-guide.html\">Size Guide</a>.",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "Signature Pieces",
   "where": [
    "index.html"
@@ -4992,6 +5082,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -5038,6 +5129,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -5082,6 +5174,12 @@
   ]
  },
  {
+  "text": "Sorry, Try It On couldn’t start on this device.",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
   "text": "Sorry, that didn’t work. Please try again, or email {email}.",
   "where": [
    "js/signup.js"
@@ -5091,6 +5189,12 @@
   "text": "Start Again",
   "where": [
    "js/finder.js"
+  ]
+ },
+ {
+  "text": "Start Camera",
+  "where": [
+   "tryon.html"
   ]
  },
  {
@@ -5193,6 +5297,18 @@
   ]
  },
  {
+  "text": "Switch Camera",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
+  "text": "Take a Photo",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "Take it off and it keeps running for a while on its stored energy. If you don&rsquo;t wear it for a day or two, it will stop. That&rsquo;s normal: simply wind it and set the time again.",
   "where": [
    "care.html"
@@ -5257,6 +5373,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -5351,6 +5468,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -5824,6 +5942,47 @@
   ]
  },
  {
+  "text": "Try It On",
+  "where": [
+   "about.html",
+   "accessibility.html",
+   "care.html",
+   "checkout.html",
+   "collection.html",
+   "contact.html",
+   "faq.html",
+   "finder.html",
+   "founding.html",
+   "gift-guide.html",
+   "index.html",
+   "js/shop.js",
+   "men.html",
+   "privacy.html",
+   "product.html",
+   "refer.html",
+   "register.html",
+   "returns.html",
+   "size-guide.html",
+   "terms.html",
+   "tryon.html",
+   "warranty.html",
+   "wishlist.html",
+   "women.html"
+  ]
+ },
+ {
+  "text": "Try It On with Your Camera",
+  "where": [
+   "size-guide.html"
+  ]
+ },
+ {
+  "text": "Try It On | Vaurel",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "Try the Watch Finder",
   "where": [
    "gift-guide.html"
@@ -5845,6 +6004,12 @@
   "text": "Turn the crown to move the hands, finishing forwards for the most accurate setting.",
   "where": [
    "care.html"
+  ]
+ },
+ {
+  "text": "Turn your wrist slowly to see the watch from different angles.",
+  "where": [
+   "tryon.html"
   ]
  },
  {
@@ -5887,6 +6052,18 @@
   "text": "Unworn, with no scratches, marks or signs of wear",
   "where": [
    "returns.html"
+  ]
+ },
+ {
+  "text": "Use a Photo",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
+  "text": "Use good light, and keep your whole hand in view.",
+  "where": [
+   "tryon.html"
   ]
  },
  {
@@ -5996,6 +6173,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -6094,6 +6272,12 @@
   ]
  },
  {
+  "text": "View the Watch",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
   "text": "View wishlist",
   "where": [
    "js/wishlist.js"
@@ -6146,6 +6330,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -6186,6 +6371,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -6220,6 +6406,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -6363,6 +6550,12 @@
   "text": "We couldn’t check right now",
   "where": [
    "js/register.js"
+  ]
+ },
+ {
+  "text": "We couldn’t find a wrist in this photo. Try one with your whole hand in view, in good light.",
+  "where": [
+   "js/tryon.js"
   ]
  },
  {
@@ -6758,7 +6951,8 @@
  {
   "text": "Women&rsquo;s",
   "where": [
-   "faq.html"
+   "faq.html",
+   "tryon.html"
   ]
  },
  {
@@ -6987,6 +7181,18 @@
   ]
  },
  {
+  "text": "Your browser can’t open the camera here. Use a photo of your wrist instead.",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
+  "text": "Your camera stays on your device: nothing is recorded or sent anywhere.",
+  "where": [
+   "tryon.html"
+  ]
+ },
+ {
   "text": "Your email address",
   "where": [
    "about.html",
@@ -7010,6 +7216,7 @@
    "returns.html",
    "size-guide.html",
    "terms.html",
+   "tryon.html",
    "warranty.html",
    "wishlist.html",
    "women.html"
@@ -7088,6 +7295,12 @@
   ]
  },
  {
+  "text": "Your photo is saved.",
+  "where": [
+   "js/tryon.js"
+  ]
+ },
+ {
   "text": "Your rating",
   "where": [
    "product.html"
@@ -7133,6 +7346,12 @@
   "text": "Your wrist size",
   "where": [
    "size-guide.html"
+  ]
+ },
+ {
+  "text": "Your wrist with the Vaurel watch",
+  "where": [
+   "tryon.html"
   ]
  },
  {
