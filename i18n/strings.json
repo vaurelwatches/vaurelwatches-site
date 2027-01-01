@@ -333,6 +333,12 @@
   ]
  },
  {
+  "text": "<strong>Kit</strong> (kit.com) stores the email addresses of people who sign up for launch news, and sends those emails. It first emails you a link to confirm that you want to join.",
+  "where": [
+   "privacy.html"
+  ]
+ },
+ {
   "text": "<strong>Knocks:</strong> the movement is precise. Take your watch off for sports like tennis and golf, and for heavy work.",
   "where": [
    "care.html"
@@ -5468,6 +5474,12 @@
   "text": "Thank you, {name}. Your {model} ({serial}) is registered. Keep your warranty card somewhere safe.",
   "where": [
    "js/register.js"
+  ]
+ },
+ {
+  "text": "Thank you. Please check your inbox and confirm your email to join the list.",
+  "where": [
+   "js/signup.js"
   ]
  },
  {

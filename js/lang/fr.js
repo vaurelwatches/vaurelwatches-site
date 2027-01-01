@@ -244,6 +244,7 @@ window.VAUREL_I18N = {
   "Thank you, {name}. ": "Merci, {name}. ",
   "Thank you, {name}. We’ll read your review and publish it within 3 business days.": "Merci, {name}. Nous lirons votre avis et le publierons sous 3 jours ouvrés.",
   "Thank you, {name}. Your {model} ({serial}) is registered. Keep your warranty card somewhere safe.": "Merci, {name}. Votre {model} ({serial}) est enregistrée. Conservez votre carte de garantie en lieu sûr.",
+  "Thank you. Please check your inbox and confirm your email to join the list.": "Merci. Consultez votre boîte de réception et confirmez votre e-mail pour rejoindre la liste.",
   "Thank you. You’re on the list for Vaurel launch news.": "Merci. Vous êtes inscrit aux actualités du lancement de Vaurel.",
   "The Founding Edition is sold out. Thank you to our first {total} owners.": "L’Édition Fondatrice est épuisée. Merci à nos {total} premiers propriétaires.",
   "The Perfect Gift": "Le cadeau idéal",

@@ -2641,3 +2641,5 @@ main:focus { outline: none; }
 .tryon-size { min-width: 6.5rem; text-align: center; font-size: 0.8rem; color: rgba(255, 255, 255, 0.75); }
 .tryon-hint { margin: 0.5rem 0 0; text-align: center; font-size: 0.8rem; color: var(--grey); }
 .tryon-canvas { touch-action: none; cursor: grab; }
+.kit-only { display: none; }
+.kit-on .kit-only { display: revert; }

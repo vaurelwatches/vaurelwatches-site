@@ -244,6 +244,7 @@ window.VAUREL_I18N = {
   "Thank you, {name}. ": "شكرًا لك يا {name}. ",
   "Thank you, {name}. We’ll read your review and publish it within 3 business days.": "شكرًا لك يا {name}. سنقرأ تقييمك وننشره خلال 3 أيام عمل.",
   "Thank you, {name}. Your {model} ({serial}) is registered. Keep your warranty card somewhere safe.": "شكرًا لك يا {name}. تم تسجيل ساعتك {model} ({serial}). احتفظ ببطاقة الضمان في مكان آمن.",
+  "Thank you. Please check your inbox and confirm your email to join the list.": "شكرًا لك. يُرجى مراجعة بريدك الوارد وتأكيد بريدك الإلكتروني للانضمام إلى القائمة.",
   "Thank you. You’re on the list for Vaurel launch news.": "شكرًا لك. أنت الآن على قائمة أخبار إطلاق Vaurel.",
   "The Founding Edition is sold out. Thank you to our first {total} owners.": "نفد الإصدار التأسيسي. شكرًا لأول {total} من مالكي ساعاتنا.",
   "The Perfect Gift": "الهدية المثالية",

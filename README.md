@@ -78,11 +78,21 @@ To change where orders are sent, edit `ORDER_EMAIL` at the top of `js/cart.js`. 
 
 ## Making sure visitors see your latest changes
 
-Each page loads `css/style.css?v=64` and `js/...js?v=64`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=65`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
+Each page loads `css/style.css?v=65` and `js/...js?v=65`. After changing the CSS or JavaScript files, raise that number in every English `.html` file (e.g. to `?v=66`), then run `python3 tools/i18n.py build` so the translated pages get it too. Browsers then fetch the new files instead of mixing in old saved copies. When you replace watch photos but keep the same file names, also raise `VAUREL_PHOTO_VERSION` at the bottom of `js/products.js`.
 
 ## Launch news sign-up
 
-The sign-up forms (Home page section and every footer) are handled by `js/signup.js`. While `SIGNUP_ENDPOINT` at the top of that file is empty, signing up opens the visitor's email app with a ready-made request to vaurelwatches@gmail.com. To collect sign-ups automatically, create a form with a sign-up service that accepts a JSON post with an `email` field (for example Formspree, or a newsletter tool's form endpoint), paste its address into `SIGNUP_ENDPOINT`, and raise the `?v=` number.
+### Launch list with Kit
+
+Sign-ups (Home page, every footer and the welcome pop-up) can go straight into a free [Kit](https://kit.com) list (free up to 10,000 subscribers):
+
+1. In Kit, make a form (Grow → Landing Pages & Forms → Create new → Form), keep its confirmation email on, and publish it.
+2. Its number is in the form's address, `app.kit.com/forms/1234567/edit`, or in its embed code (`data-uid` is not it; use the number after `/forms/`).
+3. Put that number in `KIT_FORM_ID` at the top of `js/signup.js` and raise the `?v=` number.
+
+Visitors then see "Please check your inbox and confirm your email", and the Privacy Policy names Kit (the line marked `kit-only`). In Kit you can tag subscribers, send launch emails and welcome sequences.
+
+The sign-up forms are handled by `js/signup.js`. While `KIT_FORM_ID` and `SIGNUP_ENDPOINT` at the top of that file are empty, signing up opens the visitor's email app with a ready-made request to vaurelwatches@gmail.com. To collect sign-ups automatically, create a form with a sign-up service that accepts a JSON post with an `email` field (for example Formspree, or a newsletter tool's form endpoint), paste its address into `SIGNUP_ENDPOINT`, and raise the `?v=` number.
 
 ## Watch registration and NFC warranty cards
 
